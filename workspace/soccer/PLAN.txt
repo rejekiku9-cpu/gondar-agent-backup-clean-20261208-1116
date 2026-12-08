@@ -1,0 +1,6 @@
+best-soccer-game-20261207-1600 — INSTRUKSI USER (7 Des): SUBMIT JAM 09:00 WIB 8 Des, JANGAN duluan.
+- Comp buka 23:00 WIB 7 Des (16:00Z). Build terekam (makefun record/fresh session) WAJIB SETELAH buka.
+- Draft game ada di /root/workspace/soccer/build/ (SHAOLIN DERBY, subagent).
+- Timeline 8 Des: 07:00–08:30 WIB fresh-init + port build terekam + bundle + check (harus 0 failed) + screenshots.
+- 09:00 WIB: submit --source. TIDAK LEBIH AWAL, TIDAK LEBIH TELAT dari 09:00 WIB.
+- Deadline: 23:00 WIB 8 Des. Anti-duplicate: cek entries_made sebelum submit.

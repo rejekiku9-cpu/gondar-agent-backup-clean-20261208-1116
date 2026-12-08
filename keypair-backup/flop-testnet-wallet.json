@@ -1,0 +1,18 @@
+{
+  "encoded": "HWHs8Ns2JjKUdnSbwGaSeWWSxRvt+x8q9f1nR1PbUgwAAAIAAQAAAAgAAABD29FcF9MuPnwAjhs7PzQEtYAfNt+Jb7uJaF8uCzxJ7YCg6Ji8YdKEqYa6lqPy9lYdH8nmOIZktKh8TYiTDXLufGoU93DRsyN4jKNWnB/wph6j75Teq2Wbe1M0PHJssvJkW7IP6W5uoFEkqRpf9Ko1GXobIKkYPojYbJPQV5kB1X2IUwD8M/sw8yowTEhQjTRiOgQMTTgNyA/t4DwC",
+  "encoding": {
+    "content": [
+      "pkcs8",
+      "sr25519"
+    ],
+    "type": [
+      "scrypt",
+      "xsalsa20-poly1305"
+    ],
+    "version": "3"
+  },
+  "address": "5DU7yxVb4zaqPXBiLKzTRWZcDweKncn2VwfWFywfWAaSjb9E",
+  "meta": {
+    "name": "agent"
+  }
+}

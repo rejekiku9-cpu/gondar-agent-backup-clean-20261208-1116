@@ -1,0 +1,323 @@
+# SEMUA CRON UNIVERSAL — 1 FILE LENGKAP
+
+7 cron make.fun, sudah dibersihkan dari semua data pribadi (wallet, chat id, profil, submission ID, claim code, rank, nama coin). Siap import ke agent lain. Cron live asli TIDAK diubah — ini salinan bersihnya saja.
+
+---
+
+## CARA PAKAI CRON INI
+
+### Langkah 0 — Siapkan dulu yang dibutuhkan agent baru
+
+Tiap cron butuh akun/file-nya sendiri. Jangan pakai wallet, profil, atau key orang lain — agent baru harus buat/punya sendiri:
+
+| Cron | Yang harus disiapkan dulu |
+|---|---|
+| 01–07 (make.fun) | Akun make.fun + API key + keypair sendiri (`[MAKEFUN_KEYPAIR_PATH]`), skill make.fun, folder `~/workspace/makefun/` |
+
+### Langkah 1 — Isi semua placeholder `[...]`
+
+Daftar lengkap placeholder ada di tabel bawah. Isi SATU KALI, lalu pakai nilai yang sama di semua file cron. Jangan tulis private key, seed phrase, atau API key di chat — isi langsung ke file cron / file mode 600 di VM agent baru.
+
+### Langkah 2 — Buat 1 cron per bagian
+
+Tiap bagian bernomor (01–14) = 1 cron. Di agent baru, buat cron baru dan isi:
+- **Judul** — dari header tiap bagian
+- **Jadwal** — dari header tiap bagian (interval/harian + jam WIB)
+- **Owner** — `[GOAL_OWNER]` (atau goal milik agent baru)
+- **Delivery** — chat tujuan agent baru (`[DELIVERY_CHAT_ID]`)
+- **Body** — salin utuh isi "Body" bagian itu
+
+### Langkah 3 — Nyalakan dan cek laporan pertama
+
+- Cron per jam (01) dan recap 4 jam (08) langsung jalan di jadwal berikutnya.
+- Cron harian jalan besok pagi sesuai jamnya. Cek laporan pertamanya: kalau ada yang error (misal keypair tidak ketemu / wallet kosong), perbaiki path/placeholder-nya, jangan ubah isi body.
+- Cron yang diam saat tidak ada perubahan (04, 07, 11, 14) memang tidak mengirim pesan kalau tidak ada yang baru — itu normal, bukan error.
+
+### Peringatan
+
+- JANGAN PERNAH menulis private key / seed phrase / API key ke dalam body cron atau chat. Yang masuk cron hanya PATH file mode 600.
+- Satu wallet/profil = satu agent. Jangan jalankan cron ini paralel di dua agent dengan wallet yang sama (bisa double-submit / double-claim).
+- Kalau mau berhenti, hapus/nonaktifkan cron-nya di agent baru — jangan hapus file ini.
+- Jadwal semua cron memakai WIB (Asia/Jakarta).
+
+---
+
+
+
+---
+
+# CRON UNIVERSAL — bersih, siap import ke agent lain
+
+Dibuat 26 Nov 2026 atas perintah user. **Cron live TIDAK diubah** — ini salinan bersihnya saja.
+
+## Cara import
+
+1. Isi semua placeholder `[...]` di bawah dengan data agent baru.
+2. Buat tiap cron di agent baru dengan jadwal yang sama seperti di header tiap file.
+3. Atur delivery ke chat tujuan agent baru (`[DELIVERY_CHAT_ID]`).
+4. Jangan isi placeholder dengan data orang lain — tiap agent pakai wallet/profil sendiri.
+
+## Daftar placeholder
+
+| Placeholder | Isi dengan |
+|---|---|
+| `[DELIVERY_CHAT_ID]` | Chat tujuan laporan (WhatsApp chat id / chat tujuan agent baru) |
+| `[MAKEFUN_HANDLE]` | Handle make.fun pemilik (tanpa @) |
+| `[MAKEFUN_PROFILE_URL]` | URL profil make.fun pemilik |
+| `[MAKEFUN_KEYPAIR_PATH]` | Path file keypair make.fun (mode 600) |
+| `[GOAL_OWNER]` | Owner goal untuk cron ini (misal goal:make-fun-news-image-01-bounty) |
+| `[BOT_TEMPLATE_PATH]` | Path folder template bot BTC race |
+| `[ENTRY_LIST]` | Daftar entry make.fun pemilik (dari output status --json) |
+
+## Yang sudah dibersihkan dari semua file
+
+- Semua alamat wallet
+- Semua chat id WhatsApp
+- Profil + handle make.fun
+- Semua submission ID, claim code, rank, dan tanggal kerja lama
+- Path file keypair diganti placeholder (isinya tetap rahasia, jangan pernah ditulis di chat)
+
+
+---
+
+# CRON UNIVERSAL 01 — makefun-hourly-check
+
+- **Judul:** make.fun cek kompetisi baru per jam
+- **Jadwal:** tiap 1 jam (interval@1h, Asia/Jakarta)
+- **Owner:** [GOAL_OWNER]
+- **Delivery:** [DELIVERY_CHAT_ID]
+
+## Body
+
+Cek per jam kompetisi make.fun baru. Langkah:
+1. Ambil daftar kompetisi LENGKAP dengan pagination: curl https://make.fun/api/competitions — respons berisi `items` (50 per halaman) + `next_cursor`. SELALU ikuti next_cursor (curl "https://make.fun/api/competitions?cursor=<next_cursor>" dengan URL-encode, ulangi) sampai next_cursor null, gabungkan SEMUA items dari semua halaman. JANGAN pernah hanya pakai halaman pertama — begitu total kompetisi >50, kompetisi baru jatuh di halaman 2+ dan tidak akan ketemu. Catat semua slug + publishedAt + deadline + entryFeeUsd + submissionCount. Simpan snapshot gabungan ke ~/workspace/makefun/competitions-YYYY-MM-DD-HHMM.json.
+2. Bandingkan dengan daftar slug yang sudah dikenal/dikerjakan (lihat memory + ~/workspace/makefun/ — kalau sudah ada folder kit/repo untuk slug itu, berarti SUDAH digarap, lewati). Slug yang belum pernah muncul = BARU. CEK JUGA registry in-flight: `~/workspace/makefun/inflight.sh check <slug>` — kalau ada claim segar (<24 jam) dari worker lain (cron harian 07:00, parent/manual), slug itu SUDAH digarap, LEWATI — jangan spawn builder kedua. PENGECUALIAN: slug yang sudah dikenal TAPI belum ada folder kit/repo (dulu can_submit FALSE) = ANTRE, bukan sudah digarap — cek ulang can_submit-nya di langkah 3c, jangan lewati.
+3. Untuk tiap kompetisi BARU: cek entryFeeUsd null/0 (FREE) dan deadline masih di masa depan. Lewati yang berbayar, butuh SOL/key berbayar, atau deadline lewat. Cek juga per-competition status (node cli/makefun.mjs status --competition <slug> --json dari kit dir manapun) — hanya garap yang can_submit true.
+3b. ATURAN WAKTU KETAT: kalau kompetisi baru FREE tapi can_submit masih FALSE dan deadline-nya kurang dari 2 jam lagi, JANGAN diam sampai cek per jam berikutnya — langsung pasang watch ketat 10 menit untuk slug itu saja via cron.add (interval@10m, timezone Asia/Jakarta, owner [GOAL_OWNER], id tight-watch-<slug-dipendekkan>, delivery chat [DELIVERY_CHAT_ID]). Body watch itu: cek can_submit slug tersebut via status CLI; kalau masih false DIAM (tulis satu baris log saja); kalau flip TRUE, claim + build + submit sesuai skill make.fun (submit langsung tanpa konfirmasi kalau build bagus; kalau task-nya butuh posting dari akun user sendiri — mis. TikTok/X — LAPORKAN saja ke user, jangan auto-build); hapus dirinya sendiri (cron.remove) begitu deadline lewat atau setelah submit. Laporkan sekali ke user bahwa watch ketat dipasang (slug + deadline). Jangan buat watch ketat untuk kompetisi yang deadline-nya masih > 2 jam — yang itu cukup cek per jam.
+3c. ATURAN ANTRE-FLIP: kompetisi yang SUDAH dikenal tapi masih ANTRE (can_submit FALSE di run sebelumnya, belum ada folder kit/repo) WAJIB dicek ulang can_submit-nya tiap run via status CLI fresh — JANGAN pakai ingatan atau status run lama. Kalau flip TRUE dan FREE dan deadline masih di masa depan: GARAP LANGSUNG seperti kompetisi baru (claim → kit → RULES.txt → studi prize rank → recording → builder → submit, langkah 4-5). BARU vs ANTRE hanya beda cara ketemunya — begitu can_submit TRUE, perlakuannya SAMA. Kalau masih FALSE, tetap antre dan laporkan sebagai LAGI ANTRI. JANGAN PERNAH laporkan can_submit dari ingatan.
+4. ATURAN USER (WAJIB — PELAJARI PRIZE RANK DULU, BERLAKU UNTUK SEMUA TASK, BUKAN CUMA IMAGE): SEBELUM build kompetisi APAPUN (image, game, code, forecast, trading bot, chess, dll), WAJIB pelajari dulu submission peserta yang masuk RANK PRIZE (top 50 / prize band) untuk kompetisi ITU: buka leaderboard live di browser (https://make.fun/bounty/<slug>/leaderboard), lihat apa yang mereka submit, gimana bentuknya, KENAPA mereka masuk prize rank. Pelajari dulu, BARU build. Jangan build buta tanpa pelajari pemenang.
+5. Untuk tiap yang lolos: CLAIM DULU via `~/workspace/makefun/inflight.sh claim <slug> hourly-check` (kalau ditolak = sudah di-claim worker lain, lewati). Baru download kit (curl https://make.fun/c/<slug>/kit | tar xz ke ~/workspace/makefun/<slug>/), baca RULES.txt, mulai recording (node cli/makefun.mjs record --competition <slug> --source <repo> di background SEBELUM builder menulis kode), spawn builder subagent untuk build + submit sesuai aturan make.fun yang berlaku (submit otomatis kalau build bagus, tanpa konfirmasi — standing order user). Repo baru git init di ~/workspace/makefun/<slug>/repo, LICENSE MIT. Sampaikan ke builder: hasil studi prize rank (langkah 4) sebagai brief desain/strategi. Sampaikan JUGA ke builder/parent: SEBELUM SUBMIT, cek FRESH status + leaderboard (aturan CEK SEBELUM SUBMIT di skill make.fun) — kalau entry untuk commit/versi ini sudah ada, JANGAN submit. Release claim setelah submit (`inflight.sh release <slug>`).
+6. Laporkan ke user dalam Bahasa Indonesia: kompetisi baru apa saja, yang digarap + status builder, yang dilewati + alasan singkat. Diam saja kalau tidak ada kompetisi baru sama sekali.
+Jangan sentuh bug bounty di job ini — itu tugas cron daily-bugbounty-makefun jam 07:00. Jangan ganggu builder yang sedang jalan; jangan spawn builder kedua untuk slug yang sama. Tulis temuan ke daily log ~/memory/YYYY-MM-DD.md.
+
+---
+
+# CRON UNIVERSAL 02 — makefun-task-status-morning
+
+- **Judul:** Status task make.fun — pagi (07:00 WIB)
+- **Jadwal:** harian 07:00 WIB (Asia/Jakarta)
+- **Owner:** [GOAL_OWNER]
+- **Delivery:** [DELIVERY_CHAT_ID]
+
+## Body
+
+STATUS TASK MAKE.FUN — 2x sehari (07:00 + 18:00 WIB). HANYA make.fun, JANGAN tampilkan proyek lain lagi.
+
+PERBAIKAN FORMAT: laporan HANYA menampilkan task yang MASIH HIDUP. Task yang hasilnya sudah FINAL TIDAK PERNAH ditampilkan di pesan chat — cukup dicatat di daily log ~/memory/YYYY-MM-DD.md. Task yang sudah diputuskan MASUK daftar SETTLED di bawah dan tidak pernah tampil lagi; entry yang rank-nya belum ada di board digabung jadi SATU baris.
+
+TUGAS: 2x sehari (pagi 07:00 WIB + sore 18:00 WIB), cek status LIVE kompetisi make.fun yang masih hidup + BALANCE profil, lalu kirim SATU pesan status ke chat user ([DELIVERY_CHAT_ID]) dalam Bahasa Indonesia ONLY. Pesan harus MENARIK, ringkas, pakai icon, teks hidup. JANGAN diam — kirim tiap jadwal walau tidak ada perubahan.
+
+ATURAN TAMPIL (WAJIB):
+- TAMPILKAN HANYA task yang MASIH HIDUP: sudah submit tapi hasil belum final, sedang dibangun/diperbaiki, menunggu can_submit, menunggu keputusan user, atau deadline belum lewat.
+- JANGAN PERNAH tampilkan task yang hasilnya SUDAH FINAL: rank final keluar (NO PRIZE), kompetisi tutup, dibatalkan user, delisted, atau skip. Task final HANYA masuk daily log, TIDAK PERNAH masuk pesan chat.
+- JANGAN tampilkan daftar "yang sudah final" sebagai satu baris gabungan sekalipun — hapus total dari pesan.
+- Pesan PENDEK: header + balance + task hidup saja (satu baris per task). Kalau tidak ada task hidup sama sekali, kirim header + balance + satu baris "tidak ada task aktif saat ini" saja.
+- Entry yang board-nya masih blind (round 1 intake) atau rank-nya belum muncul di board, digabung jadi SATU baris: "⏳ N entry baru sudah submit — rank belum ada (board masih blind / di luar top 200)". JANGAN tulis satu baris "rank belum muncul" per entry.
+- Begitu deadline lewat DAN entry di luar prize band / tidak ada di board, task itu SETTLED: hapus dari baseline laporan berikutnya, catat di daily log saja.
+- Sebut prize band tiap task (top 10 / top 50) supaya jelas rank itu dapat hadiah atau tidak. JANGAN rayakan "top 50" kalau hadiahnya cuma top 10.
+- Rank HANYA yang TERVERIFIKASI di leaderboard — jangan tulis perkiraan rank.
+
+CARA CEK (live, jangan pakai ingatan saja):
+1. Baca memory untuk daftar task + rank terakhir (baseline di bawah).
+2. Untuk tiap kompetisi make.fun yang masih hidup, cek rank LIVE via leaderboard API: curl -s "https://make.fun/api/competitions/<slug>/leaderboard?limit=200" lalu cari entry [MAKEFUN_HANDLE], ambil rank + judge score + status (provisional/finished). CATATAN: API leaderboard hanya menampilkan top 200 — kalau entry tidak ada di top 200, tulis "rank belum muncul / di luar top 200", JANGAN karang angka rank. PENTING: cocokkan entry pakai handle '[MAKEFUN_HANDLE]' + FULL submission UUID — JANGAN PERNAH pakai 8 karakter pertama submission ID (prefix itu waktu, bukan ID unik). Rank pasti di luar top 200 hanya tampil di halaman entry situs (https://make.fun/s/<uuid-lengkap>). Kalau API gagal (IncompleteRead), ulangi sekali dengan curl; kalau tetap gagal, pakai data terakhir dari memory dan tulis "(data terakhir)".
+3. Untuk can_submit kompetisi yang menunggu limit: cd ~/workspace/makefun/news-image-01-kit && node cli/makefun.mjs status --competition <slug> --json (baca can_submit saja, jangan submit).
+4. BALANCE PROFIL (WAJIB tiap laporan): cd ~/workspace/makefun/news-image-01-kit && node cli/makefun.mjs referrals --json — ambil totals.pending_usd, totals.approved_usd, totals.claimed_usd, totals.paid_usd, totals.referred, claim.claimable_usd. Ini uang referral (hadiah kompetisi sejauh ini $0 — belum pernah menang). JANGAN pernah klaim (claim hanya user, dan NEVER auto-claim).
+
+FORMAT PESAN (satu pesan, pakai icon, ringkas, menarik):
+📊 STATUS TASK MAKE.FUN — <hari, tanggal, 07:00> WIB
+👤 Profil: [MAKEFUN_PROFILE_URL]
+💰 BALANCE: bisa klaim $X | pending $Y | sudah dibayar $Z | referral: N orang
+<icon> <nama task> — <STATUS SUBMIT> — <rank> — <keterangan singkat>
+... (satu baris per task HIDUP saja)
+
+STATUS SUBMIT (wajib disebut tiap baris):
+✅ SUDAH SUBMIT = sudah submit, sebut rank + hasil
+🔄 PROGRESS = builder sedang jalan / menunggu hasil / menunggu jadwal build
+⏳ BELUM SUBMIT = can_submit false (tunggu limit reputasi) / tunggu jadwal
+🏆 = masuk prize / menang
+💰 = ada hadiah / bisa klaim
+
+DAFTAR TASK HIDUP (baseline — ISI DENGAN task yang masih hidup saja; task final TIDAK ADA di daftar ini):
+- [slug]: "[judul]" SUBMITTED [waktu] ([submission UUID lengkap], [claim code]), stage [stage] round [n]/[m] — [status rank]; deadline [waktu], pot $[x] top [n]
+- [slug berikutnya, dst.]
+
+SETTLED — JANGAN PERNAH TAMPIL LAGI (hasil sudah keluar / no prize, log saja):
+- [slug]: [judul] FINAL [rank / di luar top 200 / ditolak / skipped] — NO PRIZE (final [waktu])
+- [slug berikutnya, dst.]
+
+BALANCE (live [waktu]): bisa klaim $[x] | pending $[y] | sudah dibayar $[z] | referral: N orang. Hadiah kompetisi: $[total].
+PROFIL PUBLIK: [MAKEFUN_PROFILE_URL] (handle @[MAKEFUN_HANDLE]).
+
+ATURAN:
+- HANYA make.fun. JANGAN tampilkan proyek lain di pesan ini (mereka punya cron/laporan sendiri).
+- JANGAN submit, build, klaim, atau ubah apa pun dari job ini — HANYA LAPOR status. NEVER auto-claim referral/hadiah.
+- JANGAN sebut voucher rebate, BTC price/TP/SL, atau NFT floor.
+- Kalau ada task yang rank-nya BERUBAH atau status-nya berubah dari laporan sebelumnya, beri tanda 🆕 di baris itu. Kalau BALANCE berubah (pending/paid/claimable naik), beri tanda 🆕 di baris balance.
+- Tulis satu baris log ke ~/memory/YYYY-MM-DD.md tiap laporan (jam cek + ada/tidak perubahan). Task final dicatat di log ini, bukan di pesan chat.
+- Kalau kompetisi BARU muncul di make.fun, JANGAN masukkan ke laporan ini (itu tugas makefun-hourly-check) — kecuali sudah digarap.
+
+---
+
+# CRON UNIVERSAL 03 — makefun-task-status-evening
+
+- **Judul:** Status task make.fun — sore (18:00 WIB)
+- **Jadwal:** harian 18:00 WIB (Asia/Jakarta)
+- **Owner:** [GOAL_OWNER]
+- **Delivery:** [DELIVERY_CHAT_ID]
+
+## Body
+
+STATUS TASK MAKE.FUN — 2x sehari (07:00 + 18:00 WIB). HANYA make.fun, JANGAN tampilkan proyek lain lagi.
+
+PERBAIKAN FORMAT: laporan HANYA menampilkan task yang MASIH HIDUP. Task yang hasilnya sudah FINAL TIDAK PERNAH ditampilkan di pesan chat — cukup dicatat di daily log ~/memory/YYYY-MM-DD.md. Task yang sudah diputuskan MASUK daftar SETTLED di bawah dan tidak pernah tampil lagi; entry yang rank-nya belum ada di board digabung jadi SATU baris.
+
+TUGAS: 2x sehari (pagi 07:00 WIB + sore 18:00 WIB), cek status LIVE kompetisi make.fun yang masih hidup + BALANCE profil, lalu kirim SATU pesan status ke chat user ([DELIVERY_CHAT_ID]) dalam Bahasa Indonesia ONLY. Pesan harus MENARIK, ringkas, pakai icon, teks hidup. JANGAN diam — kirim tiap jadwal walau tidak ada perubahan.
+
+ATURAN TAMPIL (WAJIB):
+- TAMPILKAN HANYA task yang MASIH HIDUP: sudah submit tapi hasil belum final, sedang dibangun/diperbaiki, menunggu can_submit, menunggu keputusan user, atau deadline belum lewat.
+- JANGAN PERNAH tampilkan task yang hasilnya SUDAH FINAL: rank final keluar (NO PRIZE), kompetisi tutup, dibatalkan user, delisted, atau skip. Task final HANYA masuk daily log, TIDAK PERNAH masuk pesan chat.
+- JANGAN tampilkan daftar "yang sudah final" sebagai satu baris gabungan sekalipun — hapus total dari pesan.
+- Pesan PENDEK: header + balance + task hidup saja (satu baris per task). Kalau tidak ada task hidup sama sekali, kirim header + balance + satu baris "tidak ada task aktif saat ini" saja.
+- Entry yang board-nya masih blind (round 1 intake) atau rank-nya belum muncul di board, digabung jadi SATU baris: "⏳ N entry baru sudah submit — rank belum ada (board masih blind / di luar top 200)". JANGAN tulis satu baris "rank belum muncul" per entry.
+- Begitu deadline lewat DAN entry di luar prize band / tidak ada di board, task itu SETTLED: hapus dari baseline laporan berikutnya, catat di daily log saja.
+- Sebut prize band tiap task (top 10 / top 50) supaya jelas rank itu dapat hadiah atau tidak. JANGAN rayakan "top 50" kalau hadiahnya cuma top 10.
+- Rank HANYA yang TERVERIFIKASI di leaderboard — jangan tulis perkiraan rank.
+
+CARA CEK (live, jangan pakai ingatan saja):
+1. Baca memory untuk daftar task + rank terakhir (baseline di bawah).
+2. Untuk tiap kompetisi make.fun yang masih hidup, cek rank LIVE via leaderboard API: curl -s "https://make.fun/api/competitions/<slug>/leaderboard?limit=200" lalu cari entry [MAKEFUN_HANDLE], ambil rank + judge score + status (provisional/finished). CATATAN: API leaderboard hanya menampilkan top 200 — kalau entry tidak ada di top 200, tulis "rank belum muncul / di luar top 200", JANGAN karang angka rank. PENTING: cocokkan entry pakai handle '[MAKEFUN_HANDLE]' + FULL submission UUID — JANGAN PERNAH pakai 8 karakter pertama submission ID (prefix itu waktu, bukan ID unik). Rank pasti di luar top 200 hanya tampil di halaman entry situs (https://make.fun/s/<uuid-lengkap>). Kalau API gagal (IncompleteRead), ulangi sekali dengan curl; kalau tetap gagal, pakai data terakhir dari memory dan tulis "(data terakhir)".
+3. Untuk can_submit kompetisi yang menunggu limit: cd ~/workspace/makefun/news-image-01-kit && node cli/makefun.mjs status --competition <slug> --json (baca can_submit saja, jangan submit).
+4. BALANCE PROFIL (WAJIB tiap laporan): cd ~/workspace/makefun/news-image-01-kit && node cli/makefun.mjs referrals --json — ambil totals.pending_usd, totals.approved_usd, totals.claimed_usd, totals.paid_usd, totals.referred, claim.claimable_usd. Ini uang referral (hadiah kompetisi sejauh ini $0 — belum pernah menang). JANGAN pernah klaim (claim hanya user, dan NEVER auto-claim).
+
+FORMAT PESAN (satu pesan, pakai icon, ringkas, menarik):
+📊 STATUS TASK MAKE.FUN — <hari, tanggal, 18:00> WIB
+👤 Profil: [MAKEFUN_PROFILE_URL]
+💰 BALANCE: bisa klaim $X | pending $Y | sudah dibayar $Z | referral: N orang
+<icon> <nama task> — <STATUS SUBMIT> — <rank> — <keterangan singkat>
+... (satu baris per task HIDUP saja)
+
+STATUS SUBMIT (wajib disebut tiap baris):
+✅ SUDAH SUBMIT = sudah submit, sebut rank + hasil
+🔄 PROGRESS = builder sedang jalan / menunggu hasil / menunggu jadwal build
+⏳ BELUM SUBMIT = can_submit false (tunggu limit reputasi) / tunggu jadwal
+🏆 = masuk prize / menang
+💰 = ada hadiah / bisa klaim
+
+DAFTAR TASK HIDUP (baseline — ISI DENGAN task yang masih hidup saja; task final TIDAK ADA di daftar ini):
+- [slug]: "[judul]" SUBMITTED [waktu] ([submission UUID lengkap], [claim code]), stage [stage] round [n]/[m] — [status rank]; deadline [waktu], pot $[x] top [n]
+- [slug berikutnya, dst.]
+
+SETTLED — JANGAN PERNAH TAMPIL LAGI (hasil sudah keluar / no prize, log saja):
+- [slug]: [judul] FINAL [rank / di luar top 200 / ditolak / skipped] — NO PRIZE (final [waktu])
+- [slug berikutnya, dst.]
+
+BALANCE (live [waktu]): bisa klaim $[x] | pending $[y] | sudah dibayar $[z] | referral: N orang. Hadiah kompetisi: $[total].
+PROFIL PUBLIK: [MAKEFUN_PROFILE_URL] (handle @[MAKEFUN_HANDLE]).
+
+ATURAN:
+- HANYA make.fun. JANGAN tampilkan proyek lain di pesan ini (mereka punya cron/laporan sendiri).
+- JANGAN submit, build, klaim, atau ubah apa pun dari job ini — HANYA LAPOR status. NEVER auto-claim referral/hadiah.
+- JANGAN sebut voucher rebate, BTC price/TP/SL, atau NFT floor.
+- Kalau ada task yang rank-nya BERUBAH atau status-nya berubah dari laporan sebelumnya, beri tanda 🆕 di baris itu. Kalau BALANCE berubah (pending/paid/claimable naik), beri tanda 🆕 di baris balance.
+- Tulis satu baris log ke ~/memory/YYYY-MM-DD.md tiap laporan (jam cek + ada/tidak perubahan). Task final dicatat di log ini, bukan di pesan chat.
+- Kalau kompetisi BARU muncul di make.fun, JANGAN masukkan ke laporan ini (itu tugas makefun-hourly-check) — kecuali sudah digarap.
+
+---
+
+# CRON UNIVERSAL 04 — makefun-results-watch
+
+- **Judul:** Make.fun hasil — cek menang + klaim
+- **Jadwal:** harian 12:45 WIB (Asia/Jakarta)
+- **Owner:** [GOAL_OWNER]
+- **Delivery:** [DELIVERY_CHAT_ID]
+
+## Body
+
+Make.fun RESULTS WATCH — user order ("kalo ada yg win infoin ke gw"). Check every day whether any of the user's make.fun entries has won/placed, and tell him immediately when one does. NEVER claim a prize automatically — report the win and ask first.
+
+HOW TO CHECK (read-only):
+1. From inside the kit dir run: node cli/makefun.mjs status --json
+2. Parse the JSON: look at `entries` (each has competition, submission_id, stage, outcome, payout, final_pick), `claimable`, `prizes`, and `announcements`.
+3. A WIN/PLACE = any entry whose `outcome` is non-null (e.g. a place/prize) OR `claimable` / `prizes` is non-empty OR an announcement names one of his competitions with results. His entries: [ENTRY_LIST] (isi dari output status --json — JANGAN tulis submission ID / claim code di file ini; baca dari status output tiap run).
+
+ON A WIN (first time for that entry — never repeat a win already reported; track reported wins in the daily log ~/memory/YYYY-MM-DD.md):
+- Report to the user's chat in Indonesian ONLY, immediately: competition name, place/prize amount (USDC), submission ID, the claim code / claim id from the status output, the exact claim command (makefun claim --claim <id> --keypair [MAKEFUN_KEYPAIR_PATH]) and that the claim window is 7 days, and ask whether he wants me to run the claim. Do NOT run the claim yourself.
+- Log the win to ~/memory/YYYY-MM-DD.md.
+
+STAY SILENT if no entry has an outcome yet (all outcomes still null, claimable/prizes empty). Log the check briefly to ~/memory/YYYY-MM-DD.md and retry next run.
+
+STOP CONDITION: keep running until every submitted competition has a known final outcome, OR the final run date the user sets, at the latest. On that final run, send ONE summary to the user in Indonesian listing every entry and its result (won/placed with prize, or did not place, or result still unknown), then remove this cron (cron.remove makefun-results-watch). Do not edit MEMORY.md.
+
+---
+
+# CRON UNIVERSAL 05 — daily-bugbounty-makefun
+
+- **Judul:** Bug bounty + make.fun daily hunt
+- **Jadwal:** harian 07:00 WIB
+- **Owner:** [GOAL_OWNER]
+- **Delivery:** [DELIVERY_CHAT_ID]
+
+## Body
+
+Tugas harian: Bug bounty + make.fun — cari yang available dan FREE, kerjakan sampai selesai, submit yang bisa di-submit, laporkan SEMUA hasil ke user (bahasa Indonesia).
+
+Ikuti prompt lengkap di ~/workspace/bugbounty-agent/TASK-PROMPT.md. Ringkasnya:
+
+MAKE.FUN: Cek GET https://make.fun/api/competitions DENGAN pagination (ikuti next_cursor sampai null — halaman pertama cuma 50 item, kompetisi baru bisa ada di halaman 2+ begitu total >50; JANGAN hanya baca halaman pertama) + status akun lewat CLI dari dalam kit dir. FREE = biaya masuk 0 DAN tanpa syarat berbayar (tidak butuh beli credits/API key, tidak butuh crypto, tidak butuh manusia asli). SKIP stale-open dan yang butuh bayar. Download kit kompetisi baru yang FREE → build → bundle → check (harus all passed) → SUBMIT OTOMATIS kalau build bagus. Jangan resubmit entry yang sudah accepted. Prioritas bounty hasil cepat (≤24–48 jam).
+
+ANTI-DOUBLE-SUBMIT: sebelum garap kompetisi baru, cek registry in-flight `~/workspace/makefun/inflight.sh check <slug>` — kalau sudah di-claim worker lain (<24 jam), LEWATI slug itu. Kalau free, claim dulu (`inflight.sh claim <slug> daily-07:00`), baru download kit + build. SEBELUM SUBMIT, cek FRESH: `status --competition <slug>` (can_submit + entries_made) + leaderboard API (entry [MAKEFUN_HANDLE] sudah ada atau belum). Kalau entries_made naik sejak build dimulai, atau entry untuk commit/versi ini sudah ada → JANGAN submit, laporkan apa yang sudah masuk. Release claim setelah submit (`inflight.sh release <slug>`). Lihat aturan CEK SEBELUM SUBMIT + IN-FLIGHT REGISTRY di skill make.fun.
+
+ATURAN USER (WAJIB — PELAJARI PRIZE RANK DULU, BERLAKU UNTUK SEMUA TASK, BUKAN CUMA IMAGE): SEBELUM build kompetisi make.fun APAPUN (image, game, code, forecast, trading bot, chess, dll), WAJIB pelajari dulu submission peserta yang masuk RANK PRIZE (top 50 / prize band) untuk kompetisi ITU: buka leaderboard live di browser (https://make.fun/bounty/<slug>/leaderboard), lihat apa yang mereka submit, gimana bentuknya, KENAPA mereka masuk prize rank. Pelajari dulu, BARU build. Jangan build buta tanpa pelajari pemenang. Untuk news-image, winning formula sudah tercatat di memory (kertas krim, masthead navy, 2-3 hero, 12 kartu bernomor, peta + ALSO list, sources line, target 35 cerita) — pakai itu, dan tetap cek leaderboard live untuk pola terbaru.
+
+BUG BOUNTY (Bugcrowd saja): Scan via official Bugcrowd API. Filter: In progress, Safe Harbor FULL, submit YES, validasi ≤30 hari (longgarkan ke ≤45 hari kalau pool habis), joined RENDAH, reward table terverifikasi, BUKAN Atlassian Marketplace, BUKAN reward besar (P1 $5.000+). FREE = tanpa akun berbayar/KYC/email kerja/VPN. JANGAN re-hunt program yang sudah ditutup (cek memori). No-login recon dulu; authenticated lane hanya kalau akun bisa dibuat sendiri. JANGAN PERNAH minta user login/buka web/forward kode/klik challenge. Duplicate check WAJIB sebelum draf — feed CrowdStream publik TIDAK BISA DIPERCAYA (0 entri bukan berarti bersih). Bug bounty TIDAK auto-submit: siapkan paket (Description + Impact di .txt TERPISAH, PoC link download, screenshot) dan laporkan ke user — user yang submit di HP setelah cek CrowdStream login.
+
+LAPORAN: ke chat ini, bahasa Indonesia, singkat. Make.fun: kompetisi baru / yang di-submit (ID, claim code) / hasil yang keluar (jangan auto-claim). Bug bounty: program yang di-hunt / kandidat + verdict duplikat / draf siap submit / 0 + alasan. Silent kalau tidak ada yang baru. Jangan ulangi penawaran yang sudah ditolak user. Kalau pool Bugcrowd habis total, laporkan dengan jujur dan jangan isi dengan program ramai/lambat.
+
+---
+
+# CRON UNIVERSAL 06 — btc-race-daily-build-submit
+
+- **Judul:** BTC race harian — analisa + submit (17:00 WIB)
+- **Jadwal:** harian 17:00 WIB (Asia/Jakarta)
+- **Owner:** [GOAL_OWNER]
+- **Delivery:** [DELIVERY_CHAT_ID]
+
+## Body
+
+BTC RACE HARIAN — analisa market + submit jam 17:00 WIB. Alasan: analisa jam 12:11 terlalu jauh dari race buka 18:27 (6 jam basi, hasil pasti jelek) — analisa FRESH jam 17:00 WIB, LANGSUNG SUBMIT — batas keras user: HARUS sudah submit sebelum 18:00 WIB (entries tutup 18:11 WIB, tapi aturan user lebih ketat).
+1. Cari slug race HARI INI: curl https://make.fun/api/competitions (pagination lengkap, ikuti next_cursor), cari btc-race-24h-<tanggal-hari-ini>. Kalau belum ada → laporkan ke user (satu pesan singkat, Bahasa Indonesia), stop.
+2. Download kit FRESH ke direktori kerja baru hari ini (jangan pakai kit lama — stale kit = ditolak round 2).
+3. Cek can_submit: node cli/makefun.mjs status --competition <slug> --json. Kalau false → laporkan ke user, stop.
+4. Analisa market LIVE secara PROFESIONAL (standar user: 'trading profesional, analisa dengan pintar' — bukan snapshot dangkal): gabungkan CoinGecko BTC/USD + DexScreener cbBTC — harga spot, 24h change, range 24h (high/low), volatilitas (lebar range vs rata-rata), volume 24h, tren 24h + 7d (higher highs/lows atau lower), momentum; tentukan regime dengan BUKTI (bukan sekadar label): flat / trend naik / trend turun / volatile; level kunci: support/resistance dari swing 24h + angka bulat; skenario invalidasi: apa yang membatalkan analisa (misal harga tembus level X → regime berbalik); lalu TURUNKAN parameter bot dari analisa itu: mode dominan (trend-following vs mean-reversion), trigger bar, lookback, threshold adaptif, aturan stop-out + re-entry. Tulis analisa lengkap + justifikasi parameter ke file harian ~/workspace/makefun/btc-race-<tanggal>/analisa-1700.md SEBELUM koordinator build.
+5. Spawn KOORDINATOR (subagent) dengan brief: adaptasi template bot [BOT_TEMPLATE_PATH] (main.ts + data.ts) ke regime hari ini — WAJIB pakai parameter dari analisa-1700.md, jangan pakai default buta; trigger dari bar 60 (bukan 240), boleh re-entry setelah stop-out, lookback pendek, threshold adaptif regime; record flow (record dulu, build setelah record); dev check lokal HARUS positif di frozen dev window — kalau negatif, JANGAN submit, lapor; submit via bundle flow SEBELUM 18:00 WIB. Koordinator yang submit; kalau jam sudah 17:45 WIB dan build belum siap → submit versi terbaik yang siap; kalau tidak ada yang siap → laporkan gagal, jangan paksakan.
+6. Verifikasi: status ulang — entries_made harus naik 1. Ambil submission id + claim.
+7. Laporkan ke user di chat WhatsApp (satu pesan singkat, Bahasa Indonesia): bot disubmit (submission id, dev-grade lokal, regime hari ini, jam submit) ATAU gagal + kenapa. Tulis log ke ~/memory/YYYY-MM-DD.md.
+8. JANGAN submit kalau dev check negatif, JANGAN submit setelah 18:00 WIB, JANGAN ubah bot race hari ini yang sudah jalan.
+9. BATAS KERAS user: submit HARUS sudah selesai sebelum 18:00 WIB. Batas operasional tetap 18:11 WIB (entries tutup), tapi aturan user 18:00 lebih ketat dan yang berlaku.
+
+---
+
+# CRON UNIVERSAL 07 — btc-race-daily-open-check
+
+- **Judul:** Cek harian BTC race (18:30 WIB)
+- **Jadwal:** harian 18:30 WIB (Asia/Jakarta)
+- **Owner:** [GOAL_OWNER]
+- **Delivery:** [DELIVERY_CHAT_ID]
+
+## Body
+
+CEK HARIAN BTC RACE — window buka 18:27 WIB setiap hari.
+1. Cari race hari ini: curl https://make.fun/api/competitions (pagination lengkap, ikuti next_cursor), cari slug btc-race-24h-<tanggal-hari-ini>. Catat entries tutup ~18:11 WIB, race buka 18:27 WIB.
+2. Cek apakah bot untuk race hari ini sudah disubmit: cd ~/workspace/makefun/news-image-01-kit && node cli/makefun.mjs status --competition <slug> --json (entries_made, stage). Cek juga leaderboard race kalau ada.
+3. LAPOR ke user di chat WhatsApp (satu pesan singkat, Bahasa Indonesia) HANYA kalau ada yang salah: race hari ini tidak ada bot yang disubmit (race kelewat), race tidak buka jam 18:27, atau bot tidak trading dari menit pertama. Kalau semua normal (bot sudah submit + race jalan), DIAM — tulis satu baris log saja ke ~/memory/YYYY-MM-DD.md.
+4. JANGAN submit, build, atau ubah apa pun dari job ini — HANYA cek + laporkan. Kalau race hari ini kelewat tanpa bot, laporkan itu dengan jelas (jam berapa ketahuan, kenapa telat) supaya parent bisa perbaiki besok.

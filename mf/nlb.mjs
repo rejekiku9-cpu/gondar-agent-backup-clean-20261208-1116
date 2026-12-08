@@ -1,0 +1,10 @@
+import { readFileSync } from 'node:fs';
+const O='https://make.fun';
+const K=JSON.parse(readFileSync('/root/.makefun/credentials','utf8')).keys[O].key;
+const H={'x-api-key':K};
+const r=await fetch(`${O}/api/competitions/nonogram-solver-01-run-20261202/leaderboard`,{headers:H});
+const j=await r.json();
+const rows=j.leaderboard||j.entries||[];
+console.log('n',rows.length,'topkeys',Object.keys(j));
+for(const e of rows.slice(0,6)) console.log(e.rank,e.handle,JSON.stringify(e.values),e.score);
+for(const e of rows) if(e.handle==='srirejeki') console.log('ME',e.rank,JSON.stringify(e.values),e.title);

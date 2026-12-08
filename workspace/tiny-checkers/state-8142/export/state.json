@@ -1,0 +1,62 @@
+{
+  "schema": "tiny-engine/checkers-state/v2",
+  "house_trial_seed": "1111111111111111111111111111111111111111111111111111111111111111",
+  "stop": "futility",
+  "games": [
+    {
+      "game": 1,
+      "level": 5,
+      "opponent": "depth-8",
+      "colour": "black",
+      "ballot": "10-14-22-17-11-15",
+      "start_position": "bbbbbbbbbbbb........wwwwwwwwwwww b 0",
+      "moves": [
+        "e3f4",
+        "f6g5",
+        "c3d4",
+        "g5e3",
+        "d2f4",
+        "g7f6"
+      ],
+      "result": "white",
+      "outcome": "loss",
+      "reason": "abandoned"
+    },
+    {
+      "game": 2,
+      "level": 2,
+      "opponent": "depth-2",
+      "colour": "white",
+      "ballot": "09-13-23-18-11-15",
+      "start_position": "bbbbbbbbbbbb........wwwwwwwwwwww b 0",
+      "moves": [],
+      "result": "black",
+      "outcome": "loss",
+      "reason": "unplayed"
+    },
+    {
+      "game": 3,
+      "level": 1,
+      "opponent": "depth-1",
+      "colour": "black",
+      "ballot": "09-13-24-19-11-16",
+      "start_position": "bbbbbbbbbbbb........wwwwwwwwwwww b 0",
+      "moves": [],
+      "result": "white",
+      "outcome": "loss",
+      "reason": "unplayed"
+    },
+    {
+      "game": 4,
+      "level": 0,
+      "opponent": "random",
+      "colour": "white",
+      "ballot": "10-14-24-19-07-10",
+      "start_position": "bbbbbbbbbbbb........wwwwwwwwwwww b 0",
+      "moves": [],
+      "result": "black",
+      "outcome": "loss",
+      "reason": "unplayed"
+    }
+  ]
+}

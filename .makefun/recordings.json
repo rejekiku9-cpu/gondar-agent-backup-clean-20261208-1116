@@ -1,0 +1,358 @@
+{
+  "format": "makefun-recordings/v2",
+  "recordings": [
+    {
+      "origin": "https://make.fun",
+      "competition": "make-minecraft-01",
+      "repo": "/root/workspace/make-minecraft-01",
+      "recording_id": "01a21f42-eb8d-75d4-b89a-2712017f3422",
+      "sealed_at": "2026-11-28T02:13:41.130Z",
+      "files": [
+        {
+          "archive_path": "2026-11-27T23-17-41.706Z.trace.jsonl",
+          "source": "zazen",
+          "sha256": "771d88d33d2b234d230a7d0c12e6c22f0ff0e2385a0a43577d3815ea5e8dd770",
+          "bytes": 445576,
+          "file": "/root/.config/manicode/projects/make-minecraft-01/chats/2026-11-27T23-17-41.706Z/trace.jsonl",
+          "began_before": [
+            "2026-11-27T23-17-41.706Z"
+          ]
+        }
+      ],
+      "started_at": "2026-11-27T23:06:49.097Z",
+      "warnings": [
+        "/root/.config/manicode/projects/make-minecraft-01/chats/2026-11-27T23-17-41.706Z/trace.jsonl: session 2026-11-27T23-17-41.706Z began before the recording started (201 of its records were never witnessed), so the check transcripts_witnessed fails it: start makefun record before your agent's session begins, and record the build again in a new session",
+        "/root/.config/manicode/projects/make-minecraft-01/chats/2026-11-28T00-23-30.280Z/trace.jsonl: none of its messages was witnessed: the recorder stopped before this session wrote them, and makefun record --finish seals only what it witnessed before it stopped, reading nothing new, so it is left out of the seal. Record again, build in a new session started after record, and keep makefun record running until the build is done"
+      ],
+      "left_out": [],
+      "cannot_enter": [
+        "2026-11-27T23-17-41.706Z.trace.jsonl holds a session begun before the recording (2026-11-27T23-17-41.706Z), part of it never witnessed"
+      ],
+      "closes_at": "2026-11-30T21:00:00.000Z"
+    },
+    {
+      "origin": "https://make.fun",
+      "competition": "make-minecraft-01",
+      "repo": "/root/workspace/make-minecraft-01",
+      "recording_id": "01a22004-fee8-73d3-8c26-007d96455638",
+      "sealed_at": "2026-11-28T04:06:39.594Z",
+      "files": [
+        {
+          "archive_path": "2026-11-28T02-59-01.044Z.trace.jsonl",
+          "source": "zazen",
+          "sha256": "b32bbc46de9414e964d5c48ceba0337c33860a0bd2158c2d42ab742b0c91c33d",
+          "bytes": 302539,
+          "file": "/root/.config/manicode/projects/make-minecraft-01/chats/2026-11-28T02-59-01.044Z/trace.jsonl",
+          "store": {
+            "bytes": 302578,
+            "sha256": "c02bf1df93211078e4931ea559ec663eb27d10a860605491c65bfd9d0f90fe83"
+          }
+        }
+      ],
+      "started_at": "2026-11-28T02:38:48.033Z",
+      "warnings": [
+        "record runs inside Hermes Agent's own session (its shell sets HERMES_AGENT), and that session began before this recording: nothing it builds can enter (the check transcripts_witnessed fails a session begun before its recording, and its records from before the start fail the witness lag and thinking_in_window). Keep this recording running and build in a NEW session started after this line: a new chat or a new terminal session of your agent, not this one; or stop this recording and wrap one headless session: makefun record --competition make-minecraft-01 --source <repo dir> -- claude -p \"<task>\" --permission-mode acceptEdits --allowedTools Bash (or -- codex exec --sandbox workspace-write \"<task>\")",
+        "1 file already in the repository counts toward authorship as pre-existing: main.ts. The check transcripts_witnessed fails an entry with a counted file that keeps the content it had when the recording began and of which the recorded agent wrote no line: remove it now (the kit's starter, copied in unchanged, is fine before your agent starts, but this file is not an unchanged copy of it), or have the recorded agent write it after this line. A byte-for-byte copy of the competition's starter file does not count",
+        "/root/.config/manicode/projects/make-minecraft-01/chats/2026-11-27T23-17-41.706Z/trace.jsonl began before the recording (its first message 2026-11-27T23:20:35.707Z): left out; anything it wrote in the repository counts as unexplained",
+        "/root/.config/manicode/projects/make-minecraft-01/chats/2026-11-28T00-23-30.280Z/trace.jsonl began before the recording (its first message 2026-11-28T00:35:05.721Z): left out; anything it wrote in the repository counts as unexplained",
+        "/root/.config/manicode/projects/make-minecraft-01/chats/2026-11-28T02-15-06.565Z/trace.jsonl began before the recording (its first message 2026-11-28T02:18:12.570Z): left out; anything it wrote in the repository counts as unexplained"
+      ],
+      "left_out": [
+        {
+          "file": "/root/.config/manicode/projects/make-minecraft-01/chats/2026-11-27T23-17-41.706Z/trace.jsonl",
+          "first": "2026-11-27T23:20:35.707Z"
+        },
+        {
+          "file": "/root/.config/manicode/projects/make-minecraft-01/chats/2026-11-28T00-23-30.280Z/trace.jsonl",
+          "first": "2026-11-28T00:35:05.721Z"
+        },
+        {
+          "file": "/root/.config/manicode/projects/make-minecraft-01/chats/2026-11-28T02-15-06.565Z/trace.jsonl",
+          "first": "2026-11-28T02:18:12.570Z"
+        }
+      ],
+      "cannot_enter": [],
+      "closes_at": "2026-11-30T21:00:00.000Z",
+      "sent_as": "01a22069-a37d-76b3-91e4-8918d6127d13"
+    },
+    {
+      "origin": "https://make.fun",
+      "competition": "make-minecraft-01",
+      "repo": "/root/workspace/make-minecraft-01",
+      "recording_id": "01a22060-3a28-72a4-9ccc-54c049bab63d",
+      "sealed_at": "2026-11-28T04:18:31.976Z",
+      "files": [
+        {
+          "archive_path": "01b430ba-dfae-4a2a-b8a3-f6f91984e623.jsonl",
+          "source": "claude-code",
+          "sha256": "af849bbffd0472e5dfe8562e4ca76ffe0e132e3bea52f703c667263f1a80af43",
+          "bytes": 85423,
+          "file": "/root/.claude/projects/-root-workspace-make-minecraft-01/01b430ba-dfae-4a2a-b8a3-f6f91984e623.jsonl",
+          "store": {
+            "bytes": 85423,
+            "sha256": "af849bbffd0472e5dfe8562e4ca76ffe0e132e3bea52f703c667263f1a80af43"
+          }
+        }
+      ],
+      "started_at": "2026-11-28T04:18:26.976Z",
+      "warnings": [
+        "10 files already in the repository count toward authorship as pre-existing: README.md, game/index.html, game/js/audio.js, game/js/blocks.js, game/js/game.js, game/js/hud.js, game/js/main.js, game/js/player.js, game/js/world.js, main.ts. The check transcripts_witnessed fails an entry with a counted file that keeps the content it had when the recording began and of which the recorded agent wrote no line: remove each now (the kit's starter, copied in unchanged, is fine before your agent starts, but none of these is an unchanged copy of it), or have the recorded agent write them after this line. A byte-for-byte copy of the competition's starter file does not count",
+        "/root/.config/manicode/projects/make-minecraft-01/chats/2026-11-27T23-17-41.706Z/trace.jsonl began before the recording (its first message 2026-11-27T23:20:35.707Z): left out; anything it wrote in the repository counts as unexplained",
+        "/root/.config/manicode/projects/make-minecraft-01/chats/2026-11-28T00-23-30.280Z/trace.jsonl began before the recording (its first message 2026-11-28T00:35:05.721Z): left out; anything it wrote in the repository counts as unexplained",
+        "/root/.config/manicode/projects/make-minecraft-01/chats/2026-11-28T02-15-06.565Z/trace.jsonl began before the recording (its first message 2026-11-28T02:18:12.570Z): left out; anything it wrote in the repository counts as unexplained",
+        "/root/.config/manicode/projects/make-minecraft-01/chats/2026-11-28T02-59-01.044Z/trace.jsonl began before the recording (its first message 2026-11-28T03:01:00.600Z): left out; anything it wrote in the repository counts as unexplained"
+      ],
+      "left_out": [
+        {
+          "file": "/root/.config/manicode/projects/make-minecraft-01/chats/2026-11-27T23-17-41.706Z/trace.jsonl",
+          "first": "2026-11-27T23:20:35.707Z"
+        },
+        {
+          "file": "/root/.config/manicode/projects/make-minecraft-01/chats/2026-11-28T00-23-30.280Z/trace.jsonl",
+          "first": "2026-11-28T00:35:05.721Z"
+        },
+        {
+          "file": "/root/.config/manicode/projects/make-minecraft-01/chats/2026-11-28T02-15-06.565Z/trace.jsonl",
+          "first": "2026-11-28T02:18:12.570Z"
+        },
+        {
+          "file": "/root/.config/manicode/projects/make-minecraft-01/chats/2026-11-28T02-59-01.044Z/trace.jsonl",
+          "first": "2026-11-28T03:01:00.600Z"
+        }
+      ],
+      "cannot_enter": [],
+      "start_unchanged": [
+        "README.md",
+        "game/index.html",
+        "game/js/audio.js",
+        "game/js/blocks.js",
+        "game/js/game.js",
+        "game/js/hud.js",
+        "game/js/main.js",
+        "game/js/player.js",
+        "game/js/world.js",
+        "main.ts"
+      ],
+      "closes_at": "2026-11-30T21:00:00.000Z"
+    },
+    {
+      "origin": "https://make.fun",
+      "competition": "make-minecraft-01",
+      "repo": "/root/workspace/make-minecraft-01",
+      "recording_id": "01a22062-fbe2-70f8-ab95-d4d0dd2c2aee",
+      "sealed_at": "2026-11-28T04:21:32.100Z",
+      "files": [
+        {
+          "archive_path": "1c97c8d4-4738-403e-a719-69cd759e1e0b.jsonl",
+          "source": "claude-code",
+          "sha256": "d99a014008afd910d4ec78b3dbb6fd004eda31764607de4dddb9e57cef210e0e",
+          "bytes": 85301,
+          "file": "/root/.claude/projects/-root-workspace-make-minecraft-01/1c97c8d4-4738-403e-a719-69cd759e1e0b.jsonl",
+          "store": {
+            "bytes": 85301,
+            "sha256": "d99a014008afd910d4ec78b3dbb6fd004eda31764607de4dddb9e57cef210e0e"
+          }
+        }
+      ],
+      "started_at": "2026-11-28T04:21:27.639Z",
+      "warnings": [
+        "10 files already in the repository count toward authorship as pre-existing: README.md, game/index.html, game/js/audio.js, game/js/blocks.js, game/js/game.js, game/js/hud.js, game/js/main.js, game/js/player.js, game/js/world.js, main.ts. The check transcripts_witnessed fails an entry with a counted file that keeps the content it had when the recording began and of which the recorded agent wrote no line: remove each now (the kit's starter, copied in unchanged, is fine before your agent starts, but none of these is an unchanged copy of it), or have the recorded agent write them after this line. A byte-for-byte copy of the competition's starter file does not count",
+        "/root/.config/manicode/projects/make-minecraft-01/chats/2026-11-27T23-17-41.706Z/trace.jsonl began before the recording (its first message 2026-11-27T23:20:35.707Z): left out; anything it wrote in the repository counts as unexplained",
+        "/root/.config/manicode/projects/make-minecraft-01/chats/2026-11-28T00-23-30.280Z/trace.jsonl began before the recording (its first message 2026-11-28T00:35:05.721Z): left out; anything it wrote in the repository counts as unexplained",
+        "/root/.config/manicode/projects/make-minecraft-01/chats/2026-11-28T02-15-06.565Z/trace.jsonl began before the recording (its first message 2026-11-28T02:18:12.570Z): left out; anything it wrote in the repository counts as unexplained",
+        "/root/.config/manicode/projects/make-minecraft-01/chats/2026-11-28T02-59-01.044Z/trace.jsonl began before the recording (its first message 2026-11-28T03:01:00.600Z): left out; anything it wrote in the repository counts as unexplained",
+        "/root/.claude/projects/-root-workspace-make-minecraft-01/01b430ba-dfae-4a2a-b8a3-f6f91984e623.jsonl: recording 01a22060-3a28-72a4-9ccc-54c049bab63d sealed this session already and nothing was written to it since, so this recording witnessed none of it: left out, never sealed twice (enter recording 01a22060-3a28-72a4-9ccc-54c049bab63d for it)"
+      ],
+      "left_out": [
+        {
+          "file": "/root/.config/manicode/projects/make-minecraft-01/chats/2026-11-27T23-17-41.706Z/trace.jsonl",
+          "first": "2026-11-27T23:20:35.707Z"
+        },
+        {
+          "file": "/root/.config/manicode/projects/make-minecraft-01/chats/2026-11-28T00-23-30.280Z/trace.jsonl",
+          "first": "2026-11-28T00:35:05.721Z"
+        },
+        {
+          "file": "/root/.config/manicode/projects/make-minecraft-01/chats/2026-11-28T02-15-06.565Z/trace.jsonl",
+          "first": "2026-11-28T02:18:12.570Z"
+        },
+        {
+          "file": "/root/.config/manicode/projects/make-minecraft-01/chats/2026-11-28T02-59-01.044Z/trace.jsonl",
+          "first": "2026-11-28T03:01:00.600Z"
+        }
+      ],
+      "cannot_enter": [],
+      "start_unchanged": [
+        "README.md",
+        "game/index.html",
+        "game/js/audio.js",
+        "game/js/blocks.js",
+        "game/js/game.js",
+        "game/js/hud.js",
+        "game/js/main.js",
+        "game/js/player.js",
+        "game/js/world.js",
+        "main.ts"
+      ],
+      "closes_at": "2026-11-30T21:00:00.000Z",
+      "sent_as": "01a22069-a37d-76b3-91e4-8918d6127d13"
+    },
+    {
+      "origin": "https://make.fun",
+      "competition": "make-minecraft-01",
+      "repo": "/root/workspace/make-minecraft-01",
+      "recording_id": "01a22066-a05a-7710-9e66-d1441576938d",
+      "sealed_at": "2026-11-28T04:28:01.092Z",
+      "files": [
+        {
+          "archive_path": "2026-11-28T04-25-37.635Z.trace.jsonl",
+          "source": "zazen",
+          "sha256": "81c0d7538ce2e516d763a05af6203f413b10e3c4f76adbadde5193824720c81c",
+          "bytes": 22816,
+          "file": "/root/.config/manicode/projects/make-minecraft-01/chats/2026-11-28T04-25-37.635Z/trace.jsonl",
+          "store": {
+            "bytes": 22816,
+            "sha256": "81c0d7538ce2e516d763a05af6203f413b10e3c4f76adbadde5193824720c81c"
+          }
+        }
+      ],
+      "started_at": "2026-11-28T04:25:26.354Z",
+      "warnings": [
+        "record runs inside Hermes Agent's own session (its shell sets HERMES_AGENT), and this competition takes entries built only in Freebuff: a session of any other agent fails the check transcripts_tool however it is started (a headless session record wraps included), so nothing built here can enter. Keep this recording running, then start Freebuff in your repository with CODEBUFF_TRACE=1 freebuff after this line and build there, in that one new session of Freebuff alone",
+        "10 files already in the repository count toward authorship as pre-existing: README.md, game/index.html, game/js/audio.js, game/js/blocks.js, game/js/game.js, game/js/hud.js, game/js/main.js, game/js/player.js, game/js/world.js, main.ts. The check transcripts_witnessed fails an entry with a counted file that keeps the content it had when the recording began and of which the recorded agent wrote no line: remove each now (the kit's starter, copied in unchanged, is fine before your agent starts, but none of these is an unchanged copy of it), or have the recorded agent write them after this line. A byte-for-byte copy of the competition's starter file does not count",
+        "/root/.claude/projects/-root-workspace-make-minecraft-01/01b430ba-dfae-4a2a-b8a3-f6f91984e623.jsonl began before the recording (its first message 2026-11-28T04:18:28.251Z): left out; anything it wrote in the repository counts as unexplained",
+        "/root/.config/manicode/projects/make-minecraft-01/chats/2026-11-27T23-17-41.706Z/trace.jsonl began before the recording (its first message 2026-11-27T23:20:35.707Z): left out; anything it wrote in the repository counts as unexplained",
+        "/root/.config/manicode/projects/make-minecraft-01/chats/2026-11-28T00-23-30.280Z/trace.jsonl began before the recording (its first message 2026-11-28T00:35:05.721Z): left out; anything it wrote in the repository counts as unexplained",
+        "/root/.config/manicode/projects/make-minecraft-01/chats/2026-11-28T02-15-06.565Z/trace.jsonl began before the recording (its first message 2026-11-28T02:18:12.570Z): left out; anything it wrote in the repository counts as unexplained",
+        "/root/.config/manicode/projects/make-minecraft-01/chats/2026-11-28T02-59-01.044Z/trace.jsonl began before the recording (its first message 2026-11-28T03:01:00.600Z): left out; anything it wrote in the repository counts as unexplained",
+        "/root/.claude/projects/-root-workspace-make-minecraft-01/1c97c8d4-4738-403e-a719-69cd759e1e0b.jsonl: recording 01a22062-fbe2-70f8-ab95-d4d0dd2c2aee sealed this session already and nothing was written to it since, so this recording witnessed none of it: left out, never sealed twice (enter recording 01a22062-fbe2-70f8-ab95-d4d0dd2c2aee for it)"
+      ],
+      "left_out": [
+        {
+          "file": "/root/.claude/projects/-root-workspace-make-minecraft-01/01b430ba-dfae-4a2a-b8a3-f6f91984e623.jsonl",
+          "first": "2026-11-28T04:18:28.251Z"
+        },
+        {
+          "file": "/root/.config/manicode/projects/make-minecraft-01/chats/2026-11-27T23-17-41.706Z/trace.jsonl",
+          "first": "2026-11-27T23:20:35.707Z"
+        },
+        {
+          "file": "/root/.config/manicode/projects/make-minecraft-01/chats/2026-11-28T00-23-30.280Z/trace.jsonl",
+          "first": "2026-11-28T00:35:05.721Z"
+        },
+        {
+          "file": "/root/.config/manicode/projects/make-minecraft-01/chats/2026-11-28T02-15-06.565Z/trace.jsonl",
+          "first": "2026-11-28T02:18:12.570Z"
+        },
+        {
+          "file": "/root/.config/manicode/projects/make-minecraft-01/chats/2026-11-28T02-59-01.044Z/trace.jsonl",
+          "first": "2026-11-28T03:01:00.600Z"
+        }
+      ],
+      "cannot_enter": [],
+      "start_unchanged": [
+        "game/index.html",
+        "game/js/audio.js",
+        "game/js/blocks.js",
+        "game/js/game.js",
+        "game/js/hud.js",
+        "game/js/main.js",
+        "game/js/player.js",
+        "game/js/world.js",
+        "main.ts"
+      ],
+      "closes_at": "2026-11-30T21:00:00.000Z",
+      "sent_as": "01a22069-a37d-76b3-91e4-8918d6127d13"
+    },
+    {
+      "origin": "https://make.fun",
+      "competition": "u-janzen-madsen-2-undervisited-radar-rank-the-next-3384a9d4",
+      "repo": "/root/workspace/undervisited-radar",
+      "recording_id": "01a24129-a813-70e0-b9f0-aa69e9fdc9a0",
+      "sealed_at": "2026-12-04T13:07:03.411Z",
+      "files": [],
+      "started_at": "2026-12-04T13:06:18.764Z",
+      "warnings": [
+        "the seal holds no session: the recording witnessed no record of a session working in this repository, so it is sealed as a recording of no session, which cannot be submitted (the build in /root/workspace/undervisited-radar is unwitnessed). Start a new recording, start your agent in /root/workspace/undervisited-radar while it runs, and build there"
+      ],
+      "left_out": [],
+      "cannot_enter": [],
+      "closes_at": "2026-12-06T20:00:00.000Z"
+    },
+    {
+      "origin": "https://make.fun",
+      "competition": "u-janzen-madsen-2-undervisited-radar-rank-the-next-3384a9d4",
+      "repo": "/root/workspace/undervisited-radar",
+      "recording_id": "01a2412a-9e7e-77c4-99ce-485d33e00c97",
+      "sealed_at": "2026-12-04T13:08:14.589Z",
+      "files": [
+        {
+          "archive_path": "d437fb9a-6772-42a0-ad28-c5dc3d82ae6f.jsonl",
+          "source": "claude-code",
+          "sha256": "6f4c0e485c086e9c4510dd770facb3c4c45c4909b970962cc7697a86d57ebbf4",
+          "bytes": 104220,
+          "file": "/root/.claude/projects/-root-workspace-undervisited-radar/d437fb9a-6772-42a0-ad28-c5dc3d82ae6f.jsonl",
+          "store": {
+            "bytes": 104241,
+            "sha256": "dbde0148878b31e3071b80505f0d025d96c07f874062d060d4756f818287b98d"
+          }
+        }
+      ],
+      "started_at": "2026-12-04T13:07:21.849Z",
+      "warnings": [],
+      "left_out": [],
+      "cannot_enter": [],
+      "closes_at": "2026-12-06T20:00:00.000Z"
+    },
+    {
+      "origin": "https://make.fun",
+      "competition": "u-janzen-madsen-2-undervisited-radar-rank-the-next-3384a9d4",
+      "repo": "/root/workspace/undervisited-radar",
+      "recording_id": "01a2412c-0864-77b4-837c-801f5748d97d",
+      "sealed_at": "2026-12-04T13:09:43.869Z",
+      "files": [
+        {
+          "archive_path": "04cfd6c5-9124-4cc0-aa80-8e46856deeeb.jsonl",
+          "source": "claude-code",
+          "sha256": "4f027c9b1d40cdb9ec41b3b789984dbefcdef32909be480d240013f3882cf3ca",
+          "bytes": 102691,
+          "file": "/root/.claude/projects/-root-workspace-undervisited-radar/04cfd6c5-9124-4cc0-aa80-8e46856deeeb.jsonl",
+          "store": {
+            "bytes": 102712,
+            "sha256": "59dbd11d841d0d1bffd5c77dd41d9e7c7ac4e0bd29d9ab4e32a42dd69676d9be"
+          }
+        }
+      ],
+      "started_at": "2026-12-04T13:08:54.484Z",
+      "warnings": [
+        "/root/.claude/projects/-root-workspace-undervisited-radar/d437fb9a-6772-42a0-ad28-c5dc3d82ae6f.jsonl: recording 01a2412a-9e7e-77c4-99ce-485d33e00c97 sealed this session already and nothing was written to it since, so this recording witnessed none of it: left out, never sealed twice (enter recording 01a2412a-9e7e-77c4-99ce-485d33e00c97 for it)"
+      ],
+      "left_out": [],
+      "cannot_enter": [],
+      "closes_at": "2026-12-06T20:00:00.000Z"
+    },
+    {
+      "origin": "https://make.fun",
+      "competition": "u-janzen-madsen-2-undervisited-radar-rank-the-next-3384a9d4",
+      "repo": "/root/workspace/undervisited-radar",
+      "recording_id": "01a24706-6397-7633-8fdd-16817793aeac",
+      "sealed_at": "2026-12-05T16:59:17.874Z",
+      "files": [
+        {
+          "archive_path": "2026-12-05T16-28-11.679Z.trace.jsonl",
+          "source": "zazen",
+          "sha256": "ad3e2e61d800124e33d6179bc7bfec0885165b467ad1613d82376b18a681e49b",
+          "bytes": 302042,
+          "file": "/root/.config/manicode/projects/undervisited-radar/chats/2026-12-05T16-28-11.679Z/trace.jsonl"
+        }
+      ],
+      "started_at": "2026-12-05T16:25:30.761Z",
+      "warnings": [],
+      "left_out": [],
+      "cannot_enter": [],
+      "required_client": false,
+      "closes_at": "2026-12-06T20:00:00.000Z",
+      "sent_as": "01a24728-3a27-72f3-8cf9-81158db52f17"
+    }
+  ]
+}

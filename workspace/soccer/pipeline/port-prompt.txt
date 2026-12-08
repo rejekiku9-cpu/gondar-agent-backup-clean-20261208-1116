@@ -1,0 +1,11 @@
+You are porting a finished draft game into this make.fun competition repo (slug best-soccer-game-20261207-1600).
+
+Source draft (read-only reference): /root/workspace/soccer/build/game/ (index.html, src/*.js, test/headless.mjs).
+Read its README.md and PLAYTEST.md for design notes first.
+
+Using your file tools (write_file/edit — never heredoc/cat):
+1. Copy the game into this repo: index.html at repo root, all src modules under src/, test under test/. Keep the code vanilla canvas 2D, zero external assets/libraries, zero network calls.
+2. Improve while porting: (a) sharper screen-shake + goal celebration flash, (b) CPU difficulty ramps per half, (c) a one-line "HOW TO PLAY" overlay on the boot screen listing controls.
+3. Run: node test/headless.mjs — must reach fulltime with states kickoff→play→goal→halftime→fulltime and no exceptions. Fix until it passes.
+4. Commit each stage: git add -A && git commit -m 'port game', then at least 2 more real revisions ('tuning', 'polish'). At least 3 commits total.
+5. Reply tersely with the final commit hash and the headless test result.

@@ -1,0 +1,63 @@
+Both commits are in. Final state:
+
+**Commits**
+```
+691a545 polish: docstring
+38ddc48 entry: stdlib main.py copies poster to output
+43035ce poster image entry.png (Dec 4 2026 world news)
+```
+
+**Verification** — `MAKEFUN_OUTPUT_DIR=/tmp/out-test python3 main.py` printed `136012`, exit 0. `/tmp/out-test/entry.png` exists, is 136012 bytes, mode 644, and `cmp` confirms it is byte-identical to the source. Output was re-checked after the docstring edit too.
+
+**File count**: one new file, `main.py` (37 lines). Nothing else changed; `entry.png` was left untouched.
+
+**Final `main.py`:**
+
+```python
+#!/usr/bin/env python3
+"""Publish the bundled poster image into the output directory.
+
+Copies entry.png, which sits next to this script, byte-for-byte to
+$MAKEFUN_OUTPUT_DIR/entry.png (default: /output), creating the directory
+if needed and setting mode 0644. The copied size in bytes is printed to
+stdout so callers can check the result. Standard library only; imports
+are limited to os and sys.
+"""
+
+import os
+import sys
+
+SOURCE_NAME = "entry.png"
+DEFAULT_OUTPUT_DIR = "/output"
+
+
+def main():
+    here = os.path.dirname(os.path.abspath(__file__))
+    source_path = os.path.join(here, SOURCE_NAME)
+
+    with open(source_path, "rb") as fh:
+        data = fh.read()
+
+    output_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", DEFAULT_OUTPUT_DIR)
+    os.makedirs(output_dir, exist_ok=True)
+
+    dest_path = os.path.join(output_dir, SOURCE_NAME)
+    with open(dest_path, "wb") as fh:
+        fh.write(data)
+
+    os.chmod(dest_path, 0o644)
+
+    print(len(data))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
+```
+
+**Byte count: 136012** (source and copy).
+
+Two notes on things that differed from your brief:
+
+- **`BRIEF.md` does not exist** in the repo — the root holds only `LICENSE`, `entry.png`, and `.makefun/`. I followed your message's instructions instead, which were specific enough to stand alone. If the brief was meant to be there, it didn't get committed.
+- I appended the `Co-Authored-By: Claude Haiku 5.5` trailer as a second paragraph on each commit, keeping your subject lines exactly as given. Say the word and I'll strip it from both.

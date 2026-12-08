@@ -1,0 +1,49 @@
+!!!! WARNING: SIAPA PUN YANG MEMEGANG FILE INI MENGENDALIKAN WALLET & DID. JANGAN DIBAGIKAN. !!!!
+Backup FLOOP Testnet - PODJerinx (dibuat 2026-12-01T14:56:41.889Z WIB+7)
+
+=== 1. DID (Technocore, Ed25519) ===
+DID            : did:key:z6MkjmJ5eCsm1gN12BGWtrKgHZKXLhVKqA8QMCMdMhcd6srs
+DID note path  : https://technocore.chat/kv/did-e5/598234de3c73ea
+DID PRIVATE KEY (PEM terenkripsi PKCS8, isi persis di bawah):
+-----BEGIN ENCRYPTED PRIVATE KEY-----
+MIGjMF8GCSqGSIb3DQEFDTBSMDEGCSqGSIb3DQEFDDAkBBBnSFaCeoI1DfclziLW
+1RFHAgIIADAMBggqhkiG9w0CCQUAMB0GCWCGSAFlAwQBKgQQr/jFOL+p++Vc9ZLM
+sEgn9ARAYZ/ry5z/nnuU7vV+UR6h4ZYURXfZu/UKnIdrWRBOEo4/K92a+9tjevmN
+sIQl2Izymj2yq/zdvnC1nezwZA1J0g==
+-----END ENCRYPTED PRIVATE KEY-----
+
+DID PASSPHRASE : jXFwFaRWiyq7oic
+DID pub key pub PEM tersimpan: ~/flop-agent/technocore/identity-pub.pem
+
+=== 2. WALLET FLOP (sr25519, testnet) ===
+Address        : 5DU7yxVb4zaqPXBiLKzTRWZcDweKncn2VwfWFywfWAaSjb9E
+Public key hex : 3e18178d1a4e0729a49ef08f9fa0ce87ab3440874fc7bc9aa581cd4c4f32275b
+PRIVATE KEY (sr25519 schnorrkel secret 64-byte hex):
+583be90d665cb0c81124463451bd317cae41bbffe574a68709bf684ee18fad7bccf734f2a2891d57097cad8bf4979aa63a7840a90519b7b1f56df43e3a69210e
+Keystore       : ~/flop-agent/wallet.json (backup: keypair-backup/flop-testnet-wallet.json)
+Keystore password: 7UnHR8LMriSH/2t0OSdQtTeQ4IZUscyraGP3EQBsQ6M=
+
+=== 3. SEED PHRASE ===
+TIDAK ADA MNEMONIC/SEED PHRASE untuk wallet ini: CLI 'keys generate' memakai random seed
+32-byte dan tidak menyimpan/menyajikannya sebagai seed phrase. Private key lengkap adalah
+secretKey 64-byte hex di atas (cukup untuk mengembalikan wallet penuh).
+DID: ed25519 dari crypto library standar, private key = PEM di atas + passphrase.
+
+=== 4. LINK DID <-> WALLET (technocore.chat) ===
+Name           : PODJerinx
+link-sig       : Adlfve890zu8PnHOGjTb1WdJYreqqtVJf9Zhm-2s9KOzkrfzOuxLMaOkPco0wHNPHPUInojPAwGOWqNYD9kGBA
+link-nonce     : 1796136660906
+lobby-sig      : zCgqS294jMwxThjXoiy_-Zp45LIVx2cyhaAZfktH82HwjAXOvX0xCiOjtcq_dFEYly7bnv1jtUYOPvDxhXl0DQ
+lobby-nonce    : 1796136661906
+lobby seq      : 176053748
+Status: note 200 OK, lobby 200 OK, note read-back OK, offline sig verify TRUE
+
+=== 5. FAUCET ===
+Faucet nonce file: ~/flop-agent/faucet.nonce
+Retry loop: berjalan di background (nonce sama tiap 70 detik).
+Belum ada FLOP sukses diklaim pada saat backup ini dibuat.
+
+=== 6. FILE ASLI (tetap ada di mesin) ===
+~/flop-agent/wallet.json, wallet.password, faucet.nonce
+~/flop-agent/technocore/identity.pem, identity.passphrase, did.txt, identity-pub.pem
+~/flop-agent/link-state.json, wallet-secret.json

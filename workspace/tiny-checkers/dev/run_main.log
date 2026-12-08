@@ -1,0 +1,3113 @@
+POS bbbbbbbbb.wb.b......ww.wwwwwwwww b 0 MV d2f4
+D5 nodes=24001
+mv b2c3 nodes=24001 1.52s
+POS bbbbb.bbb..b.bb.....wwwwwww.wwww b 1 MV b2c3
+POS bbbb..bbbb.b.bb...w.ww.wwww.wwww b 3 MV d4f6
+POS bbbb..bbbbwb........ww.www..wwww b 0 MV f2d4
+D5 nodes=24001
+mv e1d2 nodes=24001 1.22s
+POS bbbb...bbb.b.b.....www..ww..wwww b 1 MV e1d2
+D6 nodes=24001
+mv g3f4 nodes=24001 0.89s
+POS bb.b.b.bbb.b.b.....www..ww.wwww. b 3 MV g3f4
+POS bb.b.b.bbbw..b......ww..ww.wwww. b 0 MV d2f4
+D6 nodes=24001
+mv c1d2 nodes=24001 1.03s
+POS bb.b...bbb...bb.....www.ww..www. b 1 MV c1d2
+POS b..b.b.bbb...bb..w...ww.ww..www. b 3 MV d4b6
+D6 nodes=24001
+mv d2e3 nodes=24001 1.39s
+POS b..b.b.bbb....b..w...ww..w..www. b 0 MV d2e3
+D6 nodes=24001
+mv c3b4 nodes=24001 1.24s
+POS b..b...bbbb...b..ww..w...w..www. b 2 MV c3b4
+POS b..b...bb.bwb....w...w...w..www. b 0 MV h2f4
+D6 nodes=24001
+mv f4g5 nodes=24001 0.99s
+POS b..b....b.b.b.b..w...w...ww.w.w. b 1 MV f4g5
+POS b..b....b.b.b....wwb.....ww.w.w. b 3 MV b4d6
+D7 nodes=24001
+mv g5f6 nodes=24001 1.02s
+POS b..b....b.b......wwb.....w..w.w. b 0 MV g5f6
+D7 nodes=24001
+mv g1h2 nodes=24001 1.41s
+POS b..b....b.b......ww.w.b.....w.w. b 2 MV g1h2
+D8 nodes=24001
+mv a3b4 nodes=24001 1.19s
+POS b......bb.b..w...w..w.b.....w.w. b 4 MV a3b4
+POS b.....wb....b....w..w.b.....w.w. b 0 MV b4d6
+D7 nodes=24001
+mv f6e7 nodes=24001 0.75s
+POS b.W....b............wbb.....w.w. b 1 MV f6e7
+D8 nodes=24001
+mv e7d8 nodes=24001 1.05s
+POS b....W.b............wb....b.w.w. b 3 MV e7d8
+D7 nodes=24001
+mv h2g3 nodes=24001 0.78s
+POS b......b..W.........wb......wBw. b 5 MV h2g3
+D7 nodes=24001
+mv g3f4 nodes=24001 1.04s
+POS b..........b.W......wb......wBw. b 7 MV g3f4
+D8 nodes=24001
+mv d8c7 nodes=24001 0.75s
+POS b.............b...W.wb......wBw. b 9 MV d8c7
+POS b..........W........wb...B..w.w. b 0 MV c7a5
+D9 nodes=24001
+mv a5b6 nodes=24001 0.73s
+POS b.............W.B....b......w.w. b 1 MV a5b6
+D9 nodes=24001
+mv b6c7 nodes=24001 0.70s
+POS b.................W.Bb......w.w. b 3 MV b6c7
+POS b.................W..b...Bw.w... b 5 MV d6f8
+D14 nodes=24001
+mv f8g7 nodes=24001 0.75s
+POS b.................W..w........B. b 0 MV f8g7
+D12 nodes=24001
+mv a1b2 nodes=24001 0.72s
+POS b................wW........B.... b 2 MV a1b2
+D14 nodes=24001
+mv b2a3 nodes=24001 1.01s
+POS ....b........w....W........B.... b 4 MV b2a3
+D15 nodes=24001
+mv a3b4 nodes=24001 0.81s
+POS ........bw........W........B.... b 6 MV a3b4
+D13 nodes=24001
+mv b4a5 nodes=24001 0.83s
+POS .........w..bW.............B.... b 8 MV b4a5
+D13 nodes=24001
+mv g7f8 nodes=24001 0.52s
+POS .........w......bW.........B.... b 10 MV g7f8
+D14 nodes=24001
+mv f8e7 nodes=24001 0.65s
+POS .....w..........bW............B. b 12 MV f8e7
+D12 nodes=24001
+mv e7d8 nodes=24001 0.93s
+POS ..W.............bW........B..... b 14 MV e7d8
+D11 nodes=24001
+mv d8e7 nodes=24001 0.88s
+POS .....W..........bW...........B.. b 16 MV d8e7
+D11 nodes=24001
+mv e7d8 nodes=24001 0.77s
+POS ..........W.....bW........B..... b 18 MV e7d8
+D11 nodes=24001
+mv d8c7 nodes=24001 0.88s
+POS ..............W.bW...........B.. b 20 MV d8c7
+D16 nodes=24001
+mv c7b8 nodes=24001 0.81s
+POS ................bWW......B...... b 22 MV c7b8
+D16 nodes=24001
+mv b8a7 nodes=24001 0.93s
+POS ................bW...W......B... b 24 MV b8a7
+D15 nodes=24001
+mv a7b8 nodes=24001 0.82s
+POS ................bW......BW...... b 26 MV a7b8
+D14 nodes=24001
+mv b8a7 nodes=24001 0.71s
+POS ................b....W...W..B... b 28 MV b8a7
+D14 nodes=24001
+mv a5b6 nodes=24001 0.52s
+POS ................b....W..B...W... b 30 MV a5b6
+POS .................W..b...B...W... b 32 MV b6c7
+D18 nodes=24001
+mv a7b8 nodes=24001 0.77s
+POS .................W...W..B....... b 0 MV a7b8
+D15 nodes=24001
+mv b8c7 nodes=24001 0.70s
+POS .................WW.........B... b 2 MV b8c7
+D17 nodes=24001
+mv c7b8 nodes=24001 0.63s
+POS ..................W..W...B...... b 4 MV c7b8
+D19 nodes=24001
+mv b8a7 nodes=24001 0.71s
+POS ..............W......W......B... b 6 MV b8a7
+D16 nodes=24001
+mv a7b8 nodes=24001 0.48s
+POS ..........W..........W..B....... b 8 MV a7b8
+D19 nodes=24001
+mv b8a7 nodes=24001 0.53s
+POS ..............W......W......B... b 10 MV b8a7
+D16 nodes=24001
+mv a7b8 nodes=24001 0.77s
+POS ..........W..........W..B....... b 12 MV a7b8
+D19 nodes=24001
+mv b8a7 nodes=24001 0.87s
+POS ..............W......W......B... b 14 MV b8a7
+D16 nodes=24001
+mv a7b8 nodes=24001 0.59s
+POS ..........W..........W..B....... b 16 MV a7b8
+D19 nodes=24001
+mv b8a7 nodes=24001 0.53s
+POS ..............W......W......B... b 18 MV b8a7
+D16 nodes=24001
+mv a7b8 nodes=24001 0.61s
+POS ..........W..........W..B....... b 20 MV a7b8
+D19 nodes=24001
+mv b8a7 nodes=24001 0.62s
+POS ..............W......W......B... b 22 MV b8a7
+D16 nodes=24001
+mv a7b8 nodes=24001 0.57s
+POS ..........W..........W..B....... b 24 MV a7b8
+D19 nodes=24001
+mv b8a7 nodes=24001 0.67s
+POS ..............W......W......B... b 26 MV b8a7
+D16 nodes=24001
+mv a7b8 nodes=24001 0.79s
+POS ..........W..........W..B....... b 28 MV a7b8
+D19 nodes=24001
+mv b8a7 nodes=24001 0.68s
+POS ..............W......W......B... b 30 MV b8a7
+D16 nodes=24001
+mv a7b8 nodes=24001 0.58s
+POS ..........W..........W..B....... b 32 MV a7b8
+POS ..........W..............W..B... b 34 MV b8d6
+D28 nodes=6390
+mv d6c7 nodes=6390 0.16s
+POS .............W.......B.......... b 1 MV d6c7
+D28 nodes=3666
+mv c7b8 nodes=3666 0.14s
+POS .................W.......B...... b 3 MV c7b8
+D28 nodes=3349
+mv b8a7 nodes=3349 0.08s
+POS .....................W......B... b 5 MV b8a7
+D28 nodes=3444
+mv a7b8 nodes=3444 0.08s
+POS .................W......B....... b 7 MV a7b8
+D28 nodes=3349
+mv b8a7 nodes=3349 0.06s
+POS .....................W......B... b 9 MV b8a7
+D28 nodes=3444
+mv a7b8 nodes=3444 0.13s
+POS .................W......B....... b 11 MV a7b8
+D28 nodes=3349
+mv b8a7 nodes=3349 0.09s
+POS .....................W......B... b 13 MV b8a7
+D28 nodes=3444
+mv a7b8 nodes=3444 0.07s
+POS .................W......B....... b 15 MV a7b8
+D28 nodes=3349
+mv b8a7 nodes=3349 0.07s
+POS .....................W......B... b 17 MV b8a7
+D28 nodes=3444
+mv a7b8 nodes=3444 0.06s
+POS .................W......B....... b 19 MV a7b8
+D28 nodes=3349
+mv b8a7 nodes=3349 0.08s
+POS .....................W......B... b 21 MV b8a7
+D28 nodes=3444
+mv a7b8 nodes=3444 0.07s
+POS .................W......B....... b 23 MV a7b8
+D28 nodes=3349
+mv b8a7 nodes=3349 0.06s
+POS .....................W......B... b 25 MV b8a7
+D28 nodes=3444
+mv a7b8 nodes=3444 0.09s
+POS .................W......B....... b 27 MV a7b8
+D28 nodes=3349
+mv b8a7 nodes=3349 0.09s
+POS .....................W......B... b 29 MV b8a7
+D28 nodes=3444
+mv a7b8 nodes=3444 0.09s
+POS .................W......B....... b 31 MV a7b8
+D28 nodes=3349
+mv b8a7 nodes=3349 0.05s
+POS .....................W......B... b 33 MV b8a7
+D28 nodes=3444
+mv a7b8 nodes=3444 0.06s
+POS .................W......B....... b 35 MV a7b8
+D28 nodes=5468
+mv b8c7 nodes=5468 0.13s
+POS .............W..............B... b 37 MV b8c7
+D28 nodes=5636
+mv c7b8 nodes=5636 0.16s
+POS ..................W......B...... b 39 MV c7b8
+game 1: draw vs Alpha-beta, depth 8 by no_capture
+POS bbbbbbbbb.b..b.b..w.w.wwwwwwwwww w 3 MV e5c3
+D5 nodes=24001
+mv e7d6 nodes=24001 1.21s
+POS bbbbb.bbb.b.b..b....w.wwwwwwwwww w 0 MV e7d6
+D5 nodes=24001
+mv f8e7 nodes=24001 1.22s
+POS bbbbb..bb.bbb..b....wwwwww.wwwww w 2 MV f8e7
+D5 nodes=24001
+mv b6a5 nodes=24001 1.43s
+POS bbbb...bbbbbb..b....wwwwwwwwww.w w 4 MV b6a5
+D6 nodes=24001
+mv a7b6 nodes=24001 1.31s
+POS .bbbb..bbbbbb..bw....wwwwwwwww.w w 6 MV a7b6
+D5 nodes=24001
+mv b6c5 nodes=24001 1.51s
+POS .bbbb..bbbb.b.bbw...wwww.wwwww.w w 8 MV b6c5
+POS .bbbb..bbbb.b.b.ww.b.www.wwwww.w w 10 MV f6h4
+POS .bbbb..bbbb.b..wwwb..w.w.wwwww.w w 1 MV d6f4d2
+D6 nodes=24001
+mv g7f6 nodes=24001 1.20s
+POS .bbbbw.bbb.....ww......w.w.wwwBw w 0 MV g7f6
+D6 nodes=24001
+mv d8e7 nodes=24001 1.25s
+POS ..bbb..bbbb....ww.....ww.w..wwBw w 0 MV d8e7
+POS ..bbb..bbbb....ww....Bww.w..w..w w 0 MV c7e5
+D6 nodes=24001
+mv f6g5 nodes=24001 1.19s
+POS ..bbb..b.bb.b..ww.w...ww....w..w w 1 MV f6g5
+D7 nodes=24001
+mv e5f4 nodes=24001 1.10s
+POS ..bbb..b.b..bb.ww.ww...w....w..w w 3 MV e5f4
+D7 nodes=24001
+mv f4e3 nodes=24001 1.06s
+POS ..bbb..b.b..b.www.bw...w....w..w w 5 MV f4e3
+D7 nodes=24001
+mv e3d2 nodes=24001 1.47s
+POS ..bbb..b.bw.b..ww..w.b.w....w..w w 7 MV e3d2
+POS ..bbbw...b.bb..ww..w.b.w....w..w w 9 MV h4f2
+D8 nodes=24001
+mv d2c1 nodes=24001 1.06s
+POS ..b.bw...bb.b...w..w.b.w....w..w w 0 MV d2c1
+D7 nodes=24001
+mv g5f4 nodes=24001 1.01s
+POS .Wb.....bbb.b...w..w.b.w....w..w w 2 MV g5f4
+POS .Wb.....bb..b...w..b.b.w....w..w w 0 MV h6f4
+D7 nodes=24001
+mv c1b2 nodes=24001 1.12s
+POS .Wb.....bb....w.wb...b......w..w w 1 MV c1b2
+D6 nodes=24001
+mv b8a7 nodes=24001 1.01s
+POS ..b.W...b....bw.wb...b......w..w w 3 MV b8a7
+D7 nodes=24001
+mv b2c3 nodes=24001 1.07s
+POS ..b.W...b....bw.wb......wb.....w w 5 MV b2c3
+POS ..b.....bW...bw.wb......w...B..w w 7 MV c3e5
+POS ..b.....b.....w.w.W..b..w...B..w w 1 MV e5c7
+D9 nodes=24001
+mv f4g3 nodes=24001 0.93s
+POS ..b.....b.....w.w....B..w......w w 0 MV f4g3
+D9 nodes=24001
+mv g3h2 nodes=24001 0.85s
+POS ..b.....b..w....w.B.....w......w w 2 MV g3h2
+D9 nodes=24001
+mv a7b6 nodes=24001 0.72s
+POS .....b.wb.......w.B.....w......w w 4 MV a7b6
+D9 nodes=24001
+mv h8g7 nodes=24001 0.90s
+POS .....b.wb....B..w...w..........w w 6 MV h8g7
+D8 nodes=24001
+mv h2g1 nodes=24001 0.50s
+POS .......wbb...B..w...w......w.... w 8 MV h2g1
+D7 nodes=24001
+mv g1f2 nodes=24001 1.02s
+POS ...W....bb......w.B.w......w.... w 10 MV g1f2
+D8 nodes=24001
+mv f2e1 nodes=24001 0.76s
+POS ......W.bb...B..w...w......w.... w 12 MV f2e1
+D8 nodes=24001
+mv g7f6 nodes=24001 0.84s
+POS ..W.....bbB.....w...w......w.... w 14 MV g7f6
+D9 nodes=24001
+mv f6g5 nodes=24001 0.66s
+POS ..W.....b.B..b..w...w.w......... w 16 MV f6g5
+D9 nodes=24001
+mv g5h4 nodes=24001 1.05s
+POS ..W.....b.B.....w.bww........... w 18 MV g5h4
+D9 nodes=24001
+mv h4g3 nodes=24001 0.84s
+POS ..W.....b.B....ww...wb.......... w 20 MV h4g3
+D8 nodes=24001
+mv g3h2 nodes=24001 0.68s
+POS ..W.....b.Bw....w...w....b...... w 22 MV g3h2
+D8 nodes=24001
+mv h2g1 nodes=24001 0.86s
+POS ..W....wb.B.....w...w.......B... w 24 MV h2g1
+D8 nodes=24001
+mv e1f2 nodes=24001 0.84s
+POS ..WW....b....B..w...w.......B... w 26 MV e1f2
+D9 nodes=24001
+mv f2e3 nodes=24001 0.58s
+POS ...W..W.b....B..w...w...B....... w 28 MV f2e3
+POS ...W..B.b.......w...w...B....... w 0 MV g1e3
+D18 nodes=24001
+mv a5b4 nodes=24001 0.59s
+POS ........b.W.....wB.............. w 0 MV a5b4
+D17 nodes=24001
+mv b4c3 nodes=24001 0.68s
+POS ........b.W.w.......B........... w 2 MV b4c3
+D15 nodes=24001
+mv c3b2 nodes=24001 0.71s
+POS .........wW.b.......B........... w 4 MV c3b2
+D15 nodes=24001
+mv b2c1 nodes=24001 0.48s
+POS ....w.....W.b....B.............. w 6 MV b2c1
+D14 nodes=24001
+mv c1b2 nodes=24001 0.49s
+POS .W........W.....bB.............. w 8 MV c1b2
+D13 nodes=24001
+mv b2c3 nodes=24001 0.79s
+POS ....W.....W......B..b........... w 10 MV b2c3
+D11 nodes=24001
+mv c3b2 nodes=24001 0.34s
+POS .........WW......B.......b...... w 12 MV c3b2
+D13 nodes=24001
+mv e3d2 nodes=24001 0.70s
+POS ....W.....W......B...........B.. w 14 MV e3d2
+D13 nodes=24001
+mv d2e1 nodes=24001 0.53s
+POS ....WW...........B........B..... w 16 MV d2e1
+D13 nodes=24001
+mv e1d2 nodes=24001 1.07s
+POS ..W.W........B............B..... w 18 MV e1d2
+D11 nodes=24001
+mv d2c3 nodes=24001 0.78s
+POS ....WW.......B.......B.......... w 20 MV d2c3
+D11 nodes=24001
+mv b2c1 nodes=24001 0.33s
+POS ....W....WB..........B.......... w 22 MV b2c1
+D12 nodes=24001
+mv c3d2 nodes=24001 0.52s
+POS .W.......WB.......B............. w 24 MV c3d2
+D12 nodes=24001
+mv d2e1 nodes=24001 0.64s
+POS .W...W....B...B................. w 26 MV d2e1
+D12 nodes=24001
+mv e1d2 nodes=24001 1.04s
+POS .WW.......B.......B............. w 28 MV e1d2
+D12 nodes=24001
+mv d2e1 nodes=24001 0.61s
+POS .W...W....B...B................. w 30 MV d2e1
+D12 nodes=24001
+mv e1d2 nodes=24001 0.64s
+POS .WW.......B.......B............. w 32 MV e1d2
+D12 nodes=24001
+mv d2e1 nodes=24001 0.76s
+POS .W...W....B...B................. w 34 MV d2e1
+D12 nodes=24001
+mv e1d2 nodes=24001 0.64s
+POS .WW.......B.......B............. w 36 MV e1d2
+D12 nodes=24001
+mv d2e1 nodes=24001 0.62s
+POS .W...W....B...B................. w 38 MV d2e1
+game 2: draw vs Alpha-beta, 32,000 nodes by no_capture
+D5 nodes=24001
+mv b2c3 nodes=24001 1.51s
+POS bbbbbbbbb.b.b..b.ww..w.wwwwwwwww b 4 MV b2c3
+D5 nodes=24001
+mv b4a5 nodes=24001 1.22s
+POS bbbb.bbbbbb.b..b.ww.ww.w.wwwwwww b 6 MV b4a5
+POS bbbb.bbbbbb...wbbw..ww.w.wwwwwww b 8 MV e3g5
+D6 nodes=24001
+mv f2e3 nodes=24001 1.49s
+POS bbbb.bbbbb....wbbw..ww...wwwwwww b 0 MV f2e3
+POS bbbb.b.bbbb...wbbw..ww.w.ww.wwww b 2 MV e3g5
+D5 nodes=24001
+mv d2e3 nodes=24001 1.01s
+POS bbbb.b.bbb....wbbw..ww...ww.wwww b 0 MV d2e3
+POS bbbb.w.bbb.....bbw..ww...ww.wwww b 0 MV c1e3
+D5 nodes=24001
+mv c3b4 nodes=24001 0.90s
+POS b.bb...bbbb....bbw..www..w..wwww b 1 MV c3b4
+D6 nodes=24001
+mv h2g3 nodes=24001 1.07s
+POS b.bb...bb.b.b..bbw..www..w.wwww. b 3 MV h2g3
+POS b.bb....b.bbb..bbww.w.w..w.wwww. b 5 MV b4d6
+D5 nodes=24001
+mv a1b2 nodes=24001 0.91s
+POS b.bb....b.bb...bb.w.wbw..wwww.w. b 1 MV a1b2
+D6 nodes=24001
+mv b2c3 nodes=24001 0.68s
+POS ..bbb...b.bb...bbww.w.w..w.ww.w. b 0 MV b2c3
+POS ..bb....bbbb.w.bbw..w.w..w.ww.w. b 2 MV c3e5
+POS ..bb..w.b..b...bbw..w....w.ww.w. b 0 MV g1e3
+D7 nodes=24001
+mv e1d2 nodes=24001 0.79s
+POS ..b.....b.bb...bbw..w.w..w..w.w. b 1 MV e1d2
+D7 nodes=24001
+mv d2c3 nodes=24001 0.97s
+POS .....b..b.bb...bbww.w....w..w.w. b 3 MV d2c3
+POS ........bbbb...bbww.ww......w.w. b 5 MV a5c7
+POS ........bbbb.w.b.w...w...b..w.w. b 1 MV c3e5
+D9 nodes=24001
+mv c7d8 nodes=24001 0.79s
+POS .....w..b..b...b.w.......b..w.w. b 0 MV c7d8
+D8 nodes=24001
+mv g3f4 nodes=24001 0.80s
+POS ..W.....b..b...b.w..........wBw. b 2 MV g3f4
+D7 nodes=24001
+mv f4e5 nodes=24001 0.54s
+POS .....W..b.....bb.w..........wBw. b 4 MV f4e5
+D7 nodes=24001
+mv a3b4 nodes=24001 0.77s
+POS .....W..b....w.b..b.........wBw. b 6 MV a3b4
+D8 nodes=24001
+mv b4a5 nodes=24001 0.79s
+POS .....W....w.b..b..b.........wBw. b 8 MV b4a5
+D7 nodes=24001
+mv h4g5 nodes=24001 0.72s
+POS .....Ww........bb.b.........wBw. b 10 MV h4g5
+D7 nodes=24001
+mv g5h6 nodes=24001 1.13s
+POS ......w...W.....b.bb........wBw. b 12 MV g5h6
+D8 nodes=24001
+mv e5f6 nodes=24001 1.54s
+POS ..W.......W.....b.b....b....wBw. b 14 MV e5f6
+D7 nodes=24001
+mv f6g7 nodes=24001 0.96s
+POS ..W..........W..b.....bb....wBw. b 16 MV f6g7
+D7 nodes=24001
+mv a5b6 nodes=24001 0.69s
+POS ..W.............b.W....b...bwBw. b 18 MV a5b6
+D8 nodes=24001
+mv b6a7 nodes=24001 0.80s
+POS .....W............W.b..b...bwBw. b 20 MV b6a7
+D8 nodes=24001
+mv g7h8 nodes=24001 0.66s
+POS .....W................Wbb..bwBw. b 22 MV g7h8
+D8 nodes=24001
+mv d8c7 nodes=24001 0.77s
+POS .........W............Wbb...wBwB b 24 MV d8c7
+D8 nodes=24001
+mv a7b8 nodes=24001 0.88s
+POS .........W...........wWbb.....wB b 0 MV a7b8
+D8 nodes=24001
+mv b8c7 nodes=24001 0.82s
+POS .........W........w...Wb....B.wB b 2 MV b8c7
+D8 nodes=24001
+mv c7b8 nodes=24001 0.60s
+POS .........W....w.......Wb.B....wB b 4 MV c7b8
+D8 nodes=24001
+mv b8c7 nodes=24001 0.95s
+POS .........Ww...........Wb....B.wB b 6 MV b8c7
+D7 nodes=24001
+mv c7b8 nodes=24001 0.81s
+POS .....w...W............Wb.B....wB b 8 MV c7b8
+D7 nodes=24001
+mv b8a7 nodes=24001 1.16s
+POS ..W......W............Wb....B.wB b 10 MV b8a7
+D7 nodes=24001
+mv a7b8 nodes=24001 0.86s
+POS ..W..........W........WbB.....wB b 12 MV a7b8
+D7 nodes=24001
+mv b8c7 nodes=24001 0.67s
+POS .....W.......W........Wb....B.wB b 14 MV b8c7
+D7 nodes=24001
+mv c7b8 nodes=24001 0.88s
+POS .....W...........W....Wb.B....wB b 16 MV c7b8
+D7 nodes=24001
+mv b8a7 nodes=24001 0.91s
+POS .....W...............WWb....B.wB b 18 MV b8a7
+D7 nodes=24001
+mv a7b8 nodes=24001 0.75s
+POS .....W...........W....WbB.....wB b 20 MV a7b8
+D7 nodes=24001
+mv b8a7 nodes=24001 0.77s
+POS .....W...............WWb....B.wB b 22 MV b8a7
+D7 nodes=24001
+mv a7b8 nodes=24001 0.77s
+POS .....W...........W....WbB.....wB b 24 MV a7b8
+D7 nodes=24001
+mv b8a7 nodes=24001 0.69s
+POS .....W...............WWb....B.wB b 26 MV b8a7
+D7 nodes=24001
+mv a7b8 nodes=24001 0.64s
+POS .....W...........W....WbB.....wB b 28 MV a7b8
+D7 nodes=24001
+mv b8a7 nodes=24001 0.66s
+POS .....W...............WWb....B.wB b 30 MV b8a7
+D7 nodes=24001
+mv a7b8 nodes=24001 0.89s
+POS .....W...........W....WbB.....wB b 32 MV a7b8
+D7 nodes=24001
+mv b8a7 nodes=24001 0.87s
+POS .....W...............WWb....B.wB b 34 MV b8a7
+D7 nodes=24001
+mv a7b8 nodes=24001 0.76s
+POS .....W................WbBW....wB b 36 MV a7b8
+POS .....W.................b.WW.B.wB b 38 MV b8d6
+D8 nodes=10001
+mv h8g7 nodes=10001 0.29s
+POS .....W...........W.....b......wB b 0 MV h8g7
+D7 nodes=10001
+mv g7f6 nodes=10001 0.41s
+POS ..........W......W.....b...B..w. b 2 MV g7f6
+D7 nodes=10001
+mv f6g5 nodes=10001 0.16s
+POS .............W...W....Bb......w. b 4 MV f6g5
+D7 nodes=10001
+mv g5h4 nodes=10001 0.21s
+POS .................WWB...b......w. b 6 MV g5h4
+D7 nodes=10001
+mv h4g3 nodes=10001 0.28s
+POS ...............B.W....Wb......w. b 8 MV h4g3
+D8 nodes=10001
+mv g3f4 nodes=10001 0.27s
+POS ...........B.....W....Wb..w..... b 10 MV g3f4
+D7 nodes=10001
+mv f4e3 nodes=10001 0.29s
+POS ..............B..W...wWb........ b 12 MV f4e3
+D7 nodes=10001
+mv e3f2 nodes=10001 0.34s
+POS ..........B......Ww...Wb........ b 14 MV e3f2
+D7 nodes=10001
+mv f2g1 nodes=10001 0.27s
+POS ......B.......w..W....Wb........ b 16 MV f2g1
+D8 nodes=10001
+mv g1h2 nodes=10001 0.26s
+POS ...B.......w.....W....Wb........ b 18 MV g1h2
+D8 nodes=10001
+mv h2g1 nodes=10001 0.29s
+POS ......wB.........W....Wb........ b 20 MV h2g1
+D7 nodes=10001
+mv g1h2 nodes=10001 0.32s
+POS ..WB.............W....Wb........ b 22 MV g1h2
+D7 nodes=10001
+mv h2g1 nodes=10001 0.36s
+POS ......WB.........W....Wb........ b 24 MV h2g1
+D7 nodes=10001
+mv g1h2 nodes=10001 0.30s
+POS ...B......W......W....Wb........ b 26 MV g1h2
+D7 nodes=10001
+mv h2g1 nodes=10001 0.26s
+POS .......B......W..W....Wb........ b 28 MV h2g1
+D7 nodes=10001
+mv g1h2 nodes=10001 0.32s
+POS ...B......W......W....Wb........ b 30 MV g1h2
+D7 nodes=10001
+mv h2g1 nodes=10001 0.29s
+POS .......B......W..W....Wb........ b 32 MV h2g1
+D7 nodes=10001
+mv g1h2 nodes=10001 0.30s
+POS ...B.......W.....W....Wb........ b 34 MV g1h2
+POS .......B...W.....W.W...b........ b 36 MV h2f4
+POS ..........W......W.....b........ b 0 MV h6g7
+D12 nodes=10001
+mv g7f8 nodes=10001 0.20s
+POS ..........W..........W.....b.... b 2 MV g7f8
+D12 nodes=10001
+mv f8g7 nodes=10001 0.24s
+POS .............W.......W........B. b 4 MV f8g7
+D14 nodes=10001
+mv g7f8 nodes=10001 0.26s
+POS .............W....W........B.... b 6 MV g7f8
+D28 nodes=116
+mv f8e7 nodes=116 0.00s
+POS .............W........W.......B. b 8 MV f8e7
+game 3: loss vs Alpha-beta, 32,000 nodes by no_moves
+D4 nodes=10001
+mv a7b6 nodes=10001 0.42s
+POS bbbbb.bbbbbb..b..w...wwwwwwwwwww w 3 MV a7b6
+D4 nodes=10001
+mv b8a7 nodes=10001 0.58s
+POS bbbbb.bbbbb...bb.w..wwww.wwwwwww w 5 MV b8a7
+D4 nodes=10001
+mv b6a5 nodes=10001 0.76s
+POS bbbbb.b.bbbb..bb.w..wwwwwwww.www w 7 MV b6a5
+POS bbbbb.b.b.bbb.bbww...wwwwwww.www w 9 MV a5c3
+D6 nodes=10001
+mv a7c5 nodes=10001 0.79s
+POS bbbb..b.b.bb..bb....bwwwwwww.www w 0 MV a7c5
+D5 nodes=10001
+mv c7b6 nodes=10001 0.71s
+POS .bbbb.b.b.bb..bb.w...www.www.www w 1 MV c7b6
+D4 nodes=10001
+mv f6e5 nodes=10001 0.48s
+POS .bbb..b.bbbb..bb.w..wwww..ww.www w 3 MV f6e5
+POS .bbb..b.bb.b.bbb.ww.ww.w..ww.www w 5 MV c5e3
+D5 nodes=10001
+mv g7e5 nodes=10001 0.41s
+POS .bbb....bb.b..bb....wwbw..ww.www w 0 MV g7e5
+D4 nodes=10001
+mv b6a5 nodes=10001 0.41s
+POS .bbb.....b.bb.bb..w.ww.w..w..www w 1 MV b6a5
+D5 nodes=10001
+mv e7f6 nodes=10001 0.41s
+POS .b.b..b..b.bb.bbw.w..w.w..w..www w 3 MV e7f6
+D4 nodes=10001
+mv d8e7 nodes=10001 0.29s
+POS .b.b.....bbbb.bbw.w..www.....www w 5 MV d8e7
+D5 nodes=10001
+mv d6c5 nodes=10001 0.43s
+POS ...bb....bbbb.bbw.w..www..w...ww w 7 MV d6c5
+POS ...bb....bbb..bbw.w..bww..w...ww w 0 MV e7c5
+D4 nodes=10001
+mv f8g7 nodes=10001 0.22s
+POS ...bb....bbb...bww...bww......ww w 0 MV f8g7
+D5 nodes=10001
+mv f6g5 nodes=10001 0.40s
+POS ...bb....bbb...bww....ww.b.w...w w 2 MV f6g5
+POS ...bb....bbb....ww....bw.b.w...w w 0 MV g7e5
+D6 nodes=10001
+mv h6g5 nodes=10001 0.35s
+POS ...b....bbbb....www....w.b.....w w 1 MV h6g5
+D5 nodes=10001
+mv g5h4 nodes=10001 0.37s
+POS ...b....bbbb....wwww.........B.w w 3 MV g5h4
+D6 nodes=10001
+mv h8g7 nodes=10001 0.35s
+POS ......b.bbbb...wwww..........B.w w 5 MV h8g7
+D6 nodes=10001
+mv g7h6 nodes=10001 0.37s
+POS ......b.bbbb...wwww.......Bw.... w 7 MV g7h6
+D7 nodes=10001
+mv e5d4 nodes=10001 0.39s
+POS ......b.bbbb...wwww...Bw........ w 9 MV e5d4
+D7 nodes=10001
+mv a5b4 nodes=10001 0.31s
+POS ......b.b.bb...wwwb...Bw........ w 0 MV a5b4
+D7 nodes=10001
+mv b4c3 nodes=10001 0.42s
+POS ......b.b.bbw..w.wb....w..B..... w 2 MV b4c3
+D7 nodes=10001
+mv c5b4 nodes=10001 0.40s
+POS ......b.bwbb...w.wb..B.w........ w 4 MV c5b4
+D8 nodes=10001
+mv c3b2 nodes=10001 0.39s
+POS ......b..wbb...w.bb..B.w........ w 0 MV c3b2
+D7 nodes=10001
+mv b2c1 nodes=10001 0.67s
+POS ....w.b...bb...w..b.bB.w........ w 2 MV b2c1
+D6 nodes=10001
+mv c1d2 nodes=10001 0.54s
+POS .W....b...bb...w..b..B.w.b...... w 4 MV c1d2
+D6 nodes=10001
+mv d2c1 nodes=10001 0.36s
+POS .....Wb....b..bw..b..B.w.b...... w 6 MV d2c1
+D6 nodes=10001
+mv c1d2 nodes=10001 0.38s
+POS .W....b....b..bw.Bb....w.b...... w 8 MV c1d2
+D7 nodes=10001
+mv d2e3 nodes=10001 0.35s
+POS .....Wb....bB.bw..b....w.b...... w 10 MV d2e3
+POS ...........bBbbw..b....w.b...... w 0 MV h4f2
+D6 nodes=10001
+mv f2e1 nodes=10001 0.37s
+POS ......w.....Bbb...b....w.....B.. w 1 MV f2e1
+D7 nodes=10001
+mv e1d2 nodes=10001 0.33s
+POS ..W.........Bbb.......bw.....B.. w 3 MV e1d2
+D7 nodes=10001
+mv d2e1 nodes=10001 0.35s
+POS .....W......B.b...b...bw.....B.. w 5 MV d2e1
+D7 nodes=10001
+mv e1f2 nodes=10001 0.34s
+POS ..W......B....b...b...bw.....B.. w 7 MV e1f2
+D7 nodes=10001
+mv f2e1 nodes=10001 0.39s
+POS ......W..B....b...b....w...b.B.. w 9 MV f2e1
+D6 nodes=10001
+mv e1f2 nodes=10001 0.38s
+POS ..W......B....b...b....w.....BB. w 11 MV e1f2
+D6 nodes=10001
+mv f2g3 nodes=10001 0.26s
+POS ......W......Bb...b....w.....BB. w 13 MV f2g3
+D7 nodes=10001
+mv g3h2 nodes=10001 0.22s
+POS ...........W.Bb...b....w..B..B.. w 15 MV g3h2
+D7 nodes=10001
+mv h2g3 nodes=10001 0.30s
+POS .......W.....Bb.......bw..B..B.. w 17 MV h2g3
+D7 nodes=10001
+mv g3h2 nodes=10001 0.31s
+POS ...........W..b...B...bw..B..B.. w 19 MV g3h2
+D7 nodes=10001
+mv h2g1 nodes=10001 0.39s
+POS .......W......b...B....w..Bb.B.. w 21 MV h2g1
+D7 nodes=10001
+mv g1h2 nodes=10001 0.34s
+POS ...W..........b...B....w..B..BB. w 23 MV g1h2
+D7 nodes=10001
+mv h6g5 nodes=10001 0.45s
+POS .......W......b...B....w..BB.B.. w 25 MV h6g5
+D8 nodes=10001
+mv h2g1 nodes=10001 0.50s
+POS .......W..........B....b..BB.B.. w 0 MV h2g1
+D7 nodes=10001
+mv g1f2 nodes=10001 0.39s
+POS ...W..............B...Bb..B..B.. w 2 MV g1f2
+D7 nodes=10001
+mv f2g1 nodes=10001 0.37s
+POS ......W.......B.......Bb..B..B.. w 4 MV f2g1
+D9 nodes=10001
+mv g1f2 nodes=10001 0.27s
+POS ...W..........B....B...b..B..B.. w 6 MV g1f2
+POS ......W....B.......B...b..B..B.. w 8 MV f2h4f6
+game 4: loss vs Alpha-beta, depth 6 by no_moves
+D6 nodes=10001
+mv f2h4 nodes=10001 0.50s
+POS bbbbbbbbb.bwb.......w.wwwwwwwwww b 0 MV f2h4
+POS bbbbbb.bb.b.b..b...ww..wwwwwwwww b 1 MV h4f6
+D5 nodes=10001
+mv e3d4 nodes=10001 0.48s
+POS bbbbbb.bb.b.b.....w.w..wwww.wwww b 0 MV e3d4
+POS bbbbbb.bbw..b.......w..wwww.wwww b 0 MV b2d4
+D5 nodes=10001
+mv h2g3 nodes=10001 0.50s
+POS bbbb.b.bb...bb......w..wwwwwwww. b 1 MV h2g3
+D6 nodes=10001
+mv b4d6 nodes=10001 0.42s
+POS bbbb.b..b..bbb...w.....wwwwwwww. b 3 MV b4d6
+POS bbbb.b..b.wb...........www.wwww. b 0 MV d2f4
+D5 nodes=10001
+mv g3h4 nodes=10001 0.33s
+POS bbbb....b..b..b.......wwww..www. b 1 MV g3h4
+D5 nodes=10001
+mv a3b4 nodes=10001 0.51s
+POS bbbb....b.....bb.....wwww...www. b 3 MV a3b4
+D4 nodes=10001
+mv a1b2 nodes=10001 0.42s
+POS bbbb........b.bb....wwww....www. b 5 MV a1b2
+D4 nodes=10001
+mv b2c3 nodes=10001 0.43s
+POS .bbbb.......b.bbw....www....www. b 7 MV b2c3
+D5 nodes=10001
+mv f4g5 nodes=10001 0.31s
+POS .bbb.....b..b.bbw....www..w.w.w. b 9 MV f4g5
+D5 nodes=10001
+mv b4c5 nodes=10001 0.40s
+POS .bbb.....b..b.wbw....ww...w.w.w. b 0 MV b4c5
+D7 nodes=10001
+mv c1e3g5 nodes=10001 0.39s
+POS .bbb.w........wbw.....w...w.w.w. b 0 MV c1e3g5
+D7 nodes=10001
+mv g5h6 nodes=10001 0.34s
+POS ..bb........w..b...b..w...w.w.w. b 1 MV g5h6
+D7 nodes=10001
+mv e1f2 nodes=10001 0.22s
+POS ..bb.....w.....b......wb..w.w.w. b 3 MV e1f2
+D7 nodes=10001
+mv f2e3 nodes=10001 0.38s
+POS ...bw.b........b......wb..w.w.w. b 5 MV f2e3
+D6 nodes=10001
+mv e3f4 nodes=10001 0.34s
+POS .W.b......b....b......wb..w.w.w. b 7 MV e3f4
+D5 nodes=10001
+mv f4g5 nodes=10001 0.26s
+POS ...b.W........bb......wb..w.w.w. b 9 MV f4g5
+D7 nodes=10001
+mv g1h2 nodes=10001 0.56s
+POS ...b......W....b...b..wb..w.w.w. b 11 MV g1h2
+D28 nodes=288
+mv h2g3 nodes=288 0.01s
+POS .......b......Wb...b..wb..w.w.w. b 13 MV h2g3
+POS .......W.......b...b..wb..w.w.w. b 0 MV h6g7
+POS .......W......wb......w...w.w... b 0 MV h4g5
+game 5: loss vs Alpha-beta, depth 6 by no_moves
+D6 nodes=10001
+mv a7c5 nodes=10001 0.80s
+POS bbbbbbbbbb.b........bwwwwwwwwwww w 0 MV a7c5
+D5 nodes=10001
+mv c7b6 nodes=10001 0.37s
+POS bbbbbb.bbbbb.....w...www.wwwwwww w 1 MV c7b6
+D5 nodes=10001
+mv d8c7 nodes=10001 0.29s
+POS bbbbbb.bbb.b..b..w..wwww..wwwwww w 3 MV d8c7
+D6 nodes=10001
+mv d6f4 nodes=10001 0.38s
+POS bbbbbb.bbb.b.....wb.wwww.wwww.ww w 5 MV d6f4
+POS bbbbbb.bbb.......wb.w.ww.wwww.ww w 0 MV f6d4
+D5 nodes=10001
+mv e7d6 nodes=10001 0.40s
+POS bbbbbb.bb........wb.w..w.wwww.ww w 0 MV e7d6
+POS bb.bbbbbb........wb.ww.w.w.ww.ww w 2 MV d6f4
+D5 nodes=10001
+mv f8e7 nodes=10001 0.60s
+POS bb.bbb.bb..b..w..w..w..w.w.ww.ww w 1 MV f8e7
+D5 nodes=10001
+mv e7d6 nodes=10001 0.44s
+POS bb.bbb.bb........wb.w..w.wwww..w w 0 MV e7d6
+POS bb..bbbbb........wb.ww.w.w.ww..w w 2 MV d6f4
+D6 nodes=10001
+mv b6a5 nodes=10001 0.41s
+POS bb..bb.bb..b..w..w..w..w.w.ww..w w 1 MV b6a5
+D6 nodes=10001
+mv g7f6 nodes=10001 0.22s
+POS bb..bb.bb.......wwb....w.w.ww..w w 0 MV g7f6
+POS bb..bb.bb.......ww.....w.w.bw..w w 0 MV h8f6
+D5 nodes=10001
+mv f6e5 nodes=10001 0.26s
+POS bb...b.bbb......ww....ww.w..w... w 1 MV f6e5
+D5 nodes=10001
+mv c7b6 nodes=10001 0.44s
+POS bb...b..bb.b....www....w.w..w... w 3 MV c7b6
+D5 nodes=10001
+mv h6g5 nodes=10001 0.29s
+POS bb......bbbb....www.w..w....w... w 5 MV h6g5
+D5 nodes=10001
+mv b8a7 nodes=10001 0.33s
+POS bb......bbb....bwwwww.......w... w 7 MV b8a7
+D7 nodes=10001
+mv c5b4 nodes=10001 0.32s
+POS bb......bbb.....www.w.b.w....... w 0 MV c5b4
+D8 nodes=10001
+mv b6d4f2 nodes=10001 0.77s
+POS bb.......bb.....wbw.w.b.w....... w 0 MV b6d4f2
+D7 nodes=10001
+mv a7b6 nodes=10001 0.42s
+POS bb....w..b......w.w.....w.b..... w 1 MV a7b6
+D6 nodes=10001
+mv f2e1 nodes=10001 0.31s
+POS bb....w..b......w.w.w........B.. w 3 MV f2e1
+D6 nodes=10001
+mv e1f2 nodes=10001 0.40s
+POS bbW......b......w.w.w.....B..... w 5 MV e1f2
+D6 nodes=10001
+mv e5f4 nodes=10001 0.38s
+POS bb....W..b......w.w.wB.......... w 7 MV e5f4
+D7 nodes=10001
+mv f4g3 nodes=10001 0.38s
+POS bb....W..b....w.w.B.w........... w 9 MV f4g3
+D6 nodes=10001
+mv g3h2 nodes=10001 0.35s
+POS bb....W..b.w..B.w...w........... w 11 MV g3h2
+D6 nodes=10001
+mv h2g1 nodes=10001 0.42s
+POS bb....Ww.....bB.w...w........... w 13 MV h2g1
+D7 nodes=10001
+mv b6c5 nodes=10001 0.40s
+POS bb.W..W.......B.w.b.w........... w 15 MV b6c5
+D6 nodes=10001
+mv a5b4 nodes=10001 0.43s
+POS bb.W..W.......B.ww....b......... w 17 MV a5b4
+D6 nodes=10001
+mv b4a3 nodes=10001 0.29s
+POS bb.W..W.....w.B..w........b..... w 19 MV b4a3
+D6 nodes=10001
+mv c5b4 nodes=10001 0.37s
+POS bb.W..W.w.....B..w...........B.. w 21 MV c5b4
+D6 nodes=10001
+mv f2e1 nodes=10001 0.90s
+POS .b.Wb.W.w...w.B..............B.. w 23 MV f2e1
+D6 nodes=10001
+mv e1f2 nodes=10001 0.76s
+POS .bWWb...w.B.w................B.. w 25 MV e1f2
+D6 nodes=10001
+mv f2e1 nodes=10001 0.74s
+POS .b.Wb.W.w...w.B..............B.. w 27 MV f2e1
+D6 nodes=10001
+mv e1f2 nodes=10001 0.39s
+POS .bWWb...w.B.w................B.. w 29 MV e1f2
+D6 nodes=10001
+mv f2e1 nodes=10001 0.44s
+POS .b.Wb.W.w...w.B..............B.. w 31 MV f2e1
+D6 nodes=10001
+mv e1f2 nodes=10001 0.30s
+POS .bWWb...w.B.w................B.. w 33 MV e1f2
+D6 nodes=10001
+mv f2e1 nodes=10001 0.41s
+POS .b.Wb.W.w...w.B..............B.. w 35 MV f2e1
+POS .bWW....wb..w.B..............B.. w 37 MV b4d2
+D8 nodes=10001
+mv g1f2 nodes=10001 0.38s
+POS ..WW....w.b...B..............B.. w 0 MV g1f2
+D9 nodes=10001
+mv f2e3 nodes=10001 0.28s
+POS ..W...W.w....bB..............B.. w 2 MV f2e3
+POS ..W..B..w....b...............B.. w 0 MV e1c3e5
+D3 nodes=136
+mv a3b2 nodes=136 0.01s
+POS ........w.........W.......B..... w 1 MV a3b2
+D1 nodes=22
+mv e5d6 nodes=22 0.00s
+POS ....w.............W..........B.. w 3 MV e5d6
+POS ....w................W....B..... w 5 MV d6f8
+game 6: win vs Alpha-beta, depth 4 by no_moves
+D5 nodes=10001
+mv f2e3 nodes=10001 0.53s
+POS bbbbbbbbbb.b.....w..w.wwww.wwwww b 0 MV f2e3
+D5 nodes=10001
+mv c3b4 nodes=10001 0.40s
+POS bbbbbb.bbbbb....ww....wwww.wwwww b 2 MV c3b4
+D6 nodes=10001
+mv d2b4d6 nodes=10001 0.35s
+POS bbbbbb.bbwbb.....w....wwww.wwwww b 0 MV d2b4d6
+D5 nodes=10001
+mv e3d4 nodes=10001 0.48s
+POS bbbbb..bb.bb......w...www..wwwww b 0 MV e3d4
+POS bbbbb..bbw.b..........www..wwwww b 0 MV b2d4
+D5 nodes=10001
+mv e1d2 nodes=10001 0.31s
+POS bbbb...bb..b.b.....w..w.w..wwwww b 1 MV e1d2
+D5 nodes=10001
+mv d2c3 nodes=10001 0.61s
+POS bb.b.b.bb..b.b.w......w.w..wwwww b 3 MV d2c3
+POS bb.b..wbbb...b........w.w..wwwww b 0 MV g1e3
+POS bb.....bbbb..b....w.....w..wwwww b 1 MV d4f6
+D6 nodes=10001
+mv e3f4 nodes=10001 0.48s
+POS bb.....bbbb.......w.....w...wwww b 0 MV e3f4
+POS bb.....bbb.w............w...wwww b 0 MV h2f4
+D6 nodes=10001
+mv a3b4 nodes=10001 0.31s
+POS bb......bb....b.........w..wwww. b 1 MV a3b4
+D6 nodes=10001
+mv c3d4 nodes=10001 0.35s
+POS bb.......b..b.b.....w......wwww. b 3 MV c3d4
+D6 nodes=10001
+mv b4c5 nodes=10001 0.68s
+POS bb..........bbb.w..........wwww. b 5 MV b4c5
+D5 nodes=10001
+mv c5b6 nodes=10001 0.71s
+POS bb..........wbb..b.........wwww. b 7 MV c5b6
+D6 nodes=10001
+mv d4c5 nodes=10001 0.29s
+POS bb..........wbb.....b...w..w.ww. b 9 MV d4c5
+D6 nodes=10001
+mv c1b2 nodes=10001 0.26s
+POS bb.......w....b..b..b...w..w.ww. b 11 MV c1b2
+D7 nodes=10001
+mv b2a3 nodes=10001 0.21s
+POS b...bw........b..b..b...w..w.ww. b 13 MV b2a3
+D6 nodes=10001
+mv f4e5 nodes=10001 0.26s
+POS b.W.....b.....b..b..b...w..w.ww. b 15 MV f4e5
+POS b.W.....b........bb.b.w.w....ww. b 17 MV e5g7
+D8 nodes=10001
+mv a3b4 nodes=10001 0.28s
+POS b.W.....b........b..b..ww....w.. b 0 MV a3b4
+D9 nodes=10001
+mv b4a5 nodes=10001 0.42s
+POS b.W.........b....b.wb...w....w.. b 2 MV b4a5
+D7 nodes=10001
+mv c5d6 nodes=10001 0.22s
+POS b.W...........w.bb..b...w....w.. b 4 MV c5d6
+D7 nodes=10001
+mv a5b6 nodes=10001 0.17s
+POS b.W...........w.bw...b.......w.. b 0 MV a5b6
+D7 nodes=10001
+mv d6c7 nodes=10001 0.31s
+POS b.W.......w......w..bb.......w.. b 2 MV d6c7
+D8 nodes=10001
+mv a1b2 nodes=10001 0.35s
+POS b.W..w...........w..b....b...w.. b 4 MV a1b2
+D7 nodes=10001
+mv b2a3 nodes=10001 0.20s
+POS .WW.b............w..b....b...w.. b 6 MV b2a3
+D7 nodes=10001
+mv c7b8 nodes=10001 0.31s
+POS ..W..W..b........w..b....b...w.. b 8 MV c7b8
+D6 nodes=10001
+mv b8a7 nodes=10001 0.45s
+POS ..W.....bW.......w..b.......Bw.. b 10 MV b8a7
+D7 nodes=10001
+mv a7b8 nodes=10001 0.35s
+POS .....W..bW.......w..b...B....w.. b 12 MV a7b8
+D6 nodes=10001
+mv b8c7 nodes=10001 0.34s
+POS .....W..b....W...w..b.......Bw.. b 14 MV b8c7
+D6 nodes=10001
+mv c7b8 nodes=10001 0.34s
+POS .....W..b........wW.b....B...w.. b 16 MV c7b8
+D7 nodes=10001
+mv b8a7 nodes=10001 0.32s
+POS .....W..b........w..bW......Bw.. b 18 MV b8a7
+D9 nodes=10001
+mv a7b8 nodes=10001 0.31s
+POS .....W..b........w..b...BW...w.. b 20 MV a7b8
+D8 nodes=10001
+mv b8a7 nodes=10001 0.25s
+POS .....W..b.......Ww..........Bw.. b 0 MV b8a7
+D8 nodes=10001
+mv a7b8 nodes=10001 0.27s
+POS .W......b.......Ww......B....w.. b 2 MV a7b8
+POS .W......b.......Ww.......w..B... b 4 MV b8d6b4
+POS .W......bW...................... b 0 MV a3b4
+game 7: loss vs Alpha-beta, depth 6 by no_moves
+D5 nodes=10001
+mv f6g5 nodes=10001 0.46s
+POS bbbbbbbbb.b..bb..w..w.wwwwwwwwww w 3 MV f6g5
+D5 nodes=10001
+mv c7d6 nodes=10001 0.46s
+POS bbbbbb.bb.bb.bb..w.ww..wwwwwwwww w 5 MV c7d6
+D5 nodes=10001
+mv e7f6 nodes=10001 0.41s
+POS bbbb.b.bbbbb.bb..w.www.ww.wwwwww w 7 MV e7f6
+D4 nodes=10001
+mv b8c7 nodes=10001 0.42s
+POS bbbb.b.bbbb..bbb.w.wwwwww..wwwww w 9 MV b8c7
+D5 nodes=10001
+mv b6a5 nodes=10001 0.28s
+POS .bbbbb.bbbb..bbb.w.wwwwwww.w.www w 11 MV b6a5
+POS .bbbbb.bbbb...bbw..wbwwwww.w.www w 0 MV a7c5
+D5 nodes=10001
+mv c7b6 nodes=10001 0.45s
+POS .bbbbb.bb.b..bbbww.w.www.w.w.www w 1 MV c7b6
+D5 nodes=10001
+mv f6e5 nodes=10001 0.41s
+POS .bbb.b.bbbb..bbbww.wwwww...w.www w 3 MV f6e5
+POS .bbb.b.bbbb..bb.www.wwbw...w.www w 0 MV e5g3
+POS .bbb.b..bbb..bb.ww..wwbw...w.www w 0 MV g7e5g3
+D4 nodes=10001
+mv g3f2 nodes=10001 0.62s
+POS .bb..b.bbbbw.b..ww..ww.w.....www w 1 MV g3f2
+D5 nodes=10001
+mv f8g7 nodes=10001 0.39s
+POS .b...b.bbbbb.b..ww..ww.w.....www w 0 MV f8g7
+POS .b...b.bbbbb....wwb.ww.w...w.w.w w 2 MV d6f4
+D6 nodes=10001
+mv g7f6 nodes=10001 0.66s
+POS .b...b.bbbb.....wwb.w..w...w.w.w w 0 MV g7f6
+POS .b...b.bbbb.....ww..w..w...b.w.w w 0 MV h8f6
+D6 nodes=10001
+mv d8c7 nodes=10001 0.28s
+POS .b...b..bbbb....ww..w.ww.....w.. w 1 MV d8c7
+D6 nodes=10001
+mv f6g5 nodes=10001 0.21s
+POS .b...b..b.bb.b..ww..w.ww.w...... w 3 MV f6g5
+D7 nodes=10001
+mv g5h4 nodes=10001 0.25s
+POS .b...b..b.b..bb.ww.ww..w.w...... w 5 MV g5h4
+POS .b...b..b.b..b.www.bw..w.w...... w 7 MV h6f4
+POS .b...b..b....b.www.bw....w...... w 0 MV c5e3
+D9 nodes=10001
+mv h4g3 nodes=10001 0.35s
+POS .b......b.....bww..bw....w...... w 0 MV h4g3
+D8 nodes=10001
+mv g3f2 nodes=10001 0.26s
+POS .b......b..w..b.w...w.b..w...... w 2 MV g3f2
+D7 nodes=10001
+mv f2e1 nodes=10001 0.41s
+POS .b....w.b.....b.w...w....wb..... w 4 MV f2e1
+D7 nodes=10001
+mv b6c5 nodes=10001 0.41s
+POS .bW.....b.......w.b.w....wb..... w 6 MV b6c5
+D7 nodes=10001
+mv c7b6 nodes=10001 0.42s
+POS .bW.....b.......wwb......w...B.. w 8 MV c7b6
+D7 nodes=10001
+mv c5d4 nodes=10001 0.39s
+POS .bW.....b.......ww..w.b......B.. w 10 MV c5d4
+D7 nodes=10001
+mv d4e3 nodes=10001 0.30s
+POS .bW.....b....w..w...w......b.B.. w 12 MV d4e3
+D7 nodes=10001
+mv e3f2 nodes=10001 0.44s
+POS .bW.....b.w.....w...w........BB. w 14 MV e3f2
+D7 nodes=10001
+mv b6c5 nodes=10001 0.49s
+POS .bW...w.b.......w...w.....B..B.. w 16 MV b6c5
+D6 nodes=10001
+mv c5d4 nodes=10001 0.43s
+POS .bW...w.b.......ww....B......B.. w 18 MV c5d4
+D7 nodes=10001
+mv d4e3 nodes=10001 0.37s
+POS .bW...w.b....w..w.B..........B.. w 20 MV d4e3
+D7 nodes=10001
+mv f2g1 nodes=10001 0.29s
+POS .bW...w.b.w.....w.B......B...... w 22 MV f2g1
+D6 nodes=10001
+mv g1h2 nodes=10001 0.31s
+POS .bWW....b.w.....w.B..B.......... w 24 MV g1h2
+D6 nodes=10001
+mv e3f2 nodes=10001 0.34s
+POS .bW....Wb.w.....w.B......B...... w 26 MV e3f2
+D7 nodes=10001
+mv f2g1 nodes=10001 0.47s
+POS .bW...wWb.......w.B..B.......... w 28 MV f2g1
+D7 nodes=10001
+mv h2g3 nodes=10001 0.36s
+POS .bWW...Wb....B..w....B.......... w 30 MV h2g3
+D6 nodes=10001
+mv e1f2 nodes=10001 0.33s
+POS .bWW....b..W.B..w.B............. w 32 MV e1f2
+D6 nodes=10001
+mv f2e1 nodes=10001 0.36s
+POS .b.W..W.b..W.B..w....B.......... w 34 MV f2e1
+D6 nodes=10001
+mv e1f2 nodes=10001 0.33s
+POS .bWW....b..W.B..w.B............. w 36 MV e1f2
+D6 nodes=10001
+mv f2e1 nodes=10001 0.31s
+POS .b.W..W.b..W....wBB............. w 38 MV f2e1
+game 8: draw vs Alpha-beta, depth 4 by no_capture
+D5 nodes=10001
+mv e3d4 nodes=10001 0.47s
+POS bbbbb.bbbbbb..bw....ww.wwwwwwwww b 4 MV e3d4
+D5 nodes=10001
+mv d4f6 nodes=10001 0.41s
+POS bbbbb.bbbb.b.bbw..w.w..wwwwwwwww b 6 MV d4f6
+POS bbbbb.bbbb.b..bw..w.w..wwww.wwww b 0 MV f4d6
+D5 nodes=10001
+mv f2e3 nodes=10001 0.42s
+POS bbbbb.bbbb.b...w..w.w..ww.w.wwww b 0 MV f2e3
+POS bbbbb.wbbbb.......w.w..ww.w.wwww b 0 MV e1g3
+D5 nodes=10001
+mv e3f4 nodes=10001 0.39s
+POS bb.bb..bbbbb......w.ww.ww...wwww b 1 MV e3f4
+D5 nodes=10001
+mv c3b4 nodes=10001 0.38s
+POS bb.bb..bbb.b..b...w.ww.ww..wwww. b 3 MV c3b4
+D5 nodes=10001
+mv c1d2 nodes=10001 0.44s
+POS bb.bb..bb..bb.b...w.wwwww...www. b 5 MV c1d2
+D5 nodes=10001
+mv b4c5 nodes=10001 0.34s
+POS b..bbb.bb..bb.b.w.w..wwww...www. b 7 MV b4c5
+D6 nodes=10001
+mv a3c5 nodes=10001 0.39s
+POS b..bbb.bb..bw.b.w.w...www...www. b 0 MV a3c5
+POS b..bbb.b...b..b.wbw...wwww..w.w. b 1 MV f4d6
+D5 nodes=10001
+mv g3f4 nodes=10001 0.44s
+POS b..bbb.b...b....wbw...www...w.w. b 0 MV g3f4
+POS b..bbb.b...w....wb....www...w.w. b 0 MV h2f4
+D6 nodes=10001
+mv f4e5 nodes=10001 0.32s
+POS b..bbb........b.wb.w...ww...w.w. b 1 MV f4e5
+D5 nodes=10001
+mv d2c3 nodes=10001 0.47s
+POS b..bbb........w.wbb....ww...w.w. b 3 MV d2c3
+D6 nodes=10001
+mv c3b4 nodes=10001 0.40s
+POS b..bb....bw.....wbb....ww...w.w. b 5 MV c3b4
+POS b..bb....ww......bb....ww...w.w. b 0 MV b2d4
+D6 nodes=10001
+mv c5d6 nodes=10001 0.33s
+POS b..b.w.......b...bb....ww...w.w. b 1 MV c5d6
+D6 nodes=10001
+mv e5f6 nodes=10001 0.35s
+POS b..b.w.......b....b.wb.w....w.w. b 3 MV e5f6
+D6 nodes=10001
+mv f6g7 nodes=10001 0.29s
+POS b.Wb.........b......wbbw....w.w. b 5 MV f6g7
+D6 nodes=10001
+mv g7h8 nodes=10001 0.37s
+POS b.Wb.........b.....wwb.....bw.w. b 7 MV g7h8
+D5 nodes=10001
+mv d4e5 nodes=10001 0.44s
+POS b.Wb.........bw.....wb......w.wB b 9 MV d4e5
+D5 nodes=10001
+mv d6c7 nodes=10001 0.33s
+POS b..b.W........w...b.wb......w.wB b 11 MV d6c7
+POS b..b.W........w...b.ww........wB b 0 MV e5c7
+D6 nodes=10001
+mv a1b2 nodes=10001 0.24s
+POS b..b.W........w.w........b....wB b 1 MV a1b2
+D5 nodes=3001
+mv c7d8 nodes=3001 0.09s
+POS ...bbW....w.....w........b....wB b 3 MV c7d8
+D5 nodes=3001
+mv b2a3 nodes=3001 0.11s
+POS ...bbW....w.w................BwB b 5 MV b2a3
+D6 nodes=3001
+mv a3b4 nodes=3001 0.10s
+POS ...b.W..bww..................BwB b 7 MV a3b4
+D5 nodes=3001
+mv b4a5 nodes=3001 0.12s
+POS ...bwW....w.b................BwB b 9 MV b4a5
+D5 nodes=3001
+mv a5b6 nodes=3001 0.10s
+POS .W.b.W....w.....b............BwB b 11 MV a5b6
+D5 nodes=3001
+mv b6a7 nodes=3001 0.10s
+POS .W.b.....Ww.........b........BwB b 13 MV b6a7
+D5 nodes=3001
+mv a7b8 nodes=3001 0.11s
+POS .W.b.w...W..............b....BwB b 15 MV a7b8
+D5 nodes=3001
+mv b8a7 nodes=3001 0.13s
+POS .WWb.....W..................BBwB b 17 MV b8a7
+D5 nodes=3001
+mv a7b8 nodes=3001 0.15s
+POS ..Wb.W...W..............B....BwB b 19 MV a7b8
+D5 nodes=3001
+mv b8a7 nodes=3001 0.15s
+POS ..Wb.....WW.................BBwB b 21 MV b8a7
+D5 nodes=3001
+mv a7b8 nodes=3001 0.13s
+POS ...b..W..WW.............B....BwB b 23 MV a7b8
+D5 nodes=3001
+mv b8a7 nodes=3001 0.15s
+POS ...b..W...W..W..............BBwB b 25 MV b8a7
+D4 nodes=3001
+mv a7b8 nodes=3001 0.11s
+POS ...b......WW.W..........B....BwB b 27 MV a7b8
+D5 nodes=3001
+mv b8c7 nodes=3001 0.11s
+POS ...b......W..WW.............BBwB b 29 MV b8c7
+D5 nodes=3001
+mv c7d6 nodes=3001 0.08s
+POS ...b......W..W....W......B...BwB b 31 MV c7d6
+POS ...b......W..W...........W...BwB b 0 MV d8b6
+D5 nodes=3001
+mv g1f2 nodes=3001 0.10s
+POS ...b.........WW.....B.........wB b 1 MV g1f2
+D5 nodes=3001
+mv f2g3 nodes=3001 0.09s
+POS ......b......W....W.B.........wB b 3 MV f2g3
+POS ...........b.W....W.B......w...B b 5 MV h8f6
+D6 nodes=3001
+mv g3h4 nodes=3001 0.08s
+POS ...........b.W......B......W.... b 0 MV g3h4
+D7 nodes=3001
+mv b6c7 nodes=3001 0.08s
+POS .............W.b....B.W......... b 2 MV b6c7
+D8 nodes=3001
+mv c7b8 nodes=3001 0.10s
+POS ...............b..W...W..B...... b 4 MV c7b8
+D7 nodes=3001
+mv b8a7 nodes=3001 0.14s
+POS ...............b.....WW.....B... b 6 MV b8a7
+D7 nodes=3001
+mv a7b8 nodes=3001 0.15s
+POS ...............b.W....W.B....... b 8 MV a7b8
+D7 nodes=3001
+mv b8a7 nodes=3001 0.10s
+POS ...............b.....WW.....B... b 10 MV b8a7
+D7 nodes=3001
+mv a7b8 nodes=3001 0.07s
+POS ...............b.W....W.B....... b 12 MV a7b8
+D7 nodes=3001
+mv b8a7 nodes=3001 0.09s
+POS ...............b.....WW.....B... b 14 MV b8a7
+D7 nodes=3001
+mv a7b8 nodes=3001 0.07s
+POS ...............b.W....W.B....... b 16 MV a7b8
+D7 nodes=3001
+mv b8a7 nodes=3001 0.05s
+POS ...............b.....WW.....B... b 18 MV b8a7
+D7 nodes=3001
+mv a7b8 nodes=3001 0.07s
+POS ...............b.W....W.B....... b 20 MV a7b8
+D7 nodes=3001
+mv b8a7 nodes=3001 0.13s
+POS ...............b.....WW.....B... b 22 MV b8a7
+D7 nodes=3001
+mv a7b8 nodes=3001 0.13s
+POS ...............b.W....W.B....... b 24 MV a7b8
+D7 nodes=3001
+mv b8a7 nodes=3001 0.11s
+POS ...............b.....WW.....B... b 26 MV b8a7
+D7 nodes=3001
+mv a7b8 nodes=3001 0.09s
+POS ...............b.W....W.B....... b 28 MV a7b8
+D7 nodes=3001
+mv b8a7 nodes=3001 0.08s
+POS ...............b.....WW.....B... b 30 MV b8a7
+D7 nodes=3001
+mv a7b8 nodes=3001 0.04s
+POS ...............b.W....W.B....... b 32 MV a7b8
+D7 nodes=3001
+mv b8a7 nodes=3001 0.08s
+POS ...............b.....WW.....B... b 34 MV b8a7
+D7 nodes=3001
+mv a7b8 nodes=3001 0.12s
+POS ...............b.W....W.B....... b 36 MV a7b8
+D7 nodes=3001
+mv b8a7 nodes=3001 0.14s
+POS ...............b.....WW.....B... b 38 MV b8a7
+game 9: draw vs Alpha-beta, depth 4 by no_capture
+D4 nodes=3001
+mv a7b6 nodes=3001 0.14s
+POS bbbbb.bbbbbb..b.w....wwwwwwwwwww w 3 MV a7b6
+D3 nodes=3001
+mv b8a7 nodes=3001 0.13s
+POS bbbbb.bbbbb...bbw...wwww.wwwwwww w 5 MV b8a7
+D4 nodes=3001
+mv f6g5 nodes=3001 0.09s
+POS bbbbb.bb.bb.b.bbw...wwwwwwww.www w 7 MV f6g5
+D4 nodes=3001
+mv e7g5 nodes=3001 0.41s
+POS bbbbb.bb.bb.b.b.w...wwbwwwww.www w 0 MV e7g5
+POS bbbbb.bb..b.bbb.w..www.www.w.www w 1 MV a5c3
+D4 nodes=3001
+mv g7f6 nodes=3001 0.52s
+POS bbbbb.bb.wb...b...bwww.www.w.www w 1 MV g7f6
+POS bbbbb.bb.wb...b....www.www.b.www w 0 MV h8f6
+D4 nodes=3001
+mv b6c5 nodes=3001 0.36s
+POS bbbb..bb..b..bb....wwwwwww...ww. w 0 MV b6c5
+D5 nodes=3001
+mv a7c5 nodes=3001 0.18s
+POS bbbb..bb..b...b....wbwwwww...ww. w 0 MV a7c5
+D4 nodes=3001
+mv c7b6 nodes=3001 0.15s
+POS .bbbb.bb..b...b..w.w.www.w...ww. w 1 MV c7b6
+D4 nodes=3001
+mv b6a5 nodes=3001 0.18s
+POS .bbb..bb.bb...b..w.wwwww.....ww. w 3 MV b6a5
+D4 nodes=3001
+mv c5b4 nodes=3001 0.17s
+POS .bbb..bb..b..bb.ww.w.www.....ww. w 5 MV c5b4
+D4 nodes=3001
+mv b4a3 nodes=3001 0.18s
+POS .bbb..b...bbwbb.w..w.www.....ww. w 7 MV b4a3
+D3 nodes=3001
+mv f8e7 nodes=3001 0.11s
+POS .bbb..b.w.b..bbbw..w.www.....ww. w 9 MV f8e7
+D4 nodes=3001
+mv a5b4 nodes=3001 0.16s
+POS .b.b.bb.w.b..bbbw..w.www..w..w.. w 11 MV a5b4
+D4 nodes=3001
+mv f6e5 nodes=3001 0.14s
+POS .b.b.b..w.bbwbbb...w.www..w..w.. w 13 MV f6e5
+D4 nodes=3001
+mv d6c5 nodes=3001 0.15s
+POS .b.b.b..w.bbw.bb...w.wbw..w..w.. w 0 MV d6c5
+D4 nodes=3001
+mv e7f6 nodes=3001 0.12s
+POS .b.b.b..w.bbw.bb.w.w...w..wb.w.. w 2 MV e7f6
+D4 nodes=3001
+mv d8c7 nodes=3001 0.13s
+POS .b.b.b..w.bbw.bb.w.w..ww.....wB. w 4 MV d8c7
+D4 nodes=3001
+mv c7b6 nodes=3001 0.13s
+POS .b.b.b..w.bbw.bb.w.w..ww.w.B.... w 6 MV c7b6
+D6 nodes=3001
+mv b6a5 nodes=3001 0.13s
+POS .b.b.b..w.bbw.bb.wBww..w........ w 0 MV b6a5
+D28 nodes=2367
+mv b4c3 nodes=2367 0.03s
+POS .b.b.b..w.bbw.b.wwB...bw........ w 0 MV b4c3
+D6 nodes=3001
+mv a5b4 nodes=3001 0.09s
+POS .b.b....w.bb..b.w.B..bbw........ w 0 MV a5b4
+D28 nodes=398
+mv b4c3 nodes=398 0.01s
+POS .b.b....w.bbwBb......bbw........ w 2 MV b4c3
+POS .b.bB...w.bb..b......bbw........ w 0 MV h6g5
+game 10: loss vs Alpha-beta, depth 4 by no_moves
+D5 nodes=3001
+mv b4d6 nodes=3001 0.12s
+POS bbbbbbbbb..bb.b..ww...wwwwwwwwww b 4 MV b4d6
+POS bbbbbbbbb..b..b..ww...wwww.wwwww b 0 MV f4d6
+D4 nodes=3001
+mv b2c3 nodes=3001 0.15s
+POS bbbbbbbbb..b.....ww...www..wwwww b 0 MV b2c3
+D3 nodes=3001
+mv g3f4 nodes=3001 0.15s
+POS bbbb.bbbbb.b.....ww...wwww.ww.ww b 2 MV g3f4
+D4 nodes=3001
+mv f2h4 nodes=3001 0.10s
+POS bbbb.bbbbb.w.....w....wwww.ww.ww b 0 MV f2h4
+D4 nodes=3001
+mv c3d4 nodes=3001 0.18s
+POS bbbb.b.bbb.....b.w...wwww..ww.ww b 1 MV c3d4
+POS bbbb.b.bb.w....b.....wwww..ww.ww b 0 MV d2f4
+D4 nodes=3001
+mv a3b4 nodes=3001 0.14s
+POS bbbb...bb.....bb....wwww...ww.ww b 1 MV a3b4
+D3 nodes=3001
+mv b4a5 nodes=3001 0.11s
+POS bbbb...b....b.bb.w...www...ww.ww b 3 MV b4a5
+D4 nodes=3001
+mv a5b6 nodes=3001 0.11s
+POS bbbb...b....w.bbb....www...ww.ww b 5 MV a5b6
+D3 nodes=3001
+mv b6a7 nodes=3001 0.10s
+POS bbbb...b.w....bb....bwww...ww.ww b 7 MV b6a7
+D4 nodes=3001
+mv c1b2 nodes=3001 0.15s
+POS bbbb...b.w....bb.w....wwb..ww.ww b 9 MV c1b2
+POS b.bbb..b.w..w.bb......wwb..ww.ww b 11 MV b2d4
+POS b.bb...b....wbbb...w...wb..ww.ww b 1 MV h4f6
+D5 nodes=3001
+mv h2g3 nodes=3001 0.11s
+POS b.bb...b.w..w.b........wb...w.ww b 0 MV h2g3
+D5 nodes=3001
+mv g3h4 nodes=3001 0.11s
+POS b.bb....ww.b..b........wb...w.ww b 2 MV g3h4
+D5 nodes=3001
+mv e1d2 nodes=3001 0.14s
+POS b.bbw....w....bb.......wb...w.ww b 4 MV e1d2
+POS b.Wbw.........bb.......wb...w.ww b 0 MV a1c3
+D5 nodes=3001
+mv c3b4 nodes=3001 0.11s
+POS ...b.W...b....bb.......wb...w.ww b 1 MV c3b4
+D5 nodes=3001
+mv b4a5 nodes=3001 0.11s
+POS ...b.....W..b.bb.......wb...w.ww b 3 MV b4a5
+D5 nodes=3001
+mv g1f2 nodes=3001 0.14s
+POS ...b.....W....bbb......wb..ww.w. b 5 MV g1f2
+D5 nodes=3001
+mv a5b6 nodes=3001 0.09s
+POS ......b......Wbbb......wb..ww.w. b 7 MV a5b6
+D5 nodes=3001
+mv f2g3 nodes=3001 0.08s
+POS ......b......Wbb....b..wb.www... b 9 MV f2g3
+D6 nodes=3001
+mv b6c7 nodes=3001 0.07s
+POS ...........b.Wbb....b.wwb..ww... b 11 MV b6c7
+D6 nodes=3001
+mv a7b8 nodes=3001 0.08s
+POS ...........b.Wbb.....wwwb..w.... b 0 MV a7b8
+D5 nodes=3001
+mv b8c7 nodes=3001 0.10s
+POS ...........b.Wbb..w..w.w...wB... b 2 MV b8c7
+D5 nodes=3001
+mv c7d8 nodes=3001 0.09s
+POS ...........b.Wbb..w..www.B...... b 4 MV c7d8
+D6 nodes=3001
+mv d8e7 nodes=3001 0.08s
+POS ..........Wb..bb..w..www.....B.. b 6 MV d8e7
+POS ...........b...b..wW.www..B..... b 0 MV e7c5
+D6 nodes=3001
+mv c5d6 nodes=3001 0.09s
+POS ...........b..Wb.Bw...ww........ b 1 MV c5d6
+POS .......W.......b..w..Bww........ b 0 MV d6f4
+D7 nodes=3001
+mv h4g5 nodes=3001 0.11s
+POS ...W..........Bb......ww........ b 1 MV h4g5
+D12 nodes=3001
+mv f4e5 nodes=3001 0.08s
+POS ...W..........Bw.......w........ b 0 MV f4e5
+D10 nodes=3001
+mv e5d6 nodes=3001 0.10s
+POS ...W...........w..Bw............ b 2 MV e5d6
+D11 nodes=3001
+mv d6c7 nodes=3001 0.05s
+POS ...W..........ww.....B.......... b 4 MV d6c7
+D11 nodes=3001
+mv c7d6 nodes=3001 0.04s
+POS ...W.......w..w..........B...... b 6 MV c7d6
+D8 nodes=3001
+mv d6e5 nodes=3001 0.05s
+POS ......W....w..w......B.......... b 8 MV d6e5
+D8 nodes=3001
+mv e5d6 nodes=3001 0.07s
+POS ..........Ww..w...B............. b 10 MV e5d6
+D8 nodes=3001
+mv d6c7 nodes=3001 0.07s
+POS ...........w.Ww......B.......... b 12 MV d6c7
+D8 nodes=3001
+mv c7b8 nodes=3001 0.08s
+POS ......w......Ww..........B...... b 14 MV c7b8
+D7 nodes=3001
+mv b8c7 nodes=3001 0.07s
+POS ..W..........Ww.............B... b 16 MV b8c7
+D7 nodes=3001
+mv c7b8 nodes=3001 0.08s
+POS .....W.......Ww..........B...... b 18 MV c7b8
+D7 nodes=3001
+mv b8c7 nodes=3001 0.08s
+POS ..........W..Ww.............B... b 20 MV b8c7
+D7 nodes=3001
+mv c7b8 nodes=3001 0.08s
+POS ..........W...w..W.......B...... b 22 MV c7b8
+D7 nodes=3001
+mv b8a7 nodes=3001 0.12s
+POS ..........W...w......W......B... b 24 MV b8a7
+D7 nodes=3001
+mv a7b8 nodes=3001 0.08s
+POS ..........W...w..W......B....... b 26 MV a7b8
+D7 nodes=3001
+mv b8a7 nodes=3001 0.07s
+POS ..........W...w......W......B... b 28 MV b8a7
+D7 nodes=3001
+mv a7b8 nodes=3001 0.11s
+POS ..........W...w..W......B....... b 30 MV a7b8
+D7 nodes=3001
+mv b8a7 nodes=3001 0.09s
+POS ..........W...w......W......B... b 32 MV b8a7
+D7 nodes=3001
+mv a7b8 nodes=3001 0.10s
+POS ..........W...w..W......B....... b 34 MV a7b8
+D7 nodes=3001
+mv b8a7 nodes=3001 0.12s
+POS ..........W...w......W......B... b 36 MV b8a7
+D7 nodes=3001
+mv a7b8 nodes=3001 0.10s
+POS ..........W...w..W......B....... b 38 MV a7b8
+game 11: draw vs Alpha-beta, depth 4 by no_capture
+D4 nodes=3001
+mv g5h4 nodes=3001 0.16s
+POS bbbb.bbbbbbb.b.....www.wwwwwwwww w 3 MV g5h4
+POS bbbb.bbbbbbb...w..b.ww.wwwwwwwww w 5 MV d6f4
+D4 nodes=3001
+mv c7d6 nodes=3001 0.33s
+POS bbbb.bbbbbb....w..b.w..wwwwwwwww w 0 MV c7d6
+POS bbbb.bbbbbb....w....w..wwbwwwwww w 0 MV b8d6
+D4 nodes=3001
+mv g7f6 nodes=3001 0.28s
+POS bbbb.bb.bbbb...w....ww.ww.ww.www w 1 MV g7f6
+D4 nodes=3001
+mv f6g5 nodes=3001 0.15s
+POS bbbb.bb.bbb...bw....wwwww.w..www w 3 MV f6g5
+D3 nodes=3001
+mv b6a5 nodes=3001 0.12s
+POS bbbb.bb.b.b.b.bw...www.ww.w..www w 5 MV b6a5
+POS bbbb.bb.b.b...bwwb.w.w.ww.w..www w 7 MV d6b4
+D4 nodes=3001
+mv e7d6 nodes=3001 0.11s
+POS bbbb.bb...b...bwwb.w...ww.w..www w 0 MV e7d6
+D5 nodes=3001
+mv f8d6 nodes=3001 0.16s
+POS bbbb.bb...b...bww..w...ww.b..www w 0 MV f8d6
+D4 nodes=3001
+mv a7b6 nodes=3001 0.15s
+POS bbbb..b..bb...bww..w.w.ww....w.w w 1 MV a7b6
+D4 nodes=3001
+mv d6c5 nodes=3001 0.10s
+POS bbbb..b...b..bbww..www.w.....w.w w 3 MV d6c5
+D5 nodes=3001
+mv a5b4 nodes=3001 0.12s
+POS .bbbb.b...b..bbwww.ww..w.....w.w w 5 MV a5b4
+POS .bbb..b..bb.wbbw.w.ww..w.....w.w w 7 MV b4d2
+D4 nodes=3001
+mv d8e7 nodes=3001 0.10s
+POS .b.b..b..bb..bbw.w.ww..w.....w.w w 0 MV d8e7
+D4 nodes=3001
+mv b6a5 nodes=3001 0.07s
+POS .b.b..b..bb...bw.wbww..w..w....w w 2 MV b6a5
+D4 nodes=3001
+mv e7f6 nodes=3001 0.10s
+POS .b.b..b..bb...bwww.w.b.w..w....w w 4 MV e7f6
+D4 nodes=3001
+mv a5b4 nodes=3001 0.10s
+POS .b.b..b...b..bbwww.w.bww.......w w 6 MV a5b4
+D4 nodes=3001
+mv f6e5 nodes=3001 0.10s
+POS .b.b..b...b.w.bw...wbbww.......w w 0 MV f6e5
+POS .b.b......bbw.bw..wwbb.w.......w w 2 MV h4f2
+POS .b....wb..b.w.b...wwbb.w.......w w 1 MV e5g3
+D5 nodes=3001
+mv f2e1 nodes=3001 0.13s
+POS .b....w...b.w.b....wbb.w.......w w 0 MV f2e1
+D5 nodes=3001
+mv b4a3 nodes=3001 0.12s
+POS .bW.......b.w.....bwbb.w.......w w 2 MV b4a3
+D5 nodes=3001
+mv g5f4 nodes=3001 0.12s
+POS .bW.....w....b....bwbb.w.......w w 4 MV g5f4
+D5 nodes=3001
+mv f4e3 nodes=3001 0.16s
+POS .bW.....w....bw...b..b.w.b.....w w 6 MV f4e3
+D5 nodes=3001
+mv e3f2 nodes=3001 0.11s
+POS .bW.....w.w..b....b..b.w.....B.w w 8 MV e3f2
+D5 nodes=3001
+mv f2g1 nodes=3001 0.11s
+POS .bW...w.w....b....b....w..b..B.w w 10 MV f2g1
+D5 nodes=3001
+mv h6g5 nodes=3001 0.13s
+POS .bWW....w....b....b....w.....BBw w 12 MV h6g5
+D5 nodes=3001
+mv g5f4 nodes=3001 0.11s
+POS .bWW....w....b....bw......B..B.w w 14 MV g5f4
+D5 nodes=3001
+mv f4g3 nodes=3001 0.07s
+POS .bWW....w....bw.......b...B..B.w w 16 MV f4g3
+D5 nodes=3001
+mv g3h2 nodes=3001 0.08s
+POS .bWW....w..w.b.......Bb......B.w w 18 MV g3h2
+D5 nodes=3001
+mv g1f2 nodes=3001 0.08s
+POS .bWW...ww....b.......B....b..B.w w 20 MV g1f2
+D4 nodes=3001
+mv h2g1 nodes=3001 0.05s
+POS .bW...Www....b.......B.......BBw w 22 MV h2g1
+D5 nodes=3001
+mv h8g7 nodes=3001 0.06s
+POS .bWW..W.w....b.......B....B..B.w w 24 MV h8g7
+D4 nodes=3001
+mv g7h6 nodes=3001 0.17s
+POS .bWW..W.w....b...B........Bw.B.. w 26 MV g7h6
+D4 nodes=3001
+mv h6g5 nodes=3001 0.16s
+POS .bWW..W.w....b...B.....w.BB..... w 28 MV h6g5
+D4 nodes=3001
+mv f2g3 nodes=3001 0.17s
+POS .bWW..W.w....b...B.w.B....B..... w 30 MV f2g3
+D4 nodes=3001
+mv g5f4 nodes=3001 0.10s
+POS .bWW....w..W.b...B.w.BB......... w 32 MV g5f4
+D4 nodes=3001
+mv f4e3 nodes=3001 0.07s
+POS .bWW....w..W.bw..B.B.B.......... w 34 MV f4e3
+D4 nodes=3001
+mv g1h2 nodes=3001 0.07s
+POS .bWW....w.wW.b...BBB............ w 36 MV g1h2
+D4 nodes=3001
+mv g3f4 nodes=3001 0.06s
+POS .bW....Ww.wW.b...B.B.B.......... w 38 MV g3f4
+game 12: draw vs Alpha-beta, depth 4 by no_capture
+POS bbbbbbbbbb....bb.ww.w..wwwwwwwww b 4 MV f4d6
+D3 nodes=3001
+mv f2e3 nodes=3001 0.12s
+POS bbbbbbbbbb.....b.ww.w..ww.wwwwww b 0 MV f2e3
+POS bbbbbb.bbbb..w.b..w.w..ww.wwwwww b 2 MV e3c5
+D4 nodes=3001
+mv h4g5 nodes=3001 0.17s
+POS bbbbbb.bbb...w.b..w....ww.wwwwww b 0 MV h4g5
+D4 nodes=3001
+mv e1f2 nodes=3001 0.15s
+POS bbbbbb.bbb...ww...w.....w.wwwwww b 0 MV e1f2
+D4 nodes=3001
+mv d2e3 nodes=3001 0.12s
+POS bb.bbbbbbb...ww...w..w..w..wwwww b 2 MV d2e3
+POS bb.bbwbbbb...w....w..w..w..wwwww b 0 MV c1e3c5e7
+D5 nodes=3001
+mv f2e3 nodes=3001 0.09s
+POS b..bb.bbbb........w..w..w..www.w b 0 MV f2e3
+D4 nodes=3001
+mv c3d4 nodes=3001 0.15s
+POS b..bb..bbbb.......w.ww.....www.w b 2 MV c3d4
+POS b..bb..bbwb.........ww.....www.w b 0 MV b2d4
+D5 nodes=3001
+mv h2g3 nodes=3001 0.31s
+POS b..b...bb.b..b......ww...w.w.w.w b 1 MV h2g3
+POS b..b....b.bb.b...w...w...w.w.w.w b 3 MV d4b6
+D5 nodes=3001
+mv e3f4 nodes=3001 0.18s
+POS b..b....b.bb....w....w.....w.w.w b 0 MV e3f4
+D5 nodes=3001
+mv g3h4 nodes=3001 0.09s
+POS b..b....b..b..b.w....ww......w.w b 2 MV g3h4
+D5 nodes=3001
+mv a1b2 nodes=3001 0.13s
+POS b..b....b.....bbw....ww....w.w.. b 4 MV a1b2
+D5 nodes=3001
+mv g1h2 nodes=3001 0.11s
+POS ...bb...b.....bbw.w..w.....w.w.. b 6 MV g1h2
+POS ....b..bb..w...bw....w.....w.w.. b 0 MV h2f4
+D6 nodes=3001
+mv b2c3 nodes=3001 0.04s
+POS ....b...b.....bbw....ww......w.. b 1 MV b2c3
+D6 nodes=3001
+mv f4g5 nodes=3001 0.08s
+POS ........bb....bbw.w..w.......w.. b 3 MV f4g5
+D6 nodes=3001
+mv g5f6 nodes=3001 0.08s
+POS ........bb.....bwwwb.........w.. b 5 MV g5f6
+D7 nodes=3001
+mv h4g5 nodes=3001 0.09s
+POS ........bb...w.bw.w...b......w.. b 7 MV h4g5
+D7 nodes=3001
+mv f6g7 nodes=3001 0.08s
+POS ....w...b.......w.wb..b......w.. b 0 MV f6g7
+D6 nodes=3001
+mv g7f8 nodes=3001 0.10s
+POS .W......b.......w.wb.......b.w.. b 2 MV g7f8
+D6 nodes=3001
+mv g5f6 nodes=3001 0.11s
+POS .W......b....w..w..b.........wB. b 4 MV g5f6
+D6 nodes=3001
+mv f6g7 nodes=3001 0.10s
+POS .W......b.w.....w.....b......wB. b 6 MV f6g7
+D6 nodes=3001
+mv g7h8 nodes=3001 0.09s
+POS .W....w.b.......w..........b.wB. b 8 MV g7h8
+D6 nodes=3001
+mv h8g7 nodes=3001 0.10s
+POS .WW.....b.......w............wBB b 10 MV h8g7
+D6 nodes=3001
+mv g7f6 nodes=3001 0.15s
+POS ..W..W..b.......w..........B.wB. b 12 MV g7f6
+D5 nodes=3001
+mv f6g7 nodes=3001 0.09s
+POS ..W.....b.W.....w.....B......wB. b 14 MV f6g7
+D5 nodes=3001
+mv g7f6 nodes=3001 0.09s
+POS ......W.b.W.....w..........B.wB. b 16 MV g7f6
+D5 nodes=3001
+mv f6g7 nodes=3001 0.11s
+POS ......W.b.....W.w.....B......wB. b 18 MV f6g7
+D5 nodes=3001
+mv g7f6 nodes=3001 0.10s
+POS ......W.b.W.....w..........B.wB. b 20 MV g7f6
+D5 nodes=3001
+mv f6g7 nodes=3001 0.18s
+POS ......W.b.....W.w.....B......wB. b 22 MV f6g7
+D5 nodes=3001
+mv g7f6 nodes=3001 0.12s
+POS ......W.b.W.....w..........B.wB. b 24 MV g7f6
+D5 nodes=3001
+mv f6g7 nodes=3001 0.13s
+POS ......W.b.....W.w.....B......wB. b 26 MV f6g7
+D5 nodes=3001
+mv g7f6 nodes=3001 0.09s
+POS ......W.b.W.....w..........B.wB. b 28 MV g7f6
+D5 nodes=3001
+mv f6g7 nodes=3001 0.09s
+POS ......W.b.....W.w.....B......wB. b 30 MV f6g7
+D5 nodes=3001
+mv g7f6 nodes=3001 0.10s
+POS ......W.b.W.....w..........B.wB. b 32 MV g7f6
+D5 nodes=3001
+mv f6g7 nodes=3001 0.13s
+POS ......W.b.....W.w.....B......wB. b 34 MV f6g7
+D5 nodes=3001
+mv g7f6 nodes=3001 0.07s
+POS ......W.b.W.....w..........B.wB. b 36 MV g7f6
+D5 nodes=3001
+mv f6g7 nodes=3001 0.04s
+POS ......W.b....W..w.....B......wB. b 38 MV f6g7
+game 13: draw vs Alpha-beta, depth 4 by no_capture
+POS bbbbbbbbb..bbb...w..w.wwwwwwwwww w 3 MV c5e3
+D4 nodes=3001
+mv b6c5 nodes=3001 0.14s
+POS bbbbbb.bb..bbb......w.wwwwwwwwww w 0 MV b6c5
+D5 nodes=3001
+mv e7c5e3 nodes=3001 0.17s
+POS bbbbbb.bb..b.b.......bwwwwwwwwww w 0 MV e7c5e3
+D4 nodes=3001
+mv d8e7 nodes=3001 0.13s
+POS bbbbb..bb..b..b.......wwww.wwwww w 0 MV d8e7
+D4 nodes=3001
+mv c7b6 nodes=3001 0.12s
+POS bbbb...bbb.b..b.......wwwwwww.ww w 2 MV c7b6
+D4 nodes=3001
+mv b6a5 nodes=3001 0.13s
+POS .bbbb..bbb.b..b.....w.www.www.ww w 4 MV b6a5
+D4 nodes=3001
+mv a7b6 nodes=3001 0.11s
+POS .bbbb..bbb....bbw.....www.www.ww w 6 MV a7b6
+D3 nodes=3001
+mv b6c5 nodes=3001 0.15s
+POS .bbbb...bb.b..bbw...w.ww..www.ww w 8 MV b6c5
+POS .bbbb...b..b.bbbww....ww..www.ww w 10 MV c5e3
+D3 nodes=3001
+mv f6e5 nodes=3001 0.18s
+POS .bbb....bbwb..bbw.....ww..www.ww w 1 MV f6e5
+POS .bbb....bbwb...bw....b.w..www.ww w 0 MV e7c5
+D4 nodes=3001
+mv b8a7 nodes=3001 0.14s
+POS .b.b..b.bbwb...bww.....w...ww.ww w 1 MV b8a7
+POS .b.b....bb.b...bw...b..ww..w..ww w 0 MV a7c5
+D4 nodes=3001
+mv f8e7 nodes=3001 0.13s
+POS .b.b....bb....bbww.....w...w..ww w 1 MV f8e7
+D5 nodes=3001
+mv g7f6 nodes=3001 0.09s
+POS ...bb...bb....bbww.....w..ww...w w 3 MV g7f6
+POS ...bb...bb.....bwwb...ww..w....w w 5 MV f6d4
+D6 nodes=3001
+mv e7f6 nodes=3001 0.10s
+POS ...bb...b......bwwb....w..w....w w 0 MV e7f6
+POS ...bb...b......bww.....w...b...w w 0 MV h8f6
+D6 nodes=3001
+mv f6e5 nodes=3001 0.08s
+POS ...b....bb.....bww....ww........ w 1 MV f6e5
+POS ...b....bb......wwwb...w........ w 3 MV h6f4
+POS ...b.....b..b.w.www............. w 1 MV c5a3
+D2 nodes=124
+mv a3b2 nodes=124 0.00s
+POS ......b.wb....w.w.w............. w 1 MV a3b2
+POS ....w....b.b..w.w.w............. w 3 MV f4h2
+POS ....w..w....b...w.w............. w 1 MV a5c3
+game 14: win vs Alpha-beta, depth 4 by no_moves
+D5 nodes=3001
+mv e3d4 nodes=3001 0.17s
+POS bbbbbbbb.bbb...wb...www.wwwwwwww b 4 MV e3d4
+POS bbbbbbbb.b.b.b.wbw...ww.wwwwwwww b 6 MV d4b6
+D4 nodes=3001
+mv c3d4 nodes=3001 0.12s
+POS bbbbbbbb.b.b...wbw...ww..wwwwwww b 0 MV c3d4
+D5 nodes=3001
+mv f2d4 nodes=3001 0.12s
+POS bbbbbbbb..wb...wb....ww..wwwwwww b 0 MV f2d4
+D5 nodes=3001
+mv e1g3 nodes=3001 0.16s
+POS bbbbbbwb.....b..b....ww..wwwwwww b 0 MV e1g3
+D4 nodes=3001
+mv b2a3 nodes=3001 0.15s
+POS bb.bbb.b...b.b..b....www.ww.wwww b 1 MV b2a3
+D4 nodes=3001
+mv d2c3 nodes=3001 0.14s
+POS bb.b.b.bb..b.b..b.w...ww.ww.wwww b 3 MV d2c3
+D4 nodes=3001
+mv c1b2 nodes=3001 0.11s
+POS bb.b...bbb.b.b..b.ww..w..ww.wwww b 5 MV c1b2
+D4 nodes=3001
+mv c3b4 nodes=3001 0.16s
+POS b..bb..bbb.b.b..b.ww.ww..w..wwww b 7 MV c3b4
+POS b..bb..bbw.bb...b..w.ww..w..wwww b 0 MV b2d4
+D4 nodes=3001
+mv d4c5 nodes=3001 0.30s
+POS b..b...bb..bbb..b.ww..w..w..wwww b 1 MV d4c5
+D4 nodes=3001
+mv c5b6 nodes=3001 0.34s
+POS b..b...bb..bbw..bb.w..w..w..wwww b 3 MV c5b6
+D5 nodes=3001
+mv g3h4 nodes=3001 0.14s
+POS b..b...bbw.bb...b..wb.w..w..wwww b 5 MV g3h4
+D5 nodes=3001
+mv h2g3 nodes=3001 0.15s
+POS b..b.w.bb...b..bb..wb.w..w..wwww b 7 MV h2g3
+D4 nodes=3001
+mv g1f2 nodes=3001 0.19s
+POS b.Wb....b..bb..bb..wb.w..w..wwww b 9 MV g1f2
+D4 nodes=3001
+mv a1b2 nodes=3001 0.23s
+POS b....Wb.b..bb..bb..wb.w..w..wwww b 11 MV a1b2
+D4 nodes=3001
+mv b6a7 nodes=3001 0.31s
+POS ....bWb.b..bb..bb..wb.w..w.wwww. b 13 MV b6a7
+D5 nodes=3001
+mv b2c3 nodes=3001 0.26s
+POS ....bWb.b..bb..bb..w..w.bwwwww.. b 15 MV b2c3
+POS .....Wb.bb.bb.wbb.....w.bwwwww.. b 17 MV g3e5
+D4 nodes=3001
+mv f2g3 nodes=3001 0.30s
+POS ....wWb.b...b..bb.......bwwwww.. b 0 MV f2g3
+D5 nodes=3001
+mv g3f4 nodes=3001 0.29s
+POS ....wW..b..bb..bb.....w.bw.www.. b 2 MV g3f4
+D5 nodes=3001
+mv b4c5 nodes=3001 0.10s
+POS ....wW..b...b.bbb.....wwbw..ww.. b 4 MV b4c5
+POS ....wW..b.....bbbb..w.wwb...ww.. b 6 MV a5c7
+POS ....wW..b...w.bb......wwb....w.. b 0 MV a3c5
+D5 nodes=3001
+mv a7b8 nodes=3001 0.11s
+POS .W...W........bb.b....wwb....w.. b 1 MV a7b8
+D6 nodes=3001
+mv c5d6 nodes=3001 0.12s
+POS .W........W...bb.b....ww....Bw.. b 3 MV c5d6
+D6 nodes=3001
+mv d6e7 nodes=3001 0.09s
+POS .W.............b...W.bww....Bw.. b 0 MV d6e7
+D5 nodes=3001
+mv e7f8 nodes=3001 0.09s
+POS .....W.........b...W..ww..b.Bw.. b 2 MV e7f8
+D5 nodes=3001
+mv f8g7 nodes=3001 0.09s
+POS .....W........Wb......ww....BwB. b 4 MV f8g7
+D5 nodes=3001
+mv b8a7 nodes=3001 0.09s
+POS .....W.........b..W...ww...BBw.. b 6 MV b8a7
+D5 nodes=3001
+mv a7b8 nodes=3001 0.13s
+POS ..........W....b..W...wwB..B.w.. b 8 MV a7b8
+D4 nodes=3001
+mv g7f8 nodes=3001 0.11s
+POS ..........W....b..W...ww..wBB... b 10 MV g7f8
+D5 nodes=3001
+mv b8c7 nodes=3001 0.11s
+POS ..........W....b..W..www....B.B. b 12 MV b8c7
+D5 nodes=3001
+mv c7b8 nodes=3001 0.16s
+POS ..........W....b.wW...ww.B....B. b 14 MV c7b8
+D6 nodes=3001
+mv b8c7 nodes=3001 0.17s
+POS ..........W..w.b..W...ww....B.B. b 16 MV b8c7
+D5 nodes=3001
+mv c7b8 nodes=3001 0.11s
+POS .........wW....b..W...ww.B....B. b 18 MV c7b8
+D6 nodes=3001
+mv b8c7 nodes=3001 0.12s
+POS .....w....W....b..W...ww....B.B. b 20 MV b8c7
+D5 nodes=3001
+mv c7b8 nodes=3001 0.13s
+POS ..W.......W....b..W...ww.B....B. b 22 MV c7b8
+D5 nodes=3001
+mv b8c7 nodes=3001 0.10s
+POS .....W....W....b..W...ww....B.B. b 24 MV b8c7
+D5 nodes=3001
+mv c7b8 nodes=3001 0.11s
+POS .........WW....b..W...ww.B....B. b 26 MV c7b8
+D4 nodes=3001
+mv f8g7 nodes=3001 0.10s
+POS .........WW....b.....Www....B.B. b 28 MV f8g7
+D4 nodes=3001
+mv g7f8 nodes=3001 0.17s
+POS .........WW....b..W...ww...BB... b 30 MV g7f8
+D4 nodes=3001
+mv f8g7 nodes=3001 0.09s
+POS .........WW....b.....Www....B.B. b 32 MV f8g7
+D4 nodes=3001
+mv g7f8 nodes=3001 0.10s
+POS .........WW....b..W...ww...BB... b 34 MV g7f8
+D4 nodes=3001
+mv f8g7 nodes=3001 0.09s
+POS .........WW....b.....Www....B.B. b 36 MV f8g7
+POS .........WW....b.W....ww...BB... b 38 MV g7e5
+D5 nodes=3001
+mv e5f6 nodes=3001 0.06s
+POS .........W...W.b.WB....w....B... b 1 MV e5f6
+D5 nodes=3001
+mv f6g7 nodes=3001 0.10s
+POS .........W...W.b.....WBw....B... b 3 MV f6g7
+D5 nodes=3001
+mv g7f8 nodes=3001 0.13s
+POS .........W.....b..W..W.w...BB... b 5 MV g7f8
+D5 nodes=3001
+mv f8g7 nodes=3001 0.11s
+POS .............W.b..W..W.w....B.B. b 7 MV f8g7
+D5 nodes=3001
+mv g7f8 nodes=3001 0.09s
+POS ..........W....b..W..W.w...BB... b 9 MV g7f8
+D5 nodes=3001
+mv b8a7 nodes=3001 0.11s
+POS ..........W....b.....WWw....B.B. b 11 MV b8a7
+D5 nodes=3001
+mv a7b8 nodes=3001 0.12s
+POS ..........W....b.W....WwB.....B. b 13 MV a7b8
+D5 nodes=3001
+mv b8a7 nodes=3001 0.12s
+POS ..........W....b.....WWw....B.B. b 15 MV b8a7
+D5 nodes=3001
+mv a7b8 nodes=3001 0.11s
+POS ..........W....b.W....WwB.....B. b 17 MV a7b8
+D5 nodes=3001
+mv b8a7 nodes=3001 0.08s
+POS ..........W....b.....WWw....B.B. b 19 MV b8a7
+D5 nodes=3001
+mv a7b8 nodes=3001 0.13s
+POS ..........W....b.W....WwB.....B. b 21 MV a7b8
+D5 nodes=3001
+mv b8a7 nodes=3001 0.09s
+POS ..........W....b.....WWw....B.B. b 23 MV b8a7
+D5 nodes=3001
+mv a7b8 nodes=3001 0.10s
+POS ..........W....b.W....WwB.....B. b 25 MV a7b8
+D5 nodes=3001
+mv b8a7 nodes=3001 0.09s
+POS ..........W....b.....WWw....B.B. b 27 MV b8a7
+D5 nodes=3001
+mv a7b8 nodes=3001 0.14s
+POS ..........W....b.W....WwB.....B. b 29 MV a7b8
+D5 nodes=3001
+mv b8a7 nodes=3001 0.14s
+POS ..........W....b.....WWw....B.B. b 31 MV b8a7
+D5 nodes=3001
+mv a7b8 nodes=3001 0.13s
+POS ..........W....b.W....WwB.....B. b 33 MV a7b8
+D5 nodes=3001
+mv b8a7 nodes=3001 0.08s
+POS ..........W....b.....WWw....B.B. b 35 MV b8a7
+D5 nodes=3001
+mv a7b8 nodes=3001 0.10s
+POS ..........W....b......WwBW....B. b 37 MV a7b8
+D6 nodes=3001
+mv b8d6 nodes=3001 0.09s
+POS ..........W....b.......w.WW.B.B. b 39 MV b8d6
+D6 nodes=3001
+mv f8e7 nodes=3001 0.08s
+POS ..........W....b.W.....w......B. b 0 MV f8e7
+D6 nodes=3001
+mv e7f8 nodes=3001 0.08s
+POS .............W.b.W.....w..B..... b 2 MV e7f8
+D6 nodes=3001
+mv f8g7 nodes=3001 0.08s
+POS .............W.b.....W.w......B. b 4 MV f8g7
+D8 nodes=3001
+mv g7f8 nodes=3001 0.09s
+POS .............W.b..W....w...B.... b 6 MV g7f8
+D9 nodes=3001
+mv h4g5 nodes=3001 0.11s
+POS .............W.b......Ww......B. b 8 MV h4g5
+D28 nodes=116
+mv f8e7 nodes=116 0.00s
+POS .............Ww.......W.......B. b 0 MV f8e7
+game 15: loss vs Alpha-beta, depth 4 by no_moves
+D4 nodes=3001
+mv g5h4 nodes=3001 0.18s
+POS bbbbbbbb.bb.b.b....wwww.wwwwwwww w 3 MV g5h4
+D5 nodes=3001
+mv d6b4 nodes=3001 0.16s
+POS bbbbbbbb.bb...bw.b..www.wwwwwwww w 5 MV d6b4
+D4 nodes=3001
+mv b6c5 nodes=3001 0.18s
+POS bbbbbbbb..b...bwb...w.w.wwwwwwww w 0 MV b6c5
+POS bbbbbbbb.....bbwbw....w.wwwwwwww w 2 MV c5e3
+D4 nodes=3001
+mv c7d6 nodes=3001 0.14s
+POS bbbbbb.b.....bbwb.....w.wwwwwwww w 0 MV c7d6
+POS bbbbbb.b......bwbb...ww.w.wwwwww w 2 MV d6b4
+POS bbbbbb.b....w..wb.b...w.w.wwwwww w 1 MV f6d4
+POS bbbbbb.....bww.wb.......w.wwwwww w 1 MV h4f2
+D4 nodes=3001
+mv b4a3 nodes=3001 0.15s
+POS bbb.bb......w...bb......w.wwwwww w 0 MV b4a3
+D4 nodes=3001
+mv b8c7 nodes=3001 0.13s
+POS bbb..b..wb......bb......w.wwwwww w 2 MV b8c7
+D4 nodes=3001
+mv g7h6 nodes=3001 0.12s
+POS .bb.bb..wb......bb......wwww.www w 4 MV g7h6
+D4 nodes=3001
+mv c7b6 nodes=3001 0.11s
+POS .b..bbb.wb......bb.....wwww..www w 6 MV c7b6
+POS .b..bbb.wb.......b.....wwbw..www w 0 MV d8b6d4
+D6 nodes=3001
+mv e7f6 nodes=3001 0.05s
+POS .b..bbb.w.........b....ww.w...ww w 0 MV e7f6
+POS .b..bbb.w..............ww..b..ww w 0 MV h8f6
+D5 nodes=3001
+mv f6e5 nodes=3001 0.12s
+POS .b...bb.wb............www.....w. w 1 MV f6e5
+D5 nodes=3001
+mv f8e7 nodes=3001 0.10s
+POS .b....b.wbb.......w....ww.....w. w 3 MV f8e7
+D5 nodes=3001
+mv e7f6 nodes=3001 0.13s
+POS .b....b.wb...b....w....ww.w..... w 5 MV e7f6
+D5 nodes=3001
+mv f6g5 nodes=3001 0.08s
+POS .b....b.wb.......bw...www....... w 7 MV f6g5
+D5 nodes=3001
+mv g5h4 nodes=3001 0.09s
+POS .b....b.wb........ww.b.ww....... w 9 MV g5h4
+D5 nodes=3001
+mv h6g5 nodes=3001 0.04s
+POS .b....b.wb.....w..w....wwb...... w 11 MV h6g5
+D5 nodes=3001
+mv a7b6 nodes=3001 0.06s
+POS .b....b.wb.....w..ww....w....B.. w 13 MV a7b6
+D4 nodes=3001
+mv b6a5 nodes=3001 0.04s
+POS .b....b.wb.....w..www.....B..... w 15 MV b6a5
+D6 nodes=3001
+mv g5f4 nodes=3001 0.08s
+POS .b....b.wb.....ww.ww..B......... w 17 MV g5f4
+D5 nodes=3001
+mv f4e3 nodes=3001 0.10s
+POS .b....b.wb...Bwww............... w 0 MV f4e3
+POS .b....b.wbw....ww.B............. w 2 MV e3g1
+D6 nodes=3001
+mv h4g3 nodes=3001 0.12s
+POS .b.W....wb...B.ww............... w 1 MV h4g3
+D6 nodes=3001
+mv g3f2 nodes=3001 0.14s
+POS .b.W....wb.w....w.B............. w 3 MV g3f2
+D6 nodes=3001
+mv f2e1 nodes=3001 0.12s
+POS .b.W..w.w....b..w.B............. w 5 MV f2e1
+D6 nodes=3001
+mv a5b4 nodes=3001 0.13s
+POS .bWW....w....bB.w............... w 7 MV a5b4
+D6 nodes=3001
+mv b4c3 nodes=3001 0.14s
+POS .bWW....w...w.B...b............. w 9 MV b4c3
+D6 nodes=3001
+mv c3b2 nodes=3001 0.13s
+POS .bWW....ww....B.......b......... w 11 MV c3b2
+D6 nodes=3001
+mv b2a1 nodes=3001 0.14s
+POS .bWWw...w.....B...........b..... w 13 MV b2a1
+D5 nodes=3001
+mv a1b2 nodes=3001 0.08s
+POS WbWW....w.....B..............B.. w 15 MV a1b2
+D5 nodes=3001
+mv b2c3 nodes=3001 0.14s
+POS .bWWW...w.....B...........B..... w 17 MV b2c3
+D5 nodes=3001
+mv c3b2 nodes=3001 0.12s
+POS .bWW....wW........B.......B..... w 19 MV c3b2
+D5 nodes=3001
+mv b2c3 nodes=3001 0.09s
+POS .bWWW...w.....B...........B..... w 21 MV b2c3
+D5 nodes=3001
+mv c3b2 nodes=3001 0.10s
+POS .bWW....wW........B.......B..... w 23 MV c3b2
+D5 nodes=3001
+mv b2c3 nodes=3001 0.14s
+POS .bWWW...w.....B...........B..... w 25 MV b2c3
+D5 nodes=3001
+mv c3b2 nodes=3001 0.14s
+POS .bWW....wW........B.......B..... w 27 MV c3b2
+D5 nodes=3001
+mv b2c3 nodes=3001 0.10s
+POS .bWWW...w.....B...........B..... w 29 MV b2c3
+D5 nodes=3001
+mv c3b2 nodes=3001 0.10s
+POS .bWW....wW........B.......B..... w 31 MV c3b2
+D5 nodes=3001
+mv b2c3 nodes=3001 0.11s
+POS .bWWW...w.....B...........B..... w 33 MV b2c3
+D5 nodes=3001
+mv c3b2 nodes=3001 0.09s
+POS .bWW....wW........B.......B..... w 35 MV c3b2
+D5 nodes=3001
+mv b2c3 nodes=3001 0.09s
+POS .bWWW...w.........B...B......... w 37 MV b2c3
+D5 nodes=3001
+mv c3b2 nodes=3001 0.10s
+POS .bWW....wW........BB............ w 39 MV c3b2
+game 16: draw vs Alpha-beta, depth 4 by no_capture
+D4 nodes=3001
+mv e3d4 nodes=3001 0.17s
+POS bbbbbb.bbbbb..b....wwwwwwww.wwww b 4 MV e3d4
+POS bbbbbb.bbbwb.b......wwwwwww.wwww b 0 MV d2f4
+POS bbbbb..bbb.b.bb...w.w.wwwww.wwww b 1 MV f4d6
+D4 nodes=3001
+mv e1f2 nodes=3001 0.17s
+POS bbbbb..bbbwb........w.wwww..wwww b 0 MV e1f2
+POS bb.bb.bbbbwb........wwwww...wwww b 2 MV f2d4
+POS bb.bb..bbb.b.b...w...wwww...wwww b 1 MV d4b6
+D4 nodes=3001
+mv c3b4 nodes=3001 0.11s
+POS bb.bb..bbb.b.....w...www....wwww b 0 MV c3b4
+D4 nodes=3001
+mv b2c3 nodes=3001 0.13s
+POS bb.bb..bb..bb....w.w.ww.....wwww b 2 MV b2c3
+D4 nodes=3001
+mv b4a5 nodes=3001 0.11s
+POS bb.b...bbb.bb....www.w......wwww b 4 MV b4a5
+D4 nodes=3001
+mv g3h4 nodes=3001 0.16s
+POS bb.b...bbb.b....bwww.w...w..w.ww b 6 MV g3h4
+D4 nodes=3001
+mv c3b4 nodes=3001 0.11s
+POS bb.b...bbb....wbbww..w...w..w.ww b 8 MV c3b4
+D4 nodes=3001
+mv c1b2 nodes=3001 0.10s
+POS bb.b...bb...bwwbbw...w...w..w.ww b 10 MV c1b2
+D5 nodes=3001
+mv b2c3 nodes=3001 0.15s
+POS b..bb..bb.w.bw.bbw...w...w..w.ww b 12 MV b2c3
+POS b..bw..bb.w.b..bbw...w...w..w.ww b 0 MV a1c3
+D5 nodes=3001
+mv g1f2 nodes=3001 0.10s
+POS ...b.w.bbb..b..bbw...w...w..w.ww b 1 MV g1f2
+D5 nodes=3001
+mv f2e3 nodes=3001 0.11s
+POS .W....bbbb..b..bbw...w...w..w.ww b 3 MV f2e3
+D4 nodes=3001
+mv c3d4 nodes=3001 0.12s
+POS .W.....bbbb.b..bbw...w..ww....ww b 5 MV c3d4
+D6 nodes=3001
+mv d4e5 nodes=3001 0.10s
+POS .W.....bb.b.bb.bbw..ww...w....ww b 7 MV d4e5
+POS .W...w.bb...b..bbw..w....w....ww b 0 MV b4d6b8
+D6 nodes=3001
+mv a5b6 nodes=3001 0.14s
+POS .W...w.bb......bbw..........B.ww b 1 MV a5b6
+D5 nodes=3001
+mv b6c7 nodes=3001 0.10s
+POS .WW....bb......b.w..b.......B.ww b 3 MV b6c7
+D5 nodes=3001
+mv c7d8 nodes=3001 0.10s
+POS ..W..W.bb......b.w.......b..B.ww b 5 MV c7d8
+D4 nodes=3001
+mv h2g3 nodes=3001 0.09s
+POS ..W....bb.W....b.w..........BBww b 7 MV h2g3
+D5 nodes=3001
+mv h4g5 nodes=3001 0.12s
+POS ..W.....b..b.W.b.w..........BBww b 9 MV h4g5
+D4 nodes=3001
+mv g3h4 nodes=3001 0.11s
+POS ..W.....b..b.....wWb........BBww b 11 MV g3h4
+D4 nodes=3001
+mv g5f6 nodes=3001 0.09s
+POS ..W.....b......b.wWb.......wBBw. b 13 MV g5f6
+D4 nodes=3001
+mv f6g7 nodes=3001 0.10s
+POS ..W.....b......b.wW...bw....BBw. b 15 MV f6g7
+POS ..W.....b......b.wWw.......bBBw. b 17 MV h4f6
+D5 nodes=3001
+mv f6g7 nodes=3001 0.10s
+POS ..W.....b........wW...bw....BB.. b 0 MV f6g7
+D5 nodes=3001
+mv g7f8 nodes=3001 0.14s
+POS ..W.....b........wWw.......bBB.. b 2 MV g7f8
+D5 nodes=3001
+mv d8e7 nodes=3001 0.16s
+POS ..W.....b.....w..wW.........BBB. b 4 MV d8e7
+D5 nodes=3001
+mv a3b4 nodes=3001 0.15s
+POS ..W.....b....ww...W.......B.B.B. b 6 MV a3b4
+D5 nodes=3001
+mv b4c5 nodes=3001 0.11s
+POS ..W.......w.bw....W.......B.B.B. b 8 MV b4c5
+D5 nodes=3001
+mv c5b6 nodes=3001 0.12s
+POS ..W.......w..w...b...W....B.B.B. b 10 MV c5b6
+D5 nodes=3001
+mv b6c7 nodes=3001 0.14s
+POS ..W.......w..w....W.b.....B.B.B. b 12 MV b6c7
+D5 nodes=3001
+mv e7d6 nodes=3001 0.17s
+POS ..W..w.......w....W......bB.B.B. b 14 MV e7d6
+D5 nodes=3001
+mv c7d8 nodes=3001 0.13s
+POS ..W..w.......wW......B...b..B.B. b 16 MV c7d8
+D5 nodes=3001
+mv f8g7 nodes=3001 0.11s
+POS .WW..........wW......B......BBB. b 18 MV f8g7
+D5 nodes=3001
+mv d6c5 nodes=3001 0.11s
+POS ..W..W.......wW......B.....BBB.. b 20 MV d6c5
+D5 nodes=3001
+mv c5b6 nodes=3001 0.18s
+POS ..W.......W..wW..B.........BBB.. b 22 MV c5b6
+D5 nodes=3001
+mv d8e7 nodes=3001 0.15s
+POS ..W......wW...W.....B......BBB.. b 24 MV d8e7
+D5 nodes=3001
+mv b6c7 nodes=3001 0.13s
+POS ..W..w....W...W.....B.....BBB... b 26 MV b6c7
+D5 nodes=3001
+mv c7b6 nodes=3001 0.12s
+POS .WW.......W...W..........BBBB... b 28 MV c7b6
+D4 nodes=3001
+mv b6c7 nodes=3001 0.14s
+POS .WW.......W.......W.B.....BBB... b 30 MV b6c7
+D5 nodes=3001
+mv c7b6 nodes=3001 0.18s
+POS .WW.......W...W..........BBBB... b 32 MV c7b6
+D4 nodes=3001
+mv b6c7 nodes=3001 0.14s
+POS .WW.......W.......W.B.....BBB... b 34 MV b6c7
+D5 nodes=3001
+mv c7b6 nodes=3001 0.07s
+POS .WW.......W...W..........BBBB... b 36 MV c7b6
+D5 nodes=3001
+mv b6c7 nodes=3001 0.06s
+POS ..W..W....W...W.....B.....BBB... b 38 MV b6c7
+game 17: draw vs Alpha-beta, depth 4 by no_capture
+POS bbbbbbbbb..b.bb..w..w.wwwwwwwwww w 3 MV c5e3
+D4 nodes=3001
+mv b6c5 nodes=3001 0.09s
+POS bbbbbb.bb..b.bb.....w.wwwwwwwwww w 0 MV b6c5
+D5 nodes=3001
+mv a7c5 nodes=3001 0.16s
+POS bbbbbb.bb..b..b.....b.wwwwwwwwww w 0 MV a7c5
+D4 nodes=3001
+mv c7b6 nodes=3001 0.06s
+POS bbbbb..bbb.b..b..w....ww.wwwwwww w 1 MV c7b6
+D4 nodes=3001
+mv d8c7 nodes=3001 0.14s
+POS bb.bbb.bbb.b..b..w..w.ww..wwwwww w 3 MV d8c7
+D4 nodes=3001
+mv f6g5 nodes=3001 0.17s
+POS bb.bb..bbbbb..b..w..w.ww.wwww.ww w 5 MV f6g5
+D4 nodes=3001
+mv e7f6 nodes=3001 0.13s
+POS bb.bb..bbbb...bb.w.ww..w.wwww.ww w 7 MV e7f6
+D4 nodes=3001
+mv c7d6 nodes=3001 0.05s
+POS bb.bb..bb.b..bbb.w.ww.ww.w.ww.ww w 9 MV c7d6
+D4 nodes=3001
+mv b8a7 nodes=3001 0.06s
+POS bb.bb...b.bb.bbb.w.wwwww...ww.ww w 11 MV b8a7
+D4 nodes=3001
+mv b6a5 nodes=3001 0.17s
+POS bb.b....bbbb.bbb.w.wwwwww..w..ww w 13 MV b6a5
+POS bb.b....bbbb..bbw..wbwwww..w..ww w 0 MV a7c5
+D4 nodes=3001
+mv a5b4 nodes=3001 0.14s
+POS b..bb...bbbb..bbww.w.www...w..ww w 1 MV a5b4
+D4 nodes=3001
+mv c5d4 nodes=3001 0.10s
+POS b..bb...b.bb..bbbw.w.www...w..ww w 0 MV c5d4
+D5 nodes=3001
+mv f8d6 nodes=3001 0.10s
+POS b..bb...b..b..bbb..w..ww..bw..ww w 0 MV f8d6
+POS b..b....bb.b..bbb..w.www...w...w w 1 MV g5e3
+D5 nodes=3001
+mv e3d2 nodes=3001 0.10s
+POS b..b....bbwb...b....bwww...w...w w 1 MV e3d2
+D5 nodes=3001
+mv d2c1 nodes=3001 0.10s
+POS b..b.w..bb.b...b.....www.b.w...w w 3 MV d2c1
+D4 nodes=3001
+mv d6c5 nodes=3001 0.09s
+POS bW.b....bb.b...b.....www...w.B.w w 5 MV d6c5
+D4 nodes=3001
+mv c5d4 nodes=3001 0.17s
+POS bW.b....bb.b...b.w....ww.B.w...w w 7 MV c5d4
+POS bW.b....b..b...b..b...ww.B.w...w w 0 MV f6d4
+D4 nodes=3001
+mv g7f6 nodes=3001 0.16s
+POS bW.b....b....wbb.......w.B.w...w w 1 MV g7f6
+D4 nodes=3001
+mv h8g7 nodes=3001 0.11s
+POS bW.b....b....wbb......ww.....B.w w 3 MV h8g7
+D4 nodes=3001
+mv d4e3 nodes=3001 0.10s
+POS bW.....bb....wbb......ww...w.B.. w 5 MV d4e3
+D5 nodes=3001
+mv e3f2 nodes=3001 0.11s
+POS bW......b.wb..bb......ww...w.B.. w 7 MV e3f2
+D5 nodes=3001
+mv f2e1 nodes=3001 0.24s
+POS .W..b.w.b..b..bb......ww...w.B.. w 9 MV f2e1
+D4 nodes=3001
+mv e1f2 nodes=3001 0.23s
+POS .WW.....bb.b..bb......ww...w.B.. w 11 MV e1f2
+D5 nodes=3001
+mv f6e5 nodes=3001 0.14s
+POS .W....W.bb.b..bb......ww..Bw.... w 13 MV f6e5
+D5 nodes=3001
+mv g7f6 nodes=3001 0.13s
+POS .W....W.bb.b...b.....b.w..Bw.... w 0 MV g7f6
+POS .W....W.bb.b...b...B.b.w........ w 0 MV h6f4h2
+D6 nodes=3001
+mv c1b2 nodes=3001 0.10s
+POS .W....Ww.b..b..b.....b.......... w 1 MV c1b2
+D6 nodes=3001
+mv b2c3 nodes=3001 0.09s
+POS ....W.Ww....bb.b.....b.......... w 3 MV b2c3
+D7 nodes=3001
+mv c3e5 nodes=3001 0.14s
+POS ......Ww.W..bb.b..........b..... w 5 MV c3e5
+D6 nodes=3001
+mv h2g1 nodes=3001 0.06s
+POS ......Ww....b..b..W...........B. w 1 MV h2g1
+D6 nodes=3001
+mv e5d4 nodes=3001 0.13s
+POS ...W..W.....b.....Wb..........B. w 3 MV e5d4
+D6 nodes=3001
+mv f2e1 nodes=3001 0.15s
+POS ...W..W.....bW........b.......B. w 5 MV f2e1
+D6 nodes=3001
+mv d4c3 nodes=3001 0.16s
+POS ..WW........bW.............b..B. w 7 MV d4c3
+D6 nodes=3001
+mv c3b2 nodes=3001 0.10s
+POS ..WW.....W.......b.........b..B. w 9 MV c3b2
+D6 nodes=3001
+mv e1d2 nodes=3001 0.09s
+POS ..WWW............b........Bb.... w 11 MV e1d2
+D5 nodes=3001
+mv g1f2 nodes=3001 0.12s
+POS ...WWW...........b........B...B. w 13 MV g1f2
+D6 nodes=3001
+mv f2g1 nodes=3001 0.15s
+POS ....WWW..............b....B...B. w 15 MV f2g1
+D6 nodes=3001
+mv g1f2 nodes=3001 0.11s
+POS ...WWW...................bB...B. w 17 MV g1f2
+D5 nodes=3001
+mv f2g1 nodes=3001 0.14s
+POS ....WWW...................B..BB. w 19 MV f2g1
+D6 nodes=3001
+mv g1f2 nodes=3001 0.13s
+POS ...WWW................B......BB. w 21 MV g1f2
+D6 nodes=3001
+mv f2g1 nodes=3001 0.12s
+POS ....WWW...............B...B...B. w 23 MV f2g1
+D5 nodes=3001
+mv g1f2 nodes=3001 0.12s
+POS ...WWW...............BB.......B. w 25 MV g1f2
+D5 nodes=3001
+mv f2g1 nodes=3001 0.14s
+POS ....WWW..............BB...B..... w 27 MV f2g1
+D5 nodes=3001
+mv g1f2 nodes=3001 0.10s
+POS ...WWW...........B....B...B..... w 29 MV g1f2
+D5 nodes=3001
+mv f2g1 nodes=3001 0.15s
+POS ....WWW..........BB.......B..... w 31 MV f2g1
+D5 nodes=3001
+mv g1f2 nodes=3001 0.20s
+POS ...WWW...........BB...B......... w 33 MV g1f2
+D4 nodes=3001
+mv d2c3 nodes=3001 0.39s
+POS ....WWW......B...B....B......... w 35 MV d2c3
+D5 nodes=3001
+mv c3d2 nodes=3001 0.14s
+POS ....W.W..W.......BB...B......... w 37 MV c3d2
+D5 nodes=3001
+mv f2e3 nodes=3001 0.10s
+POS ....WWW.......B..B....B......... w 39 MV f2e3
+game 18: draw vs Alpha-beta, depth 4 by no_capture
+D5 nodes=3001
+mv b4d6 nodes=3001 0.12s
+POS bbbbbbbbb..bb.b..ww...wwwwwwwwww b 4 MV b4d6
+POS bbbbbbbbb..b..b..ww...wwww.wwwww b 0 MV f4d6
+D4 nodes=3001
+mv b2c3 nodes=3001 0.14s
+POS bbbbbbbbb..b.....ww...www..wwwww b 0 MV b2c3
+POS bbbb.bbbbb.b.w...w....www..wwwww b 2 MV c3e5
+D4 nodes=3001
+mv d2c3 nodes=3001 0.14s
+POS bbbb.bbbb..b.w...w.....ww..wwwww b 0 MV d2c3
+POS bbbbw.bbb..b.....w.....ww..wwwww b 0 MV a1c3
+D4 nodes=3001
+mv g3f4 nodes=3001 0.14s
+POS .bbb..bbbb.b.....w.w....w..wwwww b 1 MV g3f4
+POS .bbb..bbbbw......w......w..wwwww b 0 MV f2d4b6
+D5 nodes=3001
+mv e1d2 nodes=3001 0.10s
+POS .bbb...bbb.......w.........wwwww b 0 MV e1d2
+D5 nodes=3001
+mv c3d4 nodes=3001 0.11s
+POS .b.b.b.bbb.......w....w.....wwww b 2 MV c3d4
+POS .b.b.b.bb.w...........w.....wwww b 0 MV d2f4
+D5 nodes=3001
+mv h2g3 nodes=3001 0.15s
+POS .b.b...bb.....b.......w...w.w.ww b 1 MV h2g3
+D5 nodes=3001
+mv g3h4 nodes=3001 0.12s
+POS .b.b....b..b..b.......w...www.w. b 3 MV g3h4
+D5 nodes=3001
+mv c1b2 nodes=3001 0.22s
+POS .b.b....b.....bb......ww..w.w.w. b 5 MV c1b2
+POS ...bb...b.....bb..w....w..w.w.w. b 7 MV f4d6
+D6 nodes=3001
+mv b2c3 nodes=3001 0.25s
+POS ...bb...b......b.w.....w....w.w. b 0 MV b2c3
+D6 nodes=3001
+mv c3b4 nodes=3001 0.09s
+POS ...b....bb.....b.w.....w.w....w. b 2 MV c3b4
+D6 nodes=3001
+mv b4a5 nodes=3001 0.14s
+POS ...b....b...bw.b.......w.w....w. b 4 MV b4a5
+D6 nodes=3001
+mv a3b4 nodes=3001 0.12s
+POS ...b....bw.....bb......w.w....w. b 6 MV a3b4
+D6 nodes=3001
+mv g1f2 nodes=3001 0.07s
+POS ...b.w......b..bb......w.w....w. b 8 MV g1f2
+D5 nodes=3001
+mv f2e3 nodes=3001 0.06s
+POS ..W...b.....b..bb......w.w....w. b 10 MV f2e3
+D5 nodes=3001
+mv e3f4 nodes=3001 0.09s
+POS .....W....b.b..bb......w.w....w. b 12 MV e3f4
+D5 nodes=3001
+mv a5b6 nodes=3001 0.05s
+POS .....W......b.bbb....w.w......w. b 14 MV a5b6
+D5 nodes=3001
+mv b4a5 nodes=3001 0.13s
+POS .........W..b.bb....bw.w......w. b 16 MV b4a5
+D5 nodes=3001
+mv b6a7 nodes=3001 0.09s
+POS .............Wbbb...bw.w......w. b 18 MV b6a7
+D6 nodes=3001
+mv a5b6 nodes=3001 0.15s
+POS ..............bbb.W..w.wb.....w. b 20 MV a5b6
+D6 nodes=3001
+mv b6c7 nodes=3001 0.09s
+POS ...........W...b....bw.wb.....w. b 0 MV b6c7
+D6 nodes=3001
+mv c7d8 nodes=3001 0.08s
+POS ...........W...b.w.....wbb....w. b 2 MV c7d8
+D6 nodes=3001
+mv a7b8 nodes=3001 0.09s
+POS ..............Wb.w.....wb....Bw. b 4 MV a7b8
+D5 nodes=3001
+mv b8c7 nodes=3001 0.08s
+POS .............wWb.......w....BBw. b 6 MV b8c7
+D6 nodes=3001
+mv c7d6 nodes=3001 0.08s
+POS .............w.b..W....w.B...Bw. b 8 MV c7d6
+POS .............w.b.......w.W...Bw. b 0 MV d8b6
+D8 nodes=3001
+mv b6c7 nodes=3001 0.09s
+POS .........w.....b....B..w......w. b 1 MV b6c7
+D8 nodes=3001
+mv c7b8 nodes=3001 0.08s
+POS .....w.........b.......w.B....w. b 3 MV c7b8
+D8 nodes=3001
+mv b8c7 nodes=3001 0.07s
+POS ..W............b.......w....B.w. b 5 MV b8c7
+D6 nodes=3001
+mv c7d6 nodes=3001 0.10s
+POS .....W.........b.......w.B....w. b 7 MV c7d6
+D6 nodes=3001
+mv d6e5 nodes=3001 0.06s
+POS ..........W....b.....B.w......w. b 9 MV d6e5
+D6 nodes=3001
+mv e5d6 nodes=3001 0.08s
+POS .....W.........b..B....w......w. b 11 MV e5d6
+D6 nodes=3001
+mv d6e5 nodes=3001 0.10s
+POS ..........W....b.....B.w......w. b 13 MV d6e5
+D6 nodes=3001
+mv e5d6 nodes=3001 0.07s
+POS .....W.........b..B....w......w. b 15 MV e5d6
+D6 nodes=3001
+mv d6e5 nodes=3001 0.07s
+POS ..........W....b.....B.w......w. b 17 MV d6e5
+D6 nodes=3001
+mv e5d6 nodes=3001 0.13s
+POS .....W.........b..B....w......w. b 19 MV e5d6
+D6 nodes=3001
+mv d6e5 nodes=3001 0.12s
+POS ..........W....b.....B.w......w. b 21 MV d6e5
+D6 nodes=3001
+mv e5d6 nodes=3001 0.07s
+POS .....W.........b..B....w......w. b 23 MV e5d6
+D6 nodes=3001
+mv d6e5 nodes=3001 0.04s
+POS ..........W....b.....B.w......w. b 25 MV d6e5
+D6 nodes=3001
+mv e5d6 nodes=3001 0.04s
+POS .....W.........b..B....w......w. b 27 MV e5d6
+D6 nodes=3001
+mv d6e5 nodes=3001 0.06s
+POS ..........W....b.....B.w......w. b 29 MV d6e5
+D6 nodes=3001
+mv e5d6 nodes=3001 0.09s
+POS .....W.........b..B....w......w. b 31 MV e5d6
+D6 nodes=3001
+mv d6e5 nodes=3001 0.08s
+POS ..........W....b.....B.w......w. b 33 MV d6e5
+D6 nodes=3001
+mv e5d6 nodes=3001 0.07s
+POS .....W.........b..B....w......w. b 35 MV e5d6
+D6 nodes=3001
+mv d6e5 nodes=3001 0.08s
+POS ..........W....b.....B.w......w. b 37 MV d6e5
+D6 nodes=3001
+mv e5d6 nodes=3001 0.04s
+POS .....W.........b..B....w......w. b 39 MV e5d6
+game 19: draw vs Alpha-beta, depth 4 by no_capture
+D4 nodes=3001
+mv c7b6 nodes=3001 0.12s
+POS bbbbbbbbb.b..bb.w....wwwwwwwwwww w 3 MV c7b6
+D5 nodes=3001
+mv b6d4 nodes=3001 0.15s
+POS bbbbbbbbb.b...b.wb..wwwww.wwwwww w 5 MV b6d4
+POS bbbbbbbbb.....b.wb...wwww.wwwwww w 0 MV d6b4
+D4 nodes=3001
+mv e7d6 nodes=3001 0.19s
+POS bbbbbbbb......b.wb....www.wwwwww w 0 MV e7d6
+POS bbbbbbbb......b.w.....www.bwwwww w 0 MV f8d6
+D4 nodes=3001
+mv d8c7 nodes=3001 0.15s
+POS bbbbbbb....b..b.w....wwww..www.w w 1 MV d8c7
+D4 nodes=3001
+mv a7b6 nodes=3001 0.18s
+POS bbbbb.b..b.b..b.w....wwwww.ww..w w 3 MV a7b6
+D4 nodes=3001
+mv b6c5 nodes=3001 0.13s
+POS bbbbb....bbb..b.w...wwww.w.ww..w w 5 MV b6c5
+D4 nodes=3001
+mv c7b6 nodes=3001 0.11s
+POS bbbbb.....bb.bb.ww...www.w.ww..w w 7 MV c7b6
+D4 nodes=3001
+mv b8a7 nodes=3001 0.11s
+POS bbbb.....bbb.bb.ww..wwww...ww..w w 9 MV b8a7
+D4 nodes=3001
+mv f6e5 nodes=3001 0.12s
+POS .bbbb....bbb.bb.ww..wwwww..w...w w 11 MV f6e5
+POS .bbbb....bbb..b.ww..wwbww..w...w w 0 MV g7e5
+D4 nodes=3001
+mv h8g7 nodes=3001 0.17s
+POS .bb.b..b.bbb..b.www.ww.ww......w w 1 MV h8g7
+POS .bb.b..b.bb...bbwww.ww.ww..w.... w 3 MV e5g3
+D4 nodes=3001
+mv g7f6 nodes=3001 0.11s
+POS .bb.b....bb...bbww..ww.ww..w.... w 0 MV g7f6
+D5 nodes=3001
+mv c5b4 nodes=3001 0.12s
+POS .bb.b.....b..bbbww..wwwww....... w 2 MV c5b4
+POS .bb......bb.wbbbw...wwwww....... w 4 MV b4d2
+D4 nodes=3001
+mv b6c5 nodes=3001 0.06s
+POS .b.......bb..bbbw...wwwww....... w 0 MV b6c5
+POS .b.......bb...bbw...bwwww....... w 0 MV a7c5
+D5 nodes=3001
+mv c5b4 nodes=3001 0.13s
+POS .b........b..bbbww...www........ w 1 MV c5b4
+D5 nodes=3001
+mv f6e5 nodes=3001 0.10s
+POS .b........b.w.bbwb...www........ w 3 MV f6e5
+POS .b........b.w.bbw.w....w..b..... w 0 MV e5g3
+D6 nodes=3001
+mv g3f2 nodes=3001 0.13s
+POS .b........bww..bw......w......B. w 1 MV g3f2
+D6 nodes=3001
+mv f2e1 nodes=3001 0.16s
+POS .b....w...b.w..bw......w..B..... w 3 MV f2e1
+D5 nodes=3001
+mv b4a3 nodes=3001 0.16s
+POS .bW.......b.w..bw....B.w........ w 5 MV b4a3
+D6 nodes=3001
+mv a5b4 nodes=3001 0.12s
+POS .bW.....w....b.bw....B.w........ w 7 MV a5b4
+D6 nodes=3001
+mv b4c3 nodes=3001 0.11s
+POS .bW.....w...w..b..b..B.w........ w 9 MV b4c3
+D5 nodes=3001
+mv c3b2 nodes=3001 0.17s
+POS .bW.....ww.....b.....Bbw........ w 11 MV c3b2
+D6 nodes=3001
+mv b2a1 nodes=3001 0.15s
+POS .bW.w...w......b.....B.w..b..... w 13 MV b2a1
+D5 nodes=3001
+mv e1f2 nodes=3001 0.11s
+POS WbW.....w......b.....B.w......B. w 15 MV e1f2
+D5 nodes=3001
+mv a1b2 nodes=3001 0.10s
+POS Wb....W.w......b.....B.w..B..... w 17 MV a1b2
+D5 nodes=3001
+mv f2e1 nodes=3001 0.12s
+POS .b..W.W.w......b..B....w..B..... w 19 MV f2e1
+D5 nodes=3001
+mv e1f2 nodes=3001 0.06s
+POS .bW.W...w....B.b.......w..B..... w 21 MV e1f2
+D4 nodes=3001
+mv b2a1 nodes=3001 0.16s
+POS .b..W.W.w....B.b......Bw........ w 23 MV b2a1
+D5 nodes=3001
+mv f2g1 nodes=3001 0.12s
+POS Wb....W.w....B.b..B....w........ w 25 MV f2g1
+D5 nodes=3001
+mv g1h2 nodes=3001 0.09s
+POS Wb.W....wB.....b..B....w........ w 27 MV g1h2
+D5 nodes=3001
+mv h2g1 nodes=3001 0.09s
+POS Wb.....WwB....Bb.......w........ w 29 MV h2g1
+D5 nodes=3001
+mv g1h2 nodes=3001 0.09s
+POS Wb.W....wB....B....b...w........ w 31 MV g1h2
+D5 nodes=3001
+mv h2g1 nodes=3001 0.10s
+POS Wb.....WwB....B.......bw........ w 33 MV h2g1
+D5 nodes=3001
+mv g1f2 nodes=3001 0.12s
+POS Wb.W....wB....B........w..b..... w 35 MV g1f2
+D5 nodes=3001
+mv f2e1 nodes=3001 0.13s
+POS Wb....W.wB....B........w......B. w 37 MV f2e1
+D5 nodes=3001
+mv h6g5 nodes=3001 0.09s
+POS WbW.....wBB............w......B. w 39 MV h6g5
+game 20: draw vs Alpha-beta, depth 4 by no_capture
+POS bbbbbbbbb.bb....bw..wwwww.wwwwww b 4 MV a5c7
+D4 nodes=3001
+mv g3h4 nodes=3001 0.13s
+POS bbbbbbbbb.bb.....w..wwwww.www.ww b 0 MV g3h4
+POS bbbbbbbbb.b..w.b....wwwww.www.ww b 2 MV e3c5
+POS bbbbbbbbb...w..b....w.www.www.ww b 0 MV a3c5
+D4 nodes=3001
+mv d2c3 nodes=3001 0.14s
+POS bbbbbbbb.....w.b......www.www.ww b 0 MV d2c3
+POS bbbbb.bb.b...w.b....w.ww..www.ww b 2 MV c3e5
+D4 nodes=3001
+mv e1d2 nodes=3001 0.12s
+POS bbbbb.bb.....w.b....w..w..www.ww b 0 MV e1d2
+D4 nodes=3001
+mv f2e3 nodes=3001 0.14s
+POS bb.bbbbb.....w.b.w.....w..www.ww b 2 MV f2e3
+POS bb.bbbwb.......b.w.....w..www.ww b 0 MV g1e3
+D4 nodes=3001
+mv e3d4 nodes=3001 0.10s
+POS bb..bb.b..b....b.w...w.w...ww.ww b 1 MV e3d4
+POS bb..bb.b..w....b.....w.w...ww.ww b 0 MV d2f4
+D4 nodes=3001
+mv b2a3 nodes=3001 0.10s
+POS bb..b..b......bb.....www....w.ww b 1 MV b2a3
+D4 nodes=3001
+mv a3b4 nodes=3001 0.14s
+POS bb.....bb.....bb.....www...ww..w b 3 MV a3b4
+POS bb.....b....b.bb...w.w.w...ww..w b 5 MV h4f6
+POS bb.....b...wb........w.w....w..w b 0 MV h2f4
+D5 nodes=3001
+mv c1d2 nodes=3001 0.11s
+POS bb..........b.b......w.w...ww... b 1 MV c1d2
+D5 nodes=3001
+mv d2e3 nodes=3001 0.14s
+POS b....b......b.b......www....w... b 3 MV d2e3
+D6 nodes=3001
+mv a1b2 nodes=3001 0.11s
+POS b.........b.b.b....w.w.w....w... b 5 MV a1b2
+D6 nodes=3001
+mv e3d4 nodes=3001 0.09s
+POS ....b.....b.b.bw.....w.w....w... b 7 MV e3d4
+POS ....b.......bbbw...w.w......w... b 9 MV f4h6
+D6 nodes=3001
+mv h6g7 nodes=3001 0.09s
+POS ....b......wbb.......w.b....w... b 1 MV h6g7
+D5 nodes=3001
+mv g7f8 nodes=3001 0.12s
+POS ....b.w.....bb.......w.....bw... b 3 MV g7f8
+D5 nodes=3001
+mv b2c3 nodes=3001 0.09s
+POS ..W.b.......bb.......w......w.B. b 5 MV b2c3
+D5 nodes=3001
+mv f8e7 nodes=3001 0.11s
+POS ......W..b..bb.......w......w.B. b 7 MV f8e7
+POS .........bW.bb.......w....B.w... b 9 MV e7c5
+D6 nodes=3001
+mv b4a5 nodes=3001 0.10s
+POS ......W..b..bb...B..........w... b 1 MV b4a5
+D6 nodes=3001
+mv d4e5 nodes=3001 0.08s
+POS .........bW..b..bB..........w... b 3 MV d4e5
+D5 nodes=3001
+mv a5b6 nodes=3001 0.08s
+POS ......W..b......bBb.........w... b 5 MV a5b6
+D6 nodes=3001
+mv e5d6 nodes=3001 0.08s
+POS .........bW......Bb.b.......w... b 7 MV e5d6
+D5 nodes=3001
+mv b6c7 nodes=3001 0.08s
+POS .........b....W..B..bb......w... b 9 MV b6c7
+D6 nodes=3001
+mv c7d8 nodes=3001 0.09s
+POS .........bW......B...b...b..w... b 11 MV c7d8
+D5 nodes=3001
+mv d6e7 nodes=3001 0.09s
+POS .........b....W..B...b......wB.. b 13 MV d6e7
+D5 nodes=3001
+mv e7f8 nodes=3001 0.08s
+POS .........bW......B........b.wB.. b 15 MV e7f8
+D3 nodes=865
+mv d8e7 nodes=865 0.02s
+POS .....W...b.......B..........wBB. b 17 MV d8e7
+POS .....................W....B.w.B. b 0 MV e7c5
+D1 nodes=29
+mv f8g7 nodes=29 0.00s
+POS .................B.......w....B. b 1 MV f8g7
+POS .................B..w......B.... b 3 MV c5a7
+game 21: win vs Alpha-beta, depth 4 by no_moves
+D4 nodes=3001
+mv d6e5 nodes=3001 0.14s
+POS bbbbbbbbb.b.b.b..w...wwwwwwwwwww w 3 MV d6e5
+D4 nodes=3001
+mv e7c5 nodes=3001 0.18s
+POS bbbbbbbbb.b...b...w..bwwwwwwwwww w 0 MV e7c5
+POS bbbbbbbbb.b......w...bwwww.wwwww w 0 MV c7e5
+D5 nodes=3001
+mv e5c3 nodes=3001 0.23s
+POS bbbbbbbbb....b...ww...www..wwwww w 1 MV e5c3
+D4 nodes=3001
+mv f6g5 nodes=3001 0.12s
+POS bbbbb.bbb............bwww..wwwww w 0 MV f6g5
+D4 nodes=3001
+mv g7f6 nodes=3001 0.12s
+POS bbbbb..bb..b.......w.b.ww..wwwww w 2 MV g7f6
+D4 nodes=3001
+mv d8c7 nodes=3001 0.09s
+POS bbbb...bbb.b.......w.bwww...wwww w 4 MV d8c7
+POS bbbb...bbb.b.......w..wwwwb.w.ww w 6 MV f8d6
+D4 nodes=3001
+mv c7b6 nodes=3001 0.10s
+POS bbbb...bb..b.b.....w.wwwww..w..w w 1 MV c7b6
+D4 nodes=3001
+mv d6e5 nodes=3001 0.08s
+POS .bbbb..bb..b.b.....wwwwww...w..w w 3 MV d6e5
+D4 nodes=3001
+mv h8g7 nodes=3001 0.11s
+POS .bbb...bbb.b.b....www.www...w..w w 5 MV h8g7
+D4 nodes=3001
+mv g5f4 nodes=3001 0.11s
+POS .bbb...b.b.bbb....www.www..ww... w 7 MV g5f4
+D5 nodes=3001
+mv b6a5 nodes=3001 0.10s
+POS .b.b.b.b.b.bbbw...w.w.www..ww... w 9 MV b6a5
+D5 nodes=3001
+mv h6g5 nodes=3001 0.15s
+POS .b.b.b.b.b..bbwbw.w...www..ww... w 11 MV h6g5
+POS .b.b...b.bb.bbwbw.ww..w.w..ww... w 13 MV f4d2
+D5 nodes=3001
+mv e5f4 nodes=3001 0.16s
+POS ...b...b.bb.bb.bw.ww..w.w..ww... w 0 MV e5f4
+POS ...b...b.bb..bwbwb.w..w.w..ww... w 2 MV f4d2
+POS ...b.w.b....bb.bwb.w..w.w..ww... w 1 MV a5c3
+POS ...b.w.b.w.....b.bbw..w.w..ww... w 1 MV f6d4
+D5 nodes=3001
+mv d2c1 nodes=3001 0.12s
+POS ...b.w.b.w...w...b......w...w..B w 0 MV d2c1
+D6 nodes=3001
+mv d4e3 nodes=3001 0.13s
+POS .W.b...b.w...w.......b..w...w..B w 2 MV d4e3
+D6 nodes=3001
+mv c3d2 nodes=3001 0.05s
+POS .W.b...b.ww.............w.b.w..B w 4 MV c3d2
+D5 nodes=3001
+mv d2e1 nodes=3001 0.12s
+POS .W.b.w.b..w.............w.bBw... w 6 MV d2e1
+D5 nodes=3001
+mv a7b6 nodes=3001 0.11s
+POS .WWb...b..w...........B.w.b.w... w 8 MV a7b6
+D4 nodes=3001
+mv b6a5 nodes=3001 0.11s
+POS .WWb...b..w.........w.B.....wB.. w 10 MV b6a5
+D5 nodes=3001
+mv a5b4 nodes=3001 0.09s
+POS .WWb...b..w.....w.B.........wB.. w 12 MV a5b4
+D5 nodes=3001
+mv e1f2 nodes=3001 0.10s
+POS .WWb...b..w.wB..............wB.. w 14 MV e1f2
+POS .W.b..W...wbwB..............wB.. w 16 MV f2h4
+D5 nodes=3001
+mv b4c3 nodes=3001 0.24s
+POS .W.b..B.....w..W............wB.. w 0 MV b4c3
+D5 nodes=3001
+mv b8a7 nodes=3001 0.20s
+POS .W.b..B..w.....W..........B.w... w 2 MV b8a7
+D5 nodes=3001
+mv c3b2 nodes=3001 0.18s
+POS .W.b..B..w.....W.....B..w....... w 4 MV c3b2
+D5 nodes=3001
+mv a7b6 nodes=3001 0.18s
+POS .W.bw.....B....W.....B..w....... w 6 MV a7b6
+D5 nodes=3001
+mv b2a1 nodes=3001 0.12s
+POS .W.bw.....B....W..B.w........... w 8 MV b2a1
+D4 nodes=3001
+mv h4g3 nodes=3001 0.14s
+POS WW.b.........B.W..B.w........... w 10 MV h4g3
+D4 nodes=3001
+mv b6a5 nodes=3001 0.14s
+POS WW.b.......W.B......wB.......... w 12 MV b6a5
+D4 nodes=3001
+mv a5b4 nodes=3001 0.11s
+POS WW.b......BW....w....B.......... w 14 MV a5b4
+D5 nodes=3001
+mv b4c3 nodes=3001 0.12s
+POS WW.b......BWw.............B..... w 16 MV b4c3
+D5 nodes=3001
+mv c3d2 nodes=3001 0.09s
+POS WW.b.....wBW.................B.. w 18 MV c3d2
+D5 nodes=3001
+mv g3h2 nodes=3001 0.10s
+POS WW.b.w....BW.............B...... w 20 MV g3h2
+D6 nodes=3001
+mv d2e1 nodes=3001 0.12s
+POS WW.b.w.W..B..........B.......... w 22 MV d2e1
+D5 nodes=3001
+mv a1b2 nodes=3001 0.11s
+POS WWWb...W..B.......B............. w 24 MV a1b2
+D5 nodes=3001
+mv b2c3 nodes=3001 0.10s
+POS .WWbW..W..B...B................. w 26 MV b2c3
+D4 nodes=3001
+mv e1f2 nodes=3001 0.09s
+POS .WWb...W.WB.......B............. w 28 MV e1f2
+D4 nodes=3001
+mv f2e1 nodes=3001 0.09s
+POS .W.b..WW.W....B...B............. w 30 MV f2e1
+D4 nodes=3001
+mv e1f2 nodes=3001 0.09s
+POS .WWb...W.WB.......B............. w 32 MV e1f2
+D4 nodes=3001
+mv f2e1 nodes=3001 0.12s
+POS .W.b..WW.W....B...B............. w 34 MV f2e1
+D4 nodes=3001
+mv e1f2 nodes=3001 0.11s
+POS .WWb...W.WB.......B............. w 36 MV e1f2
+D4 nodes=3001
+mv f2e1 nodes=3001 0.09s
+POS .W.b..WW.W....B...B............. w 38 MV f2e1
+game 22: draw vs Alpha-beta, depth 4 by no_capture
+D4 nodes=3001
+mv f2h4 nodes=3001 0.19s
+POS bbbbbbbbb.bwb.......ww.wwwwwwwww b 0 MV f2h4
+D4 nodes=3001
+mv b2c3 nodes=3001 0.20s
+POS bbbbbb.bb.b.b..b....wwwwwww.wwww b 1 MV b2c3
+POS bbbb.b.bbbb.b..b.w..w.wwwww.wwww b 3 MV b4d6
+D3 nodes=3001
+mv e3d4 nodes=3001 0.13s
+POS bbbb.b.bbbb....b.w..w.wwww..wwww b 0 MV e3d4
+POS bbbb.b.bbbw....b....w.wwww..wwww b 0 MV d2f4
+D3 nodes=3001
+mv c3d4 nodes=3001 0.17s
+POS bbbb...bbb....bb....w.wwwww.w.ww b 1 MV c3d4
+D3 nodes=3001
+mv c1d2 nodes=3001 0.11s
+POS bbbb...bb....bbb....wwwwww..w.ww b 3 MV c1d2
+D3 nodes=3001
+mv d2e3 nodes=3001 0.11s
+POS b.bb.b.bb....bbb.w..w.wwww..w.ww b 5 MV d2e3
+D3 nodes=3001
+mv e1d2 nodes=3001 0.11s
+POS b.bb...bb.b..bbb.w..wwwww...w.ww b 7 MV e1d2
+D4 nodes=3001
+mv d2c3 nodes=3001 0.12s
+POS b..b.b.bb.b..bbb.w..wwwww.w.w..w b 9 MV d2c3
+POS b..b...bbbb..bbbww...wwww.w.w..w b 11 MV d4b6
+D4 nodes=3001
+mv c3d4 nodes=3001 0.10s
+POS b..b...bbbb...bbww...www..w.w..w b 0 MV c3d4
+POS b..b...bb.b..bbbww...wwww.w....w b 2 MV d4b6
+D4 nodes=3001
+mv h2g3 nodes=3001 0.09s
+POS b..b...bb.b...bbww...www..w....w b 0 MV h2g3
+D4 nodes=3001
+mv a1b2 nodes=3001 0.09s
+POS b..b....b.bbw.bb.w...www..w....w b 2 MV a1b2
+D5 nodes=3001
+mv h4g5 nodes=3001 0.09s
+POS ...bb...b.bbw.bb.ww..w.w..w....w b 4 MV h4g5
+D4 nodes=3001
+mv g5f6 nodes=3001 0.06s
+POS ...bb...b.bbwwb..w.b.w.w..w....w b 6 MV g5f6
+D5 nodes=3001
+mv g3h4 nodes=3001 0.12s
+POS ...bb...b.bbwwb..w.w.w.w.......w b 0 MV g3h4
+D6 nodes=3001
+mv g1e3 nodes=3001 0.09s
+POS ...bb.w.b...w.bb.w.w.w.w.......w b 0 MV g1e3
+D6 nodes=3001
+mv f4d6 nodes=3001 0.10s
+POS ....b...b.b.w.bb.www...w.......w b 1 MV f4d6
+POS ....b...b.b.w.wb.w...b.w.......w b 1 MV e3g5
+D7 nodes=3001
+mv d6c7 nodes=3001 0.07s
+POS ....b...b...w.wb.w...b.........w b 0 MV d6c7
+D7 nodes=3001
+mv c7b8 nodes=3001 0.04s
+POS ....b...b.w.w..b.w.......b.....w b 2 MV c7b8
+D6 nodes=3001
+mv h4g5 nodes=3001 0.08s
+POS ....b.w.b...w..b.w..........B..w b 4 MV h4g5
+D6 nodes=3001
+mv g5f6 nodes=3001 0.14s
+POS ..W.b...b...w....w.b........B..w b 6 MV g5f6
+D5 nodes=3001
+mv b8c7 nodes=3001 0.17s
+POS ....b.W.b...w....w....b.....B..w b 8 MV b8c7
+D5 nodes=3001
+mv f6e7 nodes=3001 0.12s
+POS ....b...b.W.w....w....b..B.....w b 10 MV f6e7
+D5 nodes=3001
+mv e7f8 nodes=3001 0.14s
+POS ....b...b.W.w....w.......Bbw.... b 12 MV e7f8
+D4 nodes=3001
+mv c7b6 nodes=3001 0.09s
+POS ....b...b.W.w....w....w..B....B. b 14 MV c7b6
+POS ....b...b...w.W..w..B.w.......B. b 16 MV b6d4
+POS ....b...b...wB....W...w.......B. b 1 MV a3c5
+D9 nodes=3001
+mv c5b6 nodes=3001 0.07s
+POS W................b....w.......B. b 0 MV c5b6
+D8 nodes=3001
+mv b6a7 nodes=3001 0.11s
+POS ....W...............b.w.......B. b 2 MV b6a7
+D9 nodes=3001
+mv a7b8 nodes=3001 0.07s
+POS ....W..............w....b.....B. b 4 MV a7b8
+D8 nodes=3001
+mv b8c7 nodes=3001 0.08s
+POS ....W.........w.............B.B. b 6 MV b8c7
+D8 nodes=3001
+mv f8e7 nodes=3001 0.08s
+POS ....W.....w..............B....B. b 8 MV f8e7
+D7 nodes=3001
+mv c7b8 nodes=3001 0.08s
+POS ....Ww...................BB..... b 10 MV c7b8
+D8 nodes=3001
+mv b8c7 nodes=3001 0.10s
+POS ..W.W.....................B.B... b 12 MV b8c7
+D7 nodes=3001
+mv c7b8 nodes=3001 0.11s
+POS ..W......W...............BB..... b 14 MV c7b8
+D7 nodes=3001
+mv b8c7 nodes=3001 0.11s
+POS ..W..........W............B.B... b 16 MV b8c7
+D6 nodes=3001
+mv c7b8 nodes=3001 0.10s
+POS .....W.......W...........BB..... b 18 MV c7b8
+D7 nodes=3001
+mv b8c7 nodes=3001 0.11s
+POS ..........W..W............B.B... b 20 MV b8c7
+D6 nodes=3001
+mv e7d6 nodes=3001 0.04s
+POS ..........W.......W......BB..... b 22 MV e7d6
+D7 nodes=3001
+mv d6e7 nodes=3001 0.05s
+POS ..........W..W.......B...B...... b 24 MV d6e7
+D6 nodes=3001
+mv e7d6 nodes=3001 0.07s
+POS ..........W.......W......BB..... b 26 MV e7d6
+D7 nodes=3001
+mv d6e7 nodes=3001 0.09s
+POS ..........W..W.......B...B...... b 28 MV d6e7
+D6 nodes=3001
+mv e7d6 nodes=3001 0.09s
+POS ..........W.......W......BB..... b 30 MV e7d6
+D7 nodes=3001
+mv d6e7 nodes=3001 0.08s
+POS ..........W..W.......B...B...... b 32 MV d6e7
+D6 nodes=3001
+mv e7d6 nodes=3001 0.05s
+POS ..........W.......W......BB..... b 34 MV e7d6
+D7 nodes=3001
+mv d6e7 nodes=3001 0.09s
+POS ..........W..W.......B...B...... b 36 MV d6e7
+D6 nodes=3001
+mv e7d6 nodes=3001 0.05s
+POS ..........W.......W......BB..... b 38 MV e7d6
+game 23: draw vs Alpha-beta, depth 4 by no_capture
+D4 nodes=3001
+mv e5c3 nodes=3001 0.13s
+POS bbbbbbbbb.b..bb...w.ww.wwwwwwwww w 3 MV e5c3
+D4 nodes=3001
+mv d6c5 nodes=3001 0.11s
+POS bbbbb.bbb.b.b.b.....ww.wwwwwwwww w 0 MV d6c5
+D4 nodes=3001
+mv c7e5g3 nodes=3001 0.15s
+POS bbbbb.bbb.b...b.....wb.wwwwwwwww w 0 MV c7e5g3
+D4 nodes=3001
+mv g7f6 nodes=3001 0.12s
+POS bbbbb.b.b.b...b.....w..ww.wwwwww w 0 MV g7f6
+D4 nodes=3001
+mv h8g7 nodes=3001 0.14s
+POS bbbb..b.bbb...b.....w.www.w.wwww w 2 MV h8g7
+D4 nodes=3001
+mv e7d6 nodes=3001 0.13s
+POS .bbbb.b.bbb...b.....w.www.wwwww. w 4 MV e7d6
+D4 nodes=3001
+mv d8c7 nodes=3001 0.14s
+POS .bbbb.b.b.b.b.b.....wwwww..wwww. w 6 MV d8c7
+D5 nodes=3001
+mv b6d4 nodes=3001 0.13s
+POS .bbbb.b.b.b...b..b..wwwwww.ww.w. w 8 MV b6d4
+POS .bbbb.b.b.....b.......wwwwbww.w. w 0 MV f8d6
+D5 nodes=3001
+mv d6e5 nodes=3001 0.19s
+POS .bbbb.b.....b.b......wwwww.ww... w 1 MV d6e5
+POS .bbbb.b.....b........bwwww.ww... w 0 MV c7e5
+D5 nodes=3001
+mv f6g5 nodes=3001 0.10s
+POS .bbbb.b..........bw...www..ww... w 1 MV f6g5
+D5 nodes=3001
+mv g7f6 nodes=3001 0.11s
+POS .bbb..b..b.......bww...ww..ww... w 3 MV g7f6
+D4 nodes=3001
+mv b8c7 nodes=3001 0.09s
+POS .bbb.....bb......bww..www...w... w 5 MV b8c7
+D4 nodes=3001
+mv c7b6 nodes=3001 0.10s
+POS .bbb.....bb.......ww.bwwww...... w 7 MV c7b6
+D4 nodes=3001
+mv b6c5 nodes=3001 0.12s
+POS .bbb.....bb.......www.wwwb...... w 9 MV b6c5
+D4 nodes=3001
+mv a7b6 nodes=3001 0.20s
+POS .bbb.....bb......www..www....B.. w 11 MV a7b6
+D4 nodes=3001
+mv b6a5 nodes=3001 0.11s
+POS .bbb.....bb......wwww.ww.B...... w 13 MV b6a5
+D5 nodes=3001
+mv g5h4 nodes=3001 0.11s
+POS .bbb.....bb.....wwww.Bww........ w 15 MV g5h4
+D5 nodes=3001
+mv f6g5 nodes=3001 0.13s
+POS .bbb.....bb...Bwww....ww........ w 0 MV f6g5
+D5 nodes=3001
+mv c5b4 nodes=3001 0.17s
+POS .bbb......b..bBwww.w...w........ w 2 MV c5b4
+D5 nodes=3001
+mv b4c3 nodes=3001 0.13s
+POS .bbb......b.w.Bww.bw...w........ w 4 MV b4c3
+D5 nodes=3001
+mv a5b4 nodes=3001 0.42s
+POS .bbb.....wb...Bww..w.b.w........ w 6 MV a5b4
+D5 nodes=3001
+mv b4a3 nodes=3001 0.11s
+POS .bbb.....wb.w.Bw...w...w.b...... w 8 MV b4a3
+D5 nodes=3001
+mv c3b2 nodes=3001 0.06s
+POS .bbb....wwb...Bw...w...w.....B.. w 10 MV c3b2
+D5 nodes=3001
+mv b2a1 nodes=3001 0.09s
+POS .bbbw...w.b...Bw...w...w..B..... w 12 MV b2a1
+D5 nodes=3001
+mv a1b2 nodes=3001 0.14s
+POS Wbbb....w.b...Bw...w.B.w........ w 14 MV a1b2
+D5 nodes=3001
+mv b2a1 nodes=3001 0.13s
+POS .b.bWb..w.b...Bw...w.B.w........ w 16 MV b2a1
+D6 nodes=3001
+mv a1b2 nodes=3001 0.10s
+POS Wb.b.b..w.b...Bw..Bw...w........ w 18 MV a1b2
+D6 nodes=3001
+mv b2a1 nodes=3001 0.15s
+POS .b.bWb..w.b..BBw...w...w........ w 20 MV b2a1
+D6 nodes=3001
+mv h4g3 nodes=3001 0.12s
+POS Wb.b.b..wBb...Bw...w...w........ w 22 MV h4g3
+D5 nodes=3001
+mv g5h4 nodes=3001 0.08s
+POS Wb.b.b.BwBb........w...w........ w 0 MV g5h4
+D6 nodes=3001
+mv h6g5 nodes=3001 0.11s
+POS Wb.b.b.BwB...b.w.......w........ w 2 MV h6g5
+D28 nodes=1575
+mv g5f4 nodes=1575 0.04s
+POS Wb.b...BwBb..b.w...w............ w 4 MV g5f4
+D28 nodes=672
+mv a3b2 nodes=672 0.01s
+POS Wb.b...BwB...b.w...b............ w 0 MV a3b2
+D28 nodes=228
+mv h4g3 nodes=228 0.01s
+POS W..b...BbB...b.w...b............ w 0 MV h4g3
+POS W..b....bB...bB....b............ w 0 MV a1b2
+game 24: loss vs Alpha-beta, depth 4 by no_moves
+done: 3W 14D 7L

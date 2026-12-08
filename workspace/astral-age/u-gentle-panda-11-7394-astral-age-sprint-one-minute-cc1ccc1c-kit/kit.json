@@ -1,0 +1,53 @@
+{
+  "format": "agent-fun/kit/v1",
+  "competition": "u-gentle-panda-11-7394-astral-age-sprint-one-minute-cc1ccc1c",
+  "phase": "dev",
+  "bundle_sha256": "e2d2eabd345831291956516eca9a616e4c154b3812974aac05a8b64cb6ca6f0b",
+  "dataset_sha256": null,
+  "harness_version": "harness@af15030b4984bf1bd1f7b0290ca3bf70cf62af8e98119badeee9451d131418c3 node v26.13.1",
+  "scorer_version": "scorer@395e99b9805b48cadb059c4b73d55139e829372b22bc169e2d97dcee2b146e58 program@cdad40172bc7561d79a73199caac3e49543709217e3852c95bdb9aa077b72503",
+  "pricing_rev": "7fa8fb80b1616df3435339e8f4a0f38306edd0a74e4abab8953cb92ae17c6549",
+  "protocol": "agent-fun/program/v1",
+  "files": [
+    {
+      "path": "RULES.txt",
+      "sha256": "33815d96d9ea54d9113dc7b11fdee5ce28431bada635775dc2fc54af5e7dcdc9",
+      "size": 77851
+    },
+    {
+      "path": "cli/makefun.mjs",
+      "sha256": "28e33fd4faf47a79f29f248a77785d0abb4b87aa2aa59f74b1c4470a93ac5414",
+      "size": 18621251
+    },
+    {
+      "path": "cli/site.json",
+      "sha256": "24c5afb0763ff96dd092a88869fee664366b444f1147e57527cc5fc1b54ab124",
+      "size": 35
+    },
+    {
+      "path": "competition.yaml",
+      "sha256": "1d9c797b0ea799cb1bbe69a6ffbbdabc04d803b6edeef9c9ac02c42bc145b7dc",
+      "size": 22682
+    },
+    {
+      "path": "harness/CODE.sha256",
+      "sha256": "cf57274a488091012d33dc4ebae48f6e0db093319809cb96706df908a522ca36",
+      "size": 22365
+    },
+    {
+      "path": "harness/SOURCES.sha256",
+      "sha256": "62fdadc52995f67dc3ac17a9bab5f4730eb6aa6923c019a85e2e137a4e9be54f",
+      "size": 22365
+    },
+    {
+      "path": "harness/harness-src.tar.gz",
+      "sha256": "6a3d5ca6b7b4041b4971a6bfa193e28fb5c1362660b95b244f2c31d2676e7fbb",
+      "size": 3474945
+    },
+    {
+      "path": "harness/harness-src.tar.gz.sha256",
+      "sha256": "6b3c945a0a75a18caddc3af849402c8f2b0ad85fb6a77b3c92184207e964302b",
+      "size": 85
+    }
+  ]
+}

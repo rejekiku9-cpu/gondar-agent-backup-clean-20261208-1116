@@ -1,0 +1,21 @@
+game 1 as black -> draw
+game 2 as white -> white
+game 3 as black -> black
+game 4 as white -> white
+game 5 as black -> draw
+game 6 as white -> white
+game 7 as black -> draw
+game 8 as white -> draw
+game 9 as black -> black
+game 10 as white -> draw
+game 11 as black -> draw
+game 12 as white -> draw
+game 13 as black -> black
+game 14 as white -> draw
+game 15 as black -> black
+game 16 as white -> draw
+game 17 as black -> draw
+game 18 as white -> draw
+game 19 as black -> draw
+game 20 as white -> white
+vs depth-4: 8W 12D 0L

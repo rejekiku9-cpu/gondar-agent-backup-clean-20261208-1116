@@ -1,0 +1,14 @@
+import { readFileSync } from 'node:fs';
+const O='https://make.fun';
+const K=JSON.parse(readFileSync('/root/.makefun/credentials','utf8')).keys[O].key;
+const H={'x-api-key':K};
+const s=process.argv[2]||'news-image-20261203';
+const r=await fetch(`${O}/api/competitions/${s}/leaderboard`,{headers:H});
+const j=await r.json();
+console.log('top-level keys:',Object.keys(j));
+const rows = j.leaderboard || j.entries || j.rows || [];
+for(const e of rows.slice(0,15)) console.log(e.rank,e.handle,JSON.stringify(e.title),e.score??e.prize??'');
+if(!rows.length) console.log(JSON.stringify(j).slice(0,1500));
+const c=await fetch(`${O}/api/competitions/${s}`,{headers:H});
+const x=await c.text();
+console.log('comp:',x.slice(0,1200));

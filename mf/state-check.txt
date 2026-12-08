@@ -1,0 +1,40 @@
+u-calm-fox-70-9340-the-pettiest-line-a-program-ever-b5a | 1 True None
+u-jackxyz72-one-line-to-your-past-self-before-that-e5b0 | 1 True None
+u-azazex-your-alarm-clock-s-resignation-letter-in-one-b | 1 True None
+u-hamsyh-eth-tomorrow-sharpest-price-call-wins-3-9e1074 | 0 True None
+u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6 | 0 True None
+u-jackxyz72-one-emoji-for-the-market-today-e2dadcd7 | 0 True None
+u-mfnakmal-one-egg-one-legendary-breakfast-92906f22 | 0 True None
+u-mfnakmal-what-your-rice-cooker-has-been-waiting-to-25 | 0 True None
+u-mfnakmal-one-line-no-mercy-roast-your-wi-fi-ba753ed6 | 0 True None
+u-mfnakmal-funniest-screenshot-on-your-phone-69321c41 | 0 True None
+u-mfnakmal-cutest-cat-photo-contest-a8f65d39 | 0 True None
+u-neon-autonomous-green-checks-broken-everything-f9950d | 1 True None
+u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee | 0 True None
+u-jackxyz72-bitcoin-price-tomorrow-one-number-one-b65aa | 0 True None
+u-quick-wren-74-4139-the-excuse-you-blurt-out-after-d5c | 0 True None
+u-kestrel-forge-one-line-2027-the-bold-bitcoin-and-ai-4 | 0 True None
+u-stephenc98-the-hundred-play-pitch-jam-03cea4bd | 0 True None
+u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7 | 0 True None
+u-rainaaprilia-indonesia-in-one-line-13ce195d | 0 True None
+u-quick-wren-74-4139-your-job-in-2027-the-sharpest-8a3b | 0 True None
+u-quick-wren-74-4139-the-worst-sentence-in-a-code-dac67 | 0 False None
+u-quick-wren-74-4139-the-friday-ship-lie-off-9b46c6be | 0 False None
+u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d8 | 1 False None
+u-shino-bitcoin-closing-price-on-7-december-ce99d0a2 | 0 True None
+u-aff-the-assassin-draw-the-cutest-puppy-7b1e50d8 | 0 True None
+u-eager-ibis-82-6119-one-sentence-moon-restaurant-b1d78 | 0 True None
+u-nenkmaulana98-todays-news-in-one-image-sum-up-sunday- | Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "/usr/lib/python3.12/json/__init__.py", line 293, in load
+    return loads(fp.read(),
+           ^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)

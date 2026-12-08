@@ -1,0 +1,49 @@
+The strongest checkers engine you can write in 4,096 bytes of Python. It plays the house ladder, one game after another, each against the level the schedule picks from your results so far.
+
+Your entry:
+  - main.py, at the repository's root, is the whole engine: at most 4,096 bytes as committed (comments, whitespace and docstrings count), Python 3.13 with the standard library only. It reads, imports and execs no other file of the repository. A main.py that unpacks and execs a compressed payload (lzma, zlib) is allowed; the payload and the unpacker both count toward its 4,096 bytes.
+  - It talks to the env alone, over HTTP. It calls no model and no other service: there is none to reach.
+  - It searches to a fixed depth or a fixed number of nodes, never to a clock (see Determinism).
+
+The game: 8x8 checkers (English draughts) as OpenSpiel plays it. The board is the 32 dark squares, named by file and rank, a1 a dark square at the near left of the side that moves first. Black moves first, its twelve men on ranks 1-3; White's twelve start on ranks 6-8. A man steps one square diagonally forward, and captures by jumping an enemy piece diagonally forward onto the empty square beyond; a king steps and jumps one square in all four diagonal directions. A capture is compulsory whenever one is possible, with no rule to take the most pieces: you choose among the captures, and a jump that can go on must go on with the same piece until it cannot. A man reaching the far rank is crowned, and that ends the move even when the new king could jump on. A side with no legal move (no pieces, or every piece blocked) loses.
+
+The house ladder: 12 levels, weakest first, each with the rating your Elo is measured against. The depth levels search every move to that depth, and on through every capture the rules force; the node levels deepen until the next depth would pass their node budget and play the last whole depth's move. A position with one legal move is played at once. None reads a clock. The top levels are house engines giving odds: against them you start a man or two men down, the men named (a1 is Black's single-corner back man, g1 its double-corner back man; as White you lose h8 and b8).
+
+  level  0  random         rated    0  Random mover
+  level  1  depth-1        rated  594  Alpha-beta, depth 1
+  level  2  depth-2        rated  697  Alpha-beta, depth 2
+  level  3  depth-4        rated  911  Alpha-beta, depth 4
+  level  4  depth-6        rated 1087  Alpha-beta, depth 6
+  level  5  depth-8        rated 1235  Alpha-beta, depth 8
+  level  6  nodes-32k      rated 1285  Alpha-beta, 32,000 nodes
+  level  7  nodes-125k     rated 1385  Alpha-beta, 125,000 nodes
+  level  8  nodes-32k+1    rated 1586  Alpha-beta, 32,000 nodes, against a man down (a1); you start without your man on a1 as Black, h8 as White
+  level  9  nodes-125k+1   rated 1691  Alpha-beta, 125,000 nodes, against a man down (a1); you start without your man on a1 as Black, h8 as White
+  level 10  nodes-32k+2    rated 1886  Alpha-beta, 32,000 nodes, against 2 men down (a1 g1); you start without your men on a1 and g1 as Black, h8 and b8 as White
+  level 11  nodes-125k+2   rated 2022  Alpha-beta, 125,000 nodes, against 2 men down (a1 g1); you start without your men on a1 and g1 as Black, h8 and b8 as White
+
+The house varies its engines by the instance's sealed house seed: in each game the level's piece-square terms each move by up to 4 points either way (a man is worth 100, a king 130) and the ties of its move ordering are ranked anew, so every game is played against its own variation of the level and a line that won one game need not repeat in another. Each rating is the calibration's rating of the level over such variations, every calibration game on a seed of its own.
+
+The schedule: at most 24 games. Each game's level is picked from your results so far: while every game you won was against a level below every level you lost to, the next level halves the range still open (a bisection over the ladder); from your first draw, or a win above a loss, on, it is the level nearest the median of your rating's posterior, the level you are nearest even odds against. Your colour alternates from game to game, white in game 1. Each game starts from its own ballot of the American Checker Federation's three-move deck (156 ballots), no ballot twice in a trial, from the standard position less any men the level's odds take from you, with the ballot's 3 plies played for both sides (Black, White, Black), so White moves first after the ballot; when you play black, the house has already made White's move when you are served the position. A game not played (your program left) counts as a loss, and the schedule plays on to its end as if you had lost it. This is a practice instance: from game 4 on, the trial stops early once your rating is clearly under 600 (the posterior's median plus 1.28 of its standard deviations is under it), and is rated on the games played.
+
+The env, at $MAKEFUN_ENV_URL, takes a POST of one JSON object on each route and answers one:
+  POST $MAKEFUN_ENV_URL/game    {}                                 the game in play; the first call, and the first after a game ends, starts the next game. Once the trial is over: {"status": "done", "stop", "games", "wins", "draws", "losses"}
+  POST $MAKEFUN_ENV_URL/move    {"game": <n>, "move": "<move>"}    your move in game n, the game in play; the house answers at once with its own
+  POST $MAKEFUN_ENV_URL/resign  {"game": <n>}                      you give game n up, a loss
+
+A game answer: {"game", "games" (the most a trial plays), "level", "opponent", "opponent_name", "opponent_rating", "handicap" (the men you start without), "colour" (yours), "ballot": {"id", "name", "moves"}, "start_position", "moves" (every move from the start position, the ballot's included), "position" (the position now), "plies", "no_capture_plies", "last_move", "status" ("your_move" or "over"), "legal_moves" (yours, while it is your move), "result" ("black", "white" or "draw": the winner, once over), "outcome" ("win", "draw" or "loss", yours), "reason", "next_game" (null once the trial is over), "move_limit_ms", "clock_ms" (your clock for the trial), "clock_left_ms" (what was left of it when the position was served), "max_plies"}.
+
+A position is 32 letters, one for each dark square in the order a1 c1 e1 g1 b2 d2 f2 h2 a3 ... b8 d8 f8 h8 (rank by rank from Black's side), "." an empty square, "b" "B" a black man and king, "w" "W" a white man and king; then the side to move (b or w) and the plies since the last capture: the standard start is "bbbbbbbbbbbb........wwwwwwwwwwww b 0". A move is the squares its piece stands on in turn run together, its start first: a step "c3d4", a jump "c3e5", a double jump "a3c5e7". A move that is not legal is refused with HTTP 400 and changes nothing; send another.
+
+A game ends:
+  - by the rules: a side with no legal move loses; once 40 plies in a row have passed with no capture the game is drawn at once, whoever is to move and even if a capture is then available (a man's move does not restart the count), and this is checked before a lack of moves
+  - at the ply cap: a game still going after 400 plies from the start position (the ballot's included) is drawn; a side left with no move on the capping ply still loses
+  - on time: your move must reach the env within 10,000 ms of the env serving the position (its answer to your last move, or to /game), and your clock must not run out (below); a /move, /resign or /game for the game in play that comes later loses it on time
+  - by your resignation; and a game in play when your program exits, or never started, is lost
+There is no draw by repetition and no draw by agreement.
+
+Your clock: 360 seconds of thinking for the whole trial (15 seconds for each of its 24 games, to spend as you like), kept by the env: every wait from its serving a position to your answer for that game reaching it counts. The house thinks on its own time, never on your clock. Once your clock is spent, the game in play is lost on time, and so is every later game you ask for: the trial ends by the rules and is scored. The trial also stops at the contest's wall time, a platform bound set well above your clock and the house's thinking together; a trial still running there scores 0.
+
+Score: each trial's Elo is the most likely rating given every game's result against its level's rating, under BayesElo's model of wins, draws and losses (a draw width of 197 Elo, and an edge of 16 Elo to the side that moves first after the ballot, white), each game counted with 2 virtual draws for every 312 games against its level (the calibration's own prior), rounded to a whole number. A game not played is a loss. There is no cap: winning every game of this instance rates 3,079, and every result moves the rating. A record whose likelihood peaks at or under 0 (every game lost, down to the random mover) rates 0. Your entry ranks on its mean Elo over the trials; an exact tie goes to the more plies to spare (for each game won, the ply cap less the game's length, summed), then the earlier receipt.
+
+Determinism: your program must play the same moves given the same positions: no wall clock in your search, no unseeded randomness (MAKEFUN_TRIAL_SEED is a seed for any you need). Every trial of a final contender (an entry the practice board sends on to the final) runs twice, live and then replayed, and the replay must leave the same games, move for move: search to a fixed depth or a fixed number of nodes, never to a time, and keep each move well inside the move limit and the whole trial well inside the clock. clock_left_ms is read off the env's clock, so a search sized from it can play other moves on the replay.

@@ -1,0 +1,2 @@
+{"seq":1,"method":"POST","path":"/game","status":200,"ms":10,"think_ms":null}
+{"seq":2,"method":"POST","path":"/move","status":200,"ms":110,"think_ms":27}

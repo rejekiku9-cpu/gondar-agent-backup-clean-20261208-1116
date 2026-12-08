@@ -1,0 +1,142 @@
+1|import json,os,sys,urllib.request,urllib.error
+2|E=os.environ["MAKEFUN_ENV_URL"]
+3|F="abcdefgh"
+4|S=[]
+5|for q in range(32):
+6| r=q>>2;f=(q&3)*2+(r&1);S.append(F[f]+str(r+1))
+7|ST=[-1]*128;JP=[-1]*128
+8|for q in range(32):
+9| r=q>>2;f=(q&3)*2+(r&1)
+10| for d in range(4):
+11|  r1=r+(1,1,-1,-1)[d];f1=f+(-1,1,-1,1)[d]
+12|  if 0<=r1<8 and 0<=f1<8:
+13|   ST[q*4+d]=r1*4+(f1>>1)
+14|   r2=r1+(1,1,-1,-1)[d];f2=f1+(-1,1,-1,1)[d]
+15|   if 0<=r2<8 and 0<=f2<8:JP[q*4+d]=r2*4+(f2>>1)
+16|def parse(p):
+17| a=p.split()
+18| M={'.':0,'b':1,'B':2,'w':-1,'W':-2}
+19| return [M[c] for c in a[0]],(1 if a[1]=='b' else -1),int(a[2])
+20|def cc(b,i,p,s,path,caps,out):
+21| t=abs(p)
+22| ds=range(4) if t==2 else(range(2) if s>0 else range(2,4))
+23| any=False
+24| for d in ds:
+25|  j=JP[i*4+d];m=ST[i*4+d]
+26|  if j>=0 and b[j]==0 and b[m]*s<0:
+27|   any=True;Q=b[m];b[m]=0;caps.append(m);path.append(j)
+28|   if t==1 and((j>=28)if s>0 else(j<4)):out.append((tuple(path),1,tuple(caps)))
+29|   else:cc(b,j,p,s,path,caps,out)
+30|   caps.pop();path.pop();b[m]=Q
+31| if not any and caps:out.append((tuple(path),0,tuple(caps)))
+32|def gen(b,s):
+33| out=[];path=[];caps=[]
+34| for i in range(32):
+35|  p=b[i]
+36|  if p*s<=0:continue
+37|  b[i]=0;path.append(i);cc(b,i,p,s,path,caps,out);path.pop();b[i]=p
+38| if out:return out
+39| st=[]
+40| for i in range(32):
+41|  p=b[i]
+42|  if p*s<=0:continue
+43|  t=abs(p)
+44|  for d in(range(4) if t==2 else(range(2) if s>0 else range(2,4))):
+45|   j=ST[i*4+d]
+46|   if j>=0 and b[j]==0:st.append(((i,j),1 if t==1 and((j>=28)if s>0 else(j<4)) else 0,()))
+47| return st
+48|def ap(b,mv,s):
+49| nb=b[:];pa=mv[0]
+50| p=nb[pa[0]];nb[pa[0]]=0
+51| for m in mv[2]:nb[m]=0
+52| nb[pa[-1]]=2*s if mv[1] else p
+53| return nb
+54|TOT=0;TT={};HIST={};NN=0;LIM=0
+55|def ev(b,s):
+56| sc=0;n=0
+57| for i in range(32):
+58|  p=b[i]
+59|  if not p:continue
+60|  n+=1;c=1 if p>0 else -1;t=p*c;r=i>>2
+61|  if t==1:
+62|   v=100+(6*r if c>0 else 6*(7-r))
+63|   if(c>0)==(r==0):v+=8
+64|  else:
+65|   mo=0
+66|   for d in range(4):
+67|    j=ST[i*4+d]
+68|    if j>=0 and b[j]==0:mo+=1
+69|   v=150+3*mo+4*(r if c>0 else 7-r)-8
+70|  sc+=c*v
+71| if sc>0:sc+=24-n
+72| elif sc<0:sc-=24-n
+73| return s*sc
+74|class Over(Exception):pass
+75|def ab(b,s,d,a,be,ply,q):
+76| global NN
+77| NN+=1
+78| if NN>LIM:raise Over()
+79| k=(hash(bytes(x&7 for x in b)+(b"\1" if s<0 else b"")),q)
+80| e=TT.get(k)
+81| if e is not None and e[0]>=d:return e[1]
+82| mvs=gen(b,s)
+83| if not mvs:return -30000+ply
+84| if mvs[0][2]!=():dd=d
+85| else:
+86|  dd=d-1
+87|  if d<=0:return ev(b,s)
+88| def key(mv):
+89|  return -(len(mv[2])*40+(20 if mv[1] else 0)+HIST.get((mv[0][0],mv[0][-1]),0))
+90| best=-30000
+91| for mv in sorted(mvs,key=key):
+92|  q2=0 if mv[2] else q+1
+93|  v=0 if q2>=40 else -ab(ap(b,mv,s),-s,dd,-be,-a,ply+1,q2)
+94|  if v>best:
+95|   best=v
+96|   if v>a:
+97|    a=v
+98|    if a>=be:
+99|     k2=(mv[0][0],mv[0][-1]);HIST[k2]=HIST.get(k2,0)+dd*dd;return best
+100| TT[k]=(d,best)
+101| return best
+102|def search(b,s,mvs,lim,q):
+103| global NN,HIST,TT,LIM
+104| NN=0;HIST={};TT={};LIM=lim
+105| order=list(mvs);best=order[0]
+106| for d in range(1,30):
+107|  sc={};a=-40000;cur=None
+108|  try:
+109|   for mv in order:
+110|    q2=0 if mv[2] else q+1
+111|    v=0 if q2>=40 else -ab(ap(b,mv,s),-s,d-1,-40000,-a,1,q2)
+112|    sc[mv]=v
+113|    if v>a:a=v;cur=mv
+114|  except Over:break
+115|  if cur is not None:best=cur
+116|  order=sorted(order,key=lambda m:-sc[m])
+117|  if a>25000:break
+118| return best
+119|def mstr(mv):return ''.join(S[i] for i in mv[0])
+120|def post(path,body):
+121| req=urllib.request.Request(E+path,data=json.dumps(body).encode(),headers={"content-type":"application/json"})
+122| try:
+123|  with urllib.request.urlopen(req) as res:return json.load(res)
+124| except urllib.error.HTTPError as e:
+125|  print(path,e.read().decode(errors='replace'),file=sys.stderr);raise
+126|def choose(pos,legal):
+127| global TOT
+128| b,s,q=parse(pos)
+129| mvs=gen(b,s)
+130| strs={mstr(m):m for m in mvs}
+131| if len(legal)==1:return legal[0]
+132| lim=24000 if TOT<3500000 else(10000 if TOT<5500000 else 3000)
+133| mv=search(b,s,[strs[x] for x in legal if x in strs],lim,q)
+134| TOT+=NN
+135| return mstr(mv)
+136|g=post("/game",{})
+137|while g["status"]!="done":
+138| while g["status"]=="your_move":
+139|  g=post("/move",{"game":g["game"],"move":choose(g["position"],g["legal_moves"])})
+140| print(f"game {g.get('game')}: {g.get('outcome')}",file=sys.stderr)
+141| g=post("/game",{})
+142|print(f"done: {g['wins']}W {g['draws']}D {g['losses']}L",file=sys.stderr)

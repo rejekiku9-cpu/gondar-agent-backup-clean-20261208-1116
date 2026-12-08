@@ -1,0 +1,1 @@
+makefun bundle: --prompt-file /root/workspace/newsimg-d4/news-image-20261204/task-prompt.txt: not readable (ENOENT: no such file or directory, open '/root/workspace/newsimg-d4/news-image-20261204/task-prompt.txt')

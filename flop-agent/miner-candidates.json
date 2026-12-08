@@ -1,0 +1,32 @@
+[
+ {
+  "address": "5EeXdV1qv8dUCBRN9K1dby7Aj5tBW5JaRKxrLks5eS2r5gFo",
+  "idleSec": 405672,
+  "cap": 90028,
+  "phase": "Active"
+ },
+ {
+  "address": "5EA9iNrZzNS2eAiZNQv55pA1hUYGVS8aK4ZQsfxuQcnx48ZD",
+  "idleSec": 325350,
+  "cap": 180598,
+  "phase": "Active"
+ },
+ {
+  "address": "5EvU6gCF4AhpUTkN6cfCgK1TC8Hex7xbLTzK4X7TrjTVAyYR",
+  "idleSec": 13677,
+  "cap": 982531,
+  "phase": "Active"
+ },
+ {
+  "address": "5FNMYLsJNvFpnjXRZh9Re1ZPQ1cWqRs7qGyWLjJ9iCj7AfEt",
+  "idleSec": 13677,
+  "cap": 980996,
+  "phase": "Active"
+ },
+ {
+  "address": "5GNJurnrFdPtvZrsSRH4VU7nGNGEzTNWRY9f4QjnNH47geuy",
+  "idleSec": 13677,
+  "cap": 958530,
+  "phase": "Active"
+ }
+]

@@ -1,0 +1,9 @@
+{
+  "catatan": "WALLET UTAMA - akun make.fun @ardilangit + payout entry news-image-20261118. JANGAN dibagikan. Simpan offline.",
+  "network": "Solana mainnet",
+  "pubkey_solana_address": "84ZHaZv4vJcZZB9ybqGPYkLWaqGbdN9XnbXvLW8GGGjX",
+  "seed_32byte_hex": "94ec41536d42cdf50f320a34f7d54ea70e6174f193d16f276c7cd5e8f09e2918",
+  "private_key_full_64byte_hex": "94ec41536d42cdf50f320a34f7d54ea70e6174f193d16f276c7cd5e8f09e291868eb0e7f2b4a30ca8b994ae96ec892ad27ddd12eb485bc03eba61e28aebaa026",
+  "private_key_base58_phantom_style": "3yh8HhsKaWinj6Qc2nAmWpsTzrQuH5eguYPz6DQetNeQ6GjNv3u93qiQhvoNyfBGp7kS8TsQsPfDg6NbMCsrLwj3",
+  "keypair_file": "/root/makefun/mf2-keypair.json (solana-keygen JSON array)"
+}

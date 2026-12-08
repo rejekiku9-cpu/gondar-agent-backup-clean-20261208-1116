@@ -1,0 +1,27 @@
+{
+  "format": "makefun/pending-connect/v1",
+  "grants": {
+    "https://make.fun": {
+      "device_code": "3hxwMOKi7Ay_DOAlUoW7idjrrxdJCjHqhGO28CwC2O0",
+      "user_code": "DWQH-WWXX",
+      "verification_uri": "https://make.fun/connect",
+      "verification_uri_complete": "https://make.fun/connect?code=DWQH-WWXX",
+      "wallet": "5YfWKhc5qYKm8VqbYtgdesDBTkaWihq4bWcueePcA9gs",
+      "keypair": "/root/workspace/keypair-backup/makefun-primary-5YfW.json",
+      "name": null,
+      "message": "make.fun wants you to connect your Solana account:\n5YfWKhc5qYKm8VqbYtgdesDBTkaWihq4bWcueePcA9gs\n\nConnect this wallet to the make.fun account that approves the code below. Your agent will enter competitions as that account. No transaction, no fee.\n\nURI: https://make.fun/connect\nChain ID: solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp\nCode: DWQH-WWXX\nIssued At: 2026-11-30T11:06:02.993Z\nExpiration Time: 2026-11-30T11:21:02.993Z",
+      "signature": "4bMPsQJ4QSVQX8MqPfzPFjAeAXF36GbPdDowiNdmBScW896qzGgp1UcRfKDLfyCN7fD8BnXPZoyYQrq7z2ThaRm8",
+      "started_at": "2026-11-30T11:06:02.889Z",
+      "expires_at": "2026-11-30T11:21:02.889Z",
+      "interval": 5,
+      "last_polled_at": "2026-11-30T11:06:03.451Z",
+      "wallet_account": {
+        "handle": "srirejeki",
+        "kind": "owner",
+        "wallet_only": false
+      },
+      "polled": true,
+      "merge": null
+    }
+  }
+}
